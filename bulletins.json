@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-11-30-orchestra-della-svizzera-italiana-concours-de-violon-solo-des-seconds-violons-co",
+    "categorie": "Auditions & concours",
+    "date": "2026-11-30",
+    "titre": "Orchestra della Svizzera italiana : concours de violon solo des seconds violons (coordonné)",
+    "info": "L'OSI met au concours un poste de Principal Second Violin (coordonné) : présélection le 2 mars 2027, audition le 3 mars 2027, candidatures jusqu'au 31 janvier 2027 via Muvac.",
+    "echeance": "2027-01-31",
+    "source": {
+      "label": "Orchestra della Svizzera italiana — Jobs",
+      "url": "https://www.osi.swiss/en/jobs"
+    },
+    "traductions": {
+      "de": {
+        "titre": "Orchestra della Svizzera italiana: Probespiel für Stimmführung 2. Violine (koordiniert)",
+        "info": "Das OSI schreibt die Stelle Stimmführer:in 2. Violine (koordiniert) aus: Vorauswahl am 2. März 2027, Probespiel am 3. März 2027, Bewerbungen bis 31. Januar 2027 über Muvac."
+      },
+      "it": {
+        "titre": "Orchestra della Svizzera italiana: concorso per primo violino dei secondi (coordinato)",
+        "info": "L'OSI mette a concorso il posto di primo violino dei secondi violini (coordinato): preselezione il 2 marzo 2027, audizione il 3 marzo 2027, candidature entro il 31 gennaio 2027 tramite Muvac."
+      }
+    }
+  },
+  {
     "id": "2026-11-26-lucerne-festival-academy-2027-ouverture-des-candidatures-le-1er-decembre",
     "categorie": "Auditions & concours",
     "date": "2026-11-26",

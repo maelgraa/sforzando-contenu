@@ -1,5 +1,77 @@
 [
   {
+    "id": "2026-11-30-bale-ville-l-initiative-musikvielfalt-reclame-le-fair-pay-pour-tous-les-genres-m",
+    "rubrique": "Politique culturelle",
+    "edition": "Matin",
+    "date": "2026-11-30",
+    "titre": "Bâle-Ville : l'Initiative Musikvielfalt réclame le fair pay pour tous les genres musicaux, pas seulement pour les orchestres",
+    "chapo": "Dans une lettre ouverte relayée le 27 novembre par la Revue musicale suisse, l'Initiative bâloise « für mehr Musikvielfalt » demande que la hausse des moyens pour des honoraires équitables profite aussi aux musicien·nes indépendant·es.",
+    "corps": [
+      "Selon la Revue musicale suisse (RMS), le canton de Bâle-Ville négocie actuellement 1,36 million de francs supplémentaires destinés à des honoraires équitables dans les orchestres classiques. L'Initiative « für mehr Musikvielfalt » craint que les musicien·nes indépendant·es, les commissions spécialisées de musique (Fachausschüsse Musik) et le Musikbüro restent à l'écart de ces hausses.",
+      "La lettre ouverte, cosignée par Sonart, Petzi, « Kulturstadt jetzt » et Helvetiarockt, demande des fonds pour le fair pay dans tous les genres musicaux, pour le soutien par projets et pour le Musikbüro. Le texte complet est publié sur le site de l'Initiative Musikvielfalt."
+    ],
+    "sources": [
+      {
+        "label": "Revue musicale suisse — Offener Brief der Basler Musikvielfaltsinitiative (27.11.2026)",
+        "url": "https://www.musikzeitung.ch/news/2026/11/offener-brief-der-basler-musikvielfaltsinitiative"
+      }
+    ],
+    "traductions": {
+      "de": {
+        "titre": "Basel-Stadt: Die Musikvielfalt-Initiative fordert Fair Pay für alle Musiksparten, nicht nur für die Orchester",
+        "chapo": "In einem offenen Brief, über den die Schweizer Musikzeitung am 27. November berichtete, verlangt die Basler Initiative «für mehr Musikvielfalt», dass zusätzliche Mittel für faire Honorare auch freischaffenden Musiker:innen zugutekommen.",
+        "corps": [
+          "Laut der Schweizer Musikzeitung (SMZ) verhandelt der Kanton Basel-Stadt derzeit über zusätzliche 1,36 Millionen Franken für faire Honorare in den klassischen Orchestern. Die Initiative «für mehr Musikvielfalt» befürchtet, dass freischaffende Musiker:innen, die Fachausschüsse Musik und das Musikbüro von diesen Erhöhungen ausgeschlossen bleiben.",
+          "Der offene Brief, mitunterzeichnet von Sonart, Petzi, «Kulturstadt jetzt» und Helvetiarockt, fordert Mittel für Fair Pay in allen Musiksparten, für die Projektförderung und für das Musikbüro. Der vollständige Text ist auf der Website der Musikvielfalt-Initiative veröffentlicht."
+        ]
+      },
+      "it": {
+        "titre": "Basilea Città: l'Iniziativa Musikvielfalt chiede il fair pay per tutti i generi musicali, non solo per le orchestre",
+        "chapo": "In una lettera aperta ripresa il 27 novembre dalla Rivista musicale svizzera, l'iniziativa basilese «für mehr Musikvielfalt» chiede che i mezzi supplementari per compensi equi vadano anche ai e alle musiciste indipendenti.",
+        "corps": [
+          "Secondo la Rivista musicale svizzera, il Cantone di Basilea Città sta negoziando 1,36 milioni di franchi supplementari per compensi equi nelle orchestre classiche. L'iniziativa «für mehr Musikvielfalt» teme che i e le musiciste indipendenti, le commissioni specializzate per la musica (Fachausschüsse Musik) e il Musikbüro restino esclusi da questi aumenti.",
+          "La lettera aperta, cofirmata da Sonart, Petzi, «Kulturstadt jetzt» e Helvetiarockt, chiede fondi per il fair pay in tutti i generi musicali, per il sostegno ai progetti e per il Musikbüro. Il testo integrale è pubblicato sul sito dell'Iniziativa Musikvielfalt."
+        ]
+      }
+    }
+  },
+  {
+    "id": "2026-11-30-pro-infirmis-la-fachstelle-kultur-inklusiv-fermera-fin-2026",
+    "rubrique": "Autres arts",
+    "edition": "Matin",
+    "date": "2026-11-30",
+    "titre": "Pro Infirmis : la Fachstelle Kultur inklusiv fermera fin 2026",
+    "chapo": "Pro Infirmis a annoncé la fermeture à la fin de 2026 de son service spécialisé Kultur inklusiv, qui accompagnait les institutions culturelles vers l'inclusion des personnes handicapées, a rapporté la Revue musicale suisse le 26 novembre.",
+    "corps": [
+      "Selon la Revue musicale suisse (RMS), Pro Infirmis justifie sa décision par le fait que l'offre ne couvrait pas ses coûts et que la culture ne fait pas partie de ses axes stratégiques. Né en 2014 dans le canton de Berne avant de s'étendre à toute la Suisse, le service gérait un label et avait élaboré la « Charte de la culture inclusive » (Charta zur inklusiven Kultur).",
+      "Les ressources développées par le service resteront accessibles sur le site kulturinklusiv.ch."
+    ],
+    "sources": [
+      {
+        "label": "Revue musicale suisse — Pro Infirmis schliesst Fachstelle Kultur inklusiv (26.11.2026)",
+        "url": "https://www.musikzeitung.ch/news/2026/11/pro-infirmis-schliesst-fachstelle-kultur-inklusiv"
+      }
+    ],
+    "traductions": {
+      "de": {
+        "titre": "Pro Infirmis: Die Fachstelle Kultur inklusiv schliesst Ende 2026",
+        "chapo": "Pro Infirmis schliesst Ende 2026 ihre Fachstelle Kultur inklusiv, die Kulturinstitutionen bei der Inklusion von Menschen mit Behinderungen begleitete, wie die Schweizer Musikzeitung am 26. November berichtete.",
+        "corps": [
+          "Laut der Schweizer Musikzeitung (SMZ) begründet Pro Infirmis den Entscheid damit, dass das Angebot nicht kostendeckend war und Kultur nicht zu den strategischen Schwerpunkten der Organisation gehört. Die 2014 im Kanton Bern entstandene und später auf die ganze Schweiz ausgeweitete Fachstelle führte ein Label und erarbeitete die «Charta zur inklusiven Kultur».",
+          "Die von der Fachstelle entwickelten Ressourcen bleiben auf kulturinklusiv.ch verfügbar."
+        ]
+      },
+      "it": {
+        "titre": "Pro Infirmis: il servizio specializzato Kultur inklusiv chiuderà a fine 2026",
+        "chapo": "Pro Infirmis chiuderà a fine 2026 il suo servizio specializzato Kultur inklusiv, che accompagnava le istituzioni culturali nell'inclusione delle persone con disabilità, ha riferito la Rivista musicale svizzera il 26 novembre.",
+        "corps": [
+          "Secondo la Rivista musicale svizzera, Pro Infirmis motiva la decisione con il fatto che l'offerta non copriva i costi e che la cultura non rientra tra gli assi strategici dell'organizzazione. Nato nel 2014 nel Cantone di Berna e poi esteso a tutta la Svizzera, il servizio gestiva un marchio e aveva elaborato la «Carta della cultura inclusiva» (Charta zur inklusiven Kultur).",
+          "Le risorse sviluppate dal servizio resteranno disponibili sul sito kulturinklusiv.ch."
+        ]
+      }
+    }
+  },
+  {
     "id": "2026-11-27-observatoire-romand-de-la-culture-le-cout-freine-la-formation-continue-de-81-des",
     "rubrique": "Suisse",
     "edition": "Matin",
