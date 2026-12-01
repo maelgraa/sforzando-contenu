@@ -1,5 +1,47 @@
 [
   {
+    "id": "2026-12-01-concours-paul-juon-le-quintette-eolys-hemu-l-emporte",
+    "categorie": "Auditions & concours",
+    "date": "2026-12-01",
+    "titre": "Concours Paul Juon : le quintette Éolys (HEMU) l'emporte",
+    "info": "La HEMU a annoncé le 24 novembre 2026 la victoire du quintette Éolys au Concours Paul Juon.",
+    "source": {
+      "label": "HEMU",
+      "url": "https://www.hemu.ch/lhemu/actualites/detail-des-actualites/news/detail/news/id/1070"
+    },
+    "traductions": {
+      "de": {
+        "titre": "Paul-Juon-Wettbewerb: Das Quintett Éolys (HEMU) gewinnt",
+        "info": "Die HEMU hat am 24. November 2026 den Sieg des Quintetts Éolys beim Paul-Juon-Wettbewerb bekanntgegeben."
+      },
+      "it": {
+        "titre": "Concorso Paul Juon: vince il quintetto Éolys (HEMU)",
+        "info": "La HEMU ha annunciato il 24 novembre 2026 la vittoria del quintetto Éolys al Concorso Paul Juon."
+      }
+    }
+  },
+  {
+    "id": "2026-12-01-monica-torti-hemu-prix-d-encouragement-artistique-2026-de-la-ville-de-morges",
+    "categorie": "Auditions & concours",
+    "date": "2026-12-01",
+    "titre": "Monica Torti (HEMU) : Prix d'encouragement artistique 2026 de la Ville de Morges",
+    "info": "La HEMU a annoncé le 25 novembre 2026 que Monica Torti remporte le Prix d'encouragement artistique 2026 de la Ville de Morges.",
+    "source": {
+      "label": "HEMU",
+      "url": "https://www.hemu.ch/lhemu/actualites/detail-des-actualites/news/detail/news/id/1071"
+    },
+    "traductions": {
+      "de": {
+        "titre": "Monica Torti (HEMU): Künstlerischer Förderpreis 2026 der Stadt Morges",
+        "info": "Die HEMU hat am 25. November 2026 bekanntgegeben, dass Monica Torti den künstlerischen Förderpreis 2026 der Stadt Morges erhält."
+      },
+      "it": {
+        "titre": "Monica Torti (HEMU): Premio d'incoraggiamento artistico 2026 della Città di Morges",
+        "info": "La HEMU ha annunciato il 25 novembre 2026 che Monica Torti vince il Premio d'incoraggiamento artistico 2026 della Città di Morges."
+      }
+    }
+  },
+  {
     "id": "2026-11-30-orchestra-della-svizzera-italiana-concours-de-violon-solo-des-seconds-violons-co",
     "categorie": "Auditions & concours",
     "date": "2026-11-30",

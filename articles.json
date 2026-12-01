@@ -1,5 +1,41 @@
 [
   {
+    "id": "2026-12-01-esther-hoppe-zhdk-la-violoniste-reprend-une-nouvelle-classe-de-violon-principal-",
+    "rubrique": "Suisse",
+    "edition": "Matin",
+    "date": "2026-12-01",
+    "titre": "Esther Hoppe (ZHdK) : la violoniste reprend une nouvelle classe de violon principal dès l'automne 2027",
+    "chapo": "La violoniste Esther Hoppe, professeure au Mozarteum de Salzbourg, devient enseignante de violon en branche principale au Departement Musik de la ZHdK à partir du semestre d'automne 2027, où elle reprend une nouvelle classe.",
+    "corps": [
+      "La Haute école d'art de Zurich (ZHdK) a nommé Esther Hoppe Hauptfachdozentin de violon au sein de son Departement Musik, annonce la Revue musicale suisse le 30 novembre 2026. Elle prendra en charge une nouvelle classe de violon dès le semestre d'automne 2027.",
+      "Formée à Bâle, Philadelphie et Londres, lauréate des concours Mozart de Salzbourg et ARD de Munich, Esther Hoppe enseigne le violon au Mozarteum de Salzbourg depuis 2013. Elle est directrice artistique de la Camerata Zürich depuis la saison 2025/26, joue en trio avec Ronald Brautigam et Christian Poltéra et a reçu un Prix suisse de musique en 2026."
+    ],
+    "sources": [
+      {
+        "label": "Revue musicale suisse",
+        "url": "https://www.musikzeitung.ch/news/2026/11/esther-hoppe-wird-an-der-zhdk-hauptfachdozentin"
+      }
+    ],
+    "traductions": {
+      "de": {
+        "titre": "Esther Hoppe (ZHdK): Die Geigerin übernimmt ab Herbst 2027 eine neue Hauptfachklasse Violine",
+        "chapo": "Die Geigerin Esther Hoppe, Professorin am Mozarteum Salzburg, wird ab dem Herbstsemester 2027 Hauptfachdozentin für Violine am Departement Musik der ZHdK und übernimmt dort eine neue Klasse.",
+        "corps": [
+          "Die Zürcher Hochschule der Künste (ZHdK) hat Esther Hoppe zur Hauptfachdozentin für Violine an ihrem Departement Musik ernannt, wie die Schweizer Musikzeitung am 30. November 2026 meldet. Ab dem Herbstsemester 2027 übernimmt sie eine neue Violinklasse.",
+          "Esther Hoppe, ausgebildet in Basel, Philadelphia und London und Preisträgerin des Mozart-Wettbewerbs Salzburg und des ARD-Wettbewerbs München, unterrichtet seit 2013 Violine am Mozarteum Salzburg. Seit der Saison 2025/26 ist sie künstlerische Leiterin der Camerata Zürich, spielt im Trio mit Ronald Brautigam und Christian Poltéra und erhielt 2026 einen Schweizer Musikpreis."
+        ]
+      },
+      "it": {
+        "titre": "Esther Hoppe (ZHdK): la violinista assume una nuova classe di violino principale dall'autunno 2027",
+        "chapo": "La violinista Esther Hoppe, professoressa al Mozarteum di Salisburgo, diventa docente di violino come materia principale al Departement Musik della ZHdK a partire dal semestre autunnale 2027, dove assume una nuova classe.",
+        "corps": [
+          "La Zürcher Hochschule der Künste (ZHdK) ha nominato Esther Hoppe Hauptfachdozentin di violino nel suo Departement Musik, riferisce la Rivista musicale svizzera il 30 novembre 2026. Dal semestre autunnale 2027 assumerà una nuova classe di violino.",
+          "Formatasi a Basilea, Filadelfia e Londra, vincitrice dei concorsi Mozart di Salisburgo e ARD di Monaco, Esther Hoppe insegna violino al Mozarteum di Salisburgo dal 2013. Dalla stagione 2025/26 è direttrice artistica della Camerata Zürich, suona in trio con Ronald Brautigam e Christian Poltéra e ha ricevuto un Premio svizzero di musica nel 2026."
+        ]
+      }
+    }
+  },
+  {
     "id": "2026-11-30-bale-ville-l-initiative-musikvielfalt-reclame-le-fair-pay-pour-tous-les-genres-m",
     "rubrique": "Politique culturelle",
     "edition": "Matin",
