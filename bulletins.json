@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-02-musikkollegium-un-alto-solo-avec-le-winterthurer-streichquartett-et-une-flute-so",
+    "categorie": "Auditions & concours",
+    "date": "2026-12-02",
+    "titre": "Musikkollegium : un alto solo avec le Winterthurer Streichquartett et une flûte solo au concours",
+    "info": "Le Musikkollegium Winterthur met au concours un poste d'alto solo avec le Winterthurer Streichquartett (50 %, candidatures jusqu'au 7 février 2027, audition le 20 mars 2027) et un poste de flûte solo avec obligation de piccolo (100 %, audition le 30 mars 2027) ; candidatures via muvac.",
+    "echeance": "2027-02-07",
+    "source": {
+      "label": "Musikkollegium Winterthur – Offene Stellen",
+      "url": "https://www.musikkollegium.ch/ueber-uns/offene-stellen"
+    },
+    "traductions": {
+      "de": {
+        "titre": "Musikkollegium: Solo-Bratsche mit dem Winterthurer Streichquartett und Solo-Flöte ausgeschrieben",
+        "info": "Das Musikkollegium Winterthur schreibt eine Stelle Solo-Bratsche mit Winterthurer Streichquartett (50 %, Bewerbung bis 7. Februar 2027, Probespiel am 20. März 2027) sowie eine Stelle Solo-Flöte mit Verpflichtung zu Piccolo (100 %, Probespiel am 30. März 2027) aus; Bewerbung über muvac."
+      },
+      "it": {
+        "titre": "Musikkollegium: a concorso una viola solista con il Winterthurer Streichquartett e un flauto solista",
+        "info": "Il Musikkollegium Winterthur mette a concorso un posto di viola solista con il Winterthurer Streichquartett (50 %, candidature entro il 7 febbraio 2027, audizione il 20 marzo 2027) e uno di flauto solista con obbligo di ottavino (100 %, audizione il 30 marzo 2027); candidature tramite muvac."
+      }
+    }
+  },
+  {
     "id": "2026-12-01-concours-paul-juon-le-quintette-eolys-hemu-l-emporte",
     "categorie": "Auditions & concours",
     "date": "2026-12-01",

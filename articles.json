@@ -1,5 +1,48 @@
 [
   {
+    "id": "2026-12-02-christian-leuenberger-suisa-nomme-ceo-il-succedera-a-andreas-wegelin-le-1er-juil",
+    "rubrique": "Associations",
+    "edition": "Matin",
+    "date": "2026-12-02",
+    "titre": "Christian Leuenberger (SUISA) : nommé CEO, il succédera à Andreas Wegelin le 1er juillet 2027",
+    "chapo": "La SUISA a annoncé le 30 novembre que son Conseil a nommé en septembre Christian Leuenberger au poste de CEO, qu'il reprendra le 1er juillet 2027 au départ à la retraite d'Andreas Wegelin.",
+    "corps": [
+      "Christian Leuenberger travaille à la SUISA depuis 2021 et dirige actuellement le département Finances et administration. La coopérative suisse des auteurs et éditeurs de musique a rendu compte de cette nomination dans son blog, en résumant les séances de juin et de septembre 2026 de son Conseil.",
+      "En septembre, le Conseil a aussi adopté à l'unanimité la stratégie 2027-2031, articulée en quatre domaines : légitimation et gouvernance, membres et clients, performance financière et pilotage, durabilité ; des objectifs mesurables permettront d'en suivre l'avancement chaque année. Il a également approuvé l'organigramme 2027 : dès janvier, la division Opérations est scindée en une division Membres, dirigée par Claudia Kempf, et une division Clients, dirigée par Toni Falzetta. Roman Camenzind présidera dès le 1er janvier 2027 le comité Finances et Controlling, à la suite de Philipp Schnyder von Wartensee.",
+      "Côté répartition, la Commission de répartition et des œuvres a demandé de réviser le point 6.3 du règlement (classification des émissions de télévision) et de modifier le point 4.2.1 : la pondération dépendra de la durée de diffusion et, pour la SSR, du type de programme. Ces changements entreront en vigueur après approbation par l'autorité de surveillance."
+    ],
+    "sources": [
+      {
+        "label": "SUISAblog – SUISA prépare l'avenir (30.11.2026)",
+        "url": "https://blog.suisa.ch/fr/suisa-prepare-lavenir/"
+      },
+      {
+        "label": "SUISAblog – SUISA sets its sights on the coming years",
+        "url": "https://blog.suisa.ch/en/suisa-sets-its-sights-on-the-coming-years/"
+      }
+    ],
+    "traductions": {
+      "de": {
+        "titre": "Christian Leuenberger (SUISA): Zum CEO ernannt, Nachfolger von Andreas Wegelin ab 1. Juli 2027",
+        "chapo": "Die SUISA hat am 30. November bekanntgegeben, dass ihr Vorstand im September Christian Leuenberger zum CEO ernannt hat; er übernimmt am 1. Juli 2027, wenn Andreas Wegelin in Pension geht.",
+        "corps": [
+          "Christian Leuenberger arbeitet seit 2021 bei der SUISA und leitet derzeit den Bereich Finanzen und Administration. Die Genossenschaft der Urheber und Verleger von Musik berichtete über die Ernennung in ihrem Blog, in einer Zusammenfassung der Vorstandssitzungen vom Juni und September 2026.",
+          "Im September verabschiedete der Vorstand zudem einstimmig die Strategie 2027–2031 mit vier Bereichen: Legitimation und Governance, Mitglieder und Kunden, finanzielle Leistung und Steuerung sowie Nachhaltigkeit; messbare Ziele sollen eine jährliche Überprüfung ermöglichen. Ebenfalls genehmigt wurde das Organigramm 2027: Ab Januar wird der Bereich Operations in einen Bereich Mitglieder unter der Leitung von Claudia Kempf und einen Bereich Kunden unter der Leitung von Toni Falzetta aufgeteilt. Roman Camenzind übernimmt ab 1. Januar 2027 den Vorsitz des Ausschusses Finanzen und Controlling von Philipp Schnyder von Wartensee.",
+          "Bei der Verteilung beantragte die Verteilungs- und Werkkommission eine Revision von Ziffer 6.3 des Reglements (Klassifizierung der TV-Sendungen) sowie eine Anpassung von Ziffer 4.2.1: Die Gewichtung soll von der Sendedauer und bei der SRG von der Art des Programms abhängen. Die Änderungen treten nach Genehmigung durch die Aufsichtsbehörde in Kraft."
+        ]
+      },
+      "it": {
+        "titre": "Christian Leuenberger (SUISA): nominato CEO, succederà ad Andreas Wegelin il 1° luglio 2027",
+        "chapo": "La SUISA ha annunciato il 30 novembre che il suo Consiglio ha nominato in settembre Christian Leuenberger CEO; entrerà in carica il 1° luglio 2027, al pensionamento di Andreas Wegelin.",
+        "corps": [
+          "Christian Leuenberger lavora alla SUISA dal 2021 e dirige attualmente il settore Finanze e amministrazione. La cooperativa svizzera degli autori ed editori di musica ha reso conto della nomina nel suo blog, riassumendo le sedute del Consiglio di giugno e settembre 2026.",
+          "In settembre il Consiglio ha inoltre approvato all'unanimità la strategia 2027-2031, articolata in quattro ambiti: legittimazione e governance, membri e clienti, performance finanziaria e gestione, sostenibilità; obiettivi misurabili permetteranno di verificarne l'avanzamento ogni anno. Approvato anche l'organigramma 2027: da gennaio la divisione Operations sarà suddivisa in una divisione Membri, diretta da Claudia Kempf, e una divisione Clienti, diretta da Toni Falzetta. Dal 1° gennaio 2027 Roman Camenzind presiederà il comitato Finanze e Controlling, succedendo a Philipp Schnyder von Wartensee.",
+          "Sul fronte della ripartizione, la Commissione di ripartizione e delle opere ha chiesto di rivedere il punto 6.3 del regolamento (classificazione delle trasmissioni televisive) e di modificare il punto 4.2.1: la ponderazione dipenderà dalla durata di diffusione e, per la SSR, dal tipo di programma. Le modifiche entreranno in vigore dopo l'approvazione dell'autorità di vigilanza."
+        ]
+      }
+    }
+  },
+  {
     "id": "2026-12-01-esther-hoppe-zhdk-la-violoniste-reprend-une-nouvelle-classe-de-violon-principal-",
     "rubrique": "Suisse",
     "edition": "Matin",
