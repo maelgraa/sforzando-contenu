@@ -1,5 +1,69 @@
 [
   {
+    "id": "2026-12-03-winterthur-cor-3-et-trombone-basse-a-mi-temps-auditions-les-19-et-20-fevrier-202",
+    "categorie": "Auditions & concours",
+    "date": "2026-12-03",
+    "titre": "Winterthur : cor 3 et trombone basse à mi-temps, auditions les 19 et 20 février 2027",
+    "info": "Le Musikkollegium Winterthur met au concours un poste de cor 3 à 50 % (audition le 19 février 2027) et un poste de trombone 3 / trombone basse à 50 % (audition le 20 février 2027) ; candidatures jusqu'au 27 décembre 2026.",
+    "echeance": "2026-12-27",
+    "source": {
+      "label": "Musikkollegium Winterthur — Offene Stellen",
+      "url": "https://www.musikkollegium.ch/ueber-uns/offene-stellen"
+    },
+    "traductions": {
+      "de": {
+        "titre": "Winterthur: 3. Horn und Bassposaune zu 50 %, Probespiele am 19. und 20. Februar 2027",
+        "info": "Das Musikkollegium Winterthur schreibt eine Stelle 3. Horn zu 50 % (Probespiel am 19. Februar 2027) und eine Stelle 3. Posaune / Bassposaune zu 50 % (Probespiel am 20. Februar 2027) aus; Bewerbungen bis 27. Dezember 2026."
+      },
+      "it": {
+        "titre": "Winterthur: terzo corno e trombone basso al 50 %, audizioni il 19 e 20 febbraio 2027",
+        "info": "Il Musikkollegium Winterthur mette a concorso un posto di terzo corno al 50 % (audizione il 19 febbraio 2027) e un posto di terzo trombone / trombone basso al 50 % (audizione il 20 febbraio 2027); candidature entro il 27 dicembre 2026."
+      }
+    }
+  },
+  {
+    "id": "2026-12-03-tonhalle-un-poste-en-mediation-musicale-a-80-des-mars-2027",
+    "categorie": "Emplois & enseignement",
+    "date": "2026-12-03",
+    "titre": "Tonhalle : un poste en médiation musicale à 80 % dès mars 2027",
+    "info": "La Tonhalle-Gesellschaft Zürich cherche un·e collaborateur·rice en médiation musicale (Musikvermittlung) à 80 %, pour le 1er mars 2027 ou à convenir.",
+    "source": {
+      "label": "Tonhalle-Orchester Zürich — News",
+      "url": "https://tonhalle-orchester.ch/news/mitarbeiter-in-musikvermittlung-gesucht-2027/"
+    },
+    "traductions": {
+      "de": {
+        "titre": "Tonhalle: Stelle in der Musikvermittlung zu 80 % ab März 2027",
+        "info": "Die Tonhalle-Gesellschaft Zürich sucht eine*n Mitarbeiter*in Musikvermittlung zu 80 %, per 1. März 2027 oder nach Vereinbarung."
+      },
+      "it": {
+        "titre": "Tonhalle: un posto nella mediazione musicale all'80 % da marzo 2027",
+        "info": "La Tonhalle-Gesellschaft Zürich cerca un/una collaboratore/trice per la mediazione musicale (Musikvermittlung) all'80 %, dal 1° marzo 2027 o da convenire."
+      }
+    }
+  },
+  {
+    "id": "2026-12-03-joao-martins-zhdk-premier-prix-du-concours-de-chefs-de-ch-ur-jazeps-vitols-a-rig",
+    "categorie": "Auditions & concours",
+    "date": "2026-12-03",
+    "titre": "João Martins (ZHdK) : premier prix du concours de chefs de chœur Jāzeps Vītols à Riga",
+    "info": "Le chef de chœur portugais João Martins, diplômé de la ZHdK, a remporté le 27 novembre 2026 le premier prix du 7e Concours international de chefs de chœur « Jāzeps Vītols » à Riga, face à cinq autres finalistes.",
+    "source": {
+      "label": "ZHdK — Departement Musik, News",
+      "url": "https://www.zhdk.ch/zhdk-departement-musik-news-6042"
+    },
+    "traductions": {
+      "de": {
+        "titre": "João Martins (ZHdK): Erster Preis am Chordirigentenwettbewerb Jāzeps Vītols in Riga",
+        "info": "Der portugiesische Chorleiter João Martins, Absolvent der ZHdK, hat am 27. November 2026 den ersten Preis des 7. Internationalen Chordirigenten-Wettbewerbs «Jāzeps Vītols» in Riga gewonnen, gegen fünf weitere Finalisten."
+      },
+      "it": {
+        "titre": "João Martins (ZHdK): primo premio al concorso per direttori di coro Jāzeps Vītols a Riga",
+        "info": "Il direttore di coro portoghese João Martins, diplomato alla ZHdK, ha vinto il 27 novembre 2026 il primo premio del 7° Concorso internazionale per direttori di coro «Jāzeps Vītols» a Riga, davanti ad altri cinque finalisti."
+      }
+    }
+  },
+  {
     "id": "2026-12-02-musikkollegium-un-alto-solo-avec-le-winterthurer-streichquartett-et-une-flute-so",
     "categorie": "Auditions & concours",
     "date": "2026-12-02",
