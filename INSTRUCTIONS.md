@@ -55,6 +55,11 @@ sans inventer de faits.
 - **Anti-doublons** : avant de rédiger, lis les titres des 21 derniers jours dans `articles.json`, `bulletins.json`
   et `historique-lovable.json`. Ne reprends pas ces sujets, même reformulés. Seul un fait réellement nouveau,
   établi dans les pages lues et annoncé dans le titre, justifie une nouvelle publication.
+  Pour tout fait antérieur aux 7 derniers jours (même s'il est rapporté par un article récent, par exemple un compte
+  rendu), cherche ses noms clés (événement, lieu, personne, institution) dans **tout l'historique** de ces trois
+  fichiers, titres et chapôs compris, pas seulement sur 21 jours (ex. : `grep -i "brighton" articles.json`).
+  S'il a déjà été traité, ne le republie pas. (Le 08.12.2026, un article sur la conférence FIM de Brighton a dû être
+  retiré : il avait déjà été publié le 23.10.2026.)
 - Si rien n'est pertinent, le brouillon contient des listes vides. C'est une issue normale.
 
 Écris le brouillon dans un fichier temporaire hors du dépôt, au format :
