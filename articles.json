@@ -1,45 +1,5 @@
 [
   {
-    "id": "2026-12-08-fim-a-brighton-les-syndicats-de-musicien-nes-reclament-les-memes-droits-sociaux-",
-    "rubrique": "Syndical",
-    "edition": "Matin",
-    "date": "2026-12-08",
-    "titre": "FIM : à Brighton, les syndicats de musicien·nes réclament les mêmes droits sociaux pour les freelances",
-    "chapo": "La 2e Conférence internationale des freelances de la Fédération internationale des musiciens (FIM), réunie les 21 et 22 octobre à Brighton avec trois délégués de l'USDAM, a adopté une déclaration finale qui exige pour les musicien·nes indépendant·es un accès égal au droit du travail, à la sécurité sociale et à la représentation collective, rapporte la Revue musicale suisse le 5 décembre.",
-    "corps": [
-      "Des syndicalistes d'Europe, d'Amérique du Nord et du Sud et d'Afrique ont débattu pendant deux jours, autour d'une dizaine d'exposés, de rémunération équitable, de protection juridique, de représentation syndicale, de carrières « de portefeuille » durables et de stabilité des revenus. Plus de la moitié des participant·es appartenaient au syndicat anglais. Le vice-président de la FIM, Beat Santschi, a animé une table ronde internationale sur la possibilité de vivre de la musique live en période économique difficile.",
-      "Outre l'égalité d'accès aux droits sociaux, la déclaration finale demande une rémunération équitable, des contrats transparents, une protection contre la discrimination, le harcèlement et les conditions précaires, ainsi que des règles contraignantes sur l'intelligence artificielle garantissant les droits et la rémunération des artistes. Selon le compte rendu de Laurent Mettraux, l'USDAM intégrera les enseignements de Brighton dans son travail ; le texte relève aussi que les musicien·nes canadien·nes attendent en moyenne environ 13 mois les documents nécessaires pour se produire aux États-Unis."
-    ],
-    "sources": [
-      {
-        "label": "Revue musicale suisse — Internationale Konferenz der Freelance-Musiker*innen (5.12.2026)",
-        "url": "https://www.musikzeitung.ch/en/basis/smv/2026/12/internationale-konferenz-der-freelance-musikerinnen"
-      },
-      {
-        "label": "USDAM — Conférence internationale de la FIM (22.10.2026)",
-        "url": "https://smv.ch/en/fim/internationale-konferenz-gemeinsam-fuer-starke-rechte-freischaffender-musikerinnen/"
-      }
-    ],
-    "traductions": {
-      "de": {
-        "titre": "FIM: In Brighton fordern die Musikergewerkschaften gleiche soziale Rechte für Freischaffende",
-        "chapo": "Die 2. Internationale Freelance-Konferenz der Internationalen Musikerföderation (FIM), die am 21. und 22. Oktober in Brighton mit drei Delegierten des SMV tagte, hat eine Schlusserklärung verabschiedet, die für freischaffende Musikerinnen und Musiker gleichen Zugang zu Arbeitsrecht, sozialer Sicherheit und kollektiver Vertretung verlangt, wie die Schweizer Musikzeitung am 5. Dezember berichtet.",
-        "corps": [
-          "Gewerkschafterinnen und Gewerkschafter aus Europa, Nord- und Südamerika und Afrika diskutierten während zwei Tagen und rund zehn Referaten über faire Vergütung, rechtlichen Schutz, gewerkschaftliche Vertretung, nachhaltige «Portfolio-Karrieren» und Einkommensstabilität. Mehr als die Hälfte der Teilnehmenden gehörte der englischen Gewerkschaft an. FIM-Vizepräsident Beat Santschi moderierte ein internationales Podium zur Frage, ob man in wirtschaftlich schwierigen Zeiten von Live-Musik leben kann.",
-          "Neben gleichem Zugang zu sozialen Rechten verlangt die Schlusserklärung faire Vergütung, transparente Verträge, Schutz vor Diskriminierung, Belästigung und prekären Bedingungen sowie verbindliche Regeln zur künstlichen Intelligenz, die Rechte und Vergütung der Kunstschaffenden sichern. Laut dem Bericht von Laurent Mettraux wird der SMV die Erkenntnisse aus Brighton in seine Arbeit einfliessen lassen; der Text hält zudem fest, dass kanadische Musikerinnen und Musiker durchschnittlich rund 13 Monate auf die Dokumente für Auftritte in den USA warten."
-        ]
-      },
-      "it": {
-        "titre": "FIM: a Brighton i sindacati dei musicisti chiedono gli stessi diritti sociali per i freelance",
-        "chapo": "La 2a Conferenza internazionale dei freelance della Federazione internazionale dei musicisti (FIM), riunita il 21 e 22 ottobre a Brighton con tre delegati dell'SMV, ha adottato una dichiarazione finale che chiede per i musicisti indipendenti parità di accesso al diritto del lavoro, alla sicurezza sociale e alla rappresentanza collettiva, riferisce la Schweizer Musikzeitung il 5 dicembre.",
-        "corps": [
-          "Sindacalisti di Europa, America del Nord e del Sud e Africa hanno discusso per due giorni, con una decina di relazioni, di remunerazione equa, tutela giuridica, rappresentanza sindacale, carriere «a portafoglio» sostenibili e stabilità dei redditi. Più della metà dei partecipanti apparteneva al sindacato inglese. Il vicepresidente della FIM Beat Santschi ha moderato una tavola rotonda internazionale sulla possibilità di vivere di musica dal vivo in tempi economicamente difficili.",
-          "Oltre alla parità di accesso ai diritti sociali, la dichiarazione finale chiede una remunerazione equa, contratti trasparenti, protezione da discriminazioni, molestie e condizioni precarie, nonché regole vincolanti sull'intelligenza artificiale che garantiscano i diritti e la remunerazione degli artisti. Secondo il resoconto di Laurent Mettraux, l'SMV integrerà gli insegnamenti di Brighton nel proprio lavoro; il testo rileva inoltre che i musicisti canadesi attendono in media circa 13 mesi i documenti necessari per esibirsi negli Stati Uniti."
-        ]
-      }
-    }
-  },
-  {
     "id": "2026-12-07-conseil-federal-il-soutient-la-limitation-des-licences-directes-de-droits-d-aute",
     "rubrique": "Politique culturelle",
     "edition": "Matin",
