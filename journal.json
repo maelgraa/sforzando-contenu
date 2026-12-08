@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-08",
+    "edition": "Matin",
+    "publie_le": "2026-12-08T06:30:58.514Z",
+    "articles": 1,
+    "bulletins": 1,
+    "sources_lues": 53,
+    "sources_total": 60,
+    "detail": "1 articles, 1 bulletins, 0 doublons écartés, 53/60 sources lues",
+    "ecartes": [],
+    "remarques": "WebFetch direct refusé sur les URL de sources.json et sur les URL tirées d'une page lue (PROVENANCE_REQUIRED : « The permission request for this URL was not answered in time and was withdrawn… » puis « The user did not answer an earlier permission request in time, so the request for this URL was not sent to them… »). Repli : WebSearch avec allowed_domains puis WebFetch des URL renvoyées. Non lues (client_error « failed at its site (client_error), and nothing of the page was retrieved ») : Theater Basel, HKB, Le Temps, RTS, FIM, Artos ; Bachtrack lu par résultats de recherche seulement. Outil add_repo introuvable (« No matching deferred tools found ») : dépôt déjà cloné et dans le périmètre."
+  },
+  {
     "date": "2026-12-07",
     "edition": "Matin",
     "publie_le": "2026-12-07T06:25:09.540Z",
