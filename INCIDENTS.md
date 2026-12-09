@@ -1,5 +1,16 @@
 # Incidents de veille
 
+## 2026-12-09 — Édition du matin
+
+- **WebFetch (lecture directe des URL de sources.json)** : refusé de façon répétée (session principale et sous-agents).
+  - Session principale (osr.ch) : `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The permission request for this URL was not answered in time and was withdrawn. A link that WebSearch returns can usually be fetched without asking the user, so search for the page, then fetch the result link, even if it is this same URL. If you cannot find the page that way, ask the user to include the URL in a message, or retry once they reply: a retry sends them a new permission request and waits for them again."}`
+  - Sous-agents (liens trouvés dans des pages lues) : `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The user did not answer an earlier permission request in time, so the request for this URL was not sent to them. Do not retry. Continue without this page and report the blocked URL in your findings."}`
+  - URL bloquées notamment : tobs.ch (Jahresausklang, offene Stellen), gtg.ch/actualites/ et articles (Danielle Borst, Fondation OTIUM), barocchistiecoro.ch (redirection du Coro RSI), hemu.ch news id/1074, musik-akademie.ch (Leiter Musikschule Jazz, Spendolini), PDF Bühnen Bern (Urbański), muvac (OSR), articles Tonhalle (Swiss Re, Ilona Schmiel, Generalversammlung, Musikvermittlung), suisseculture.ch (finances fédérales, droits d'auteur lors des concerts), prohelvetia.ch (culture en mutation).
+  - Contournement : WebSearch avec `allowed_domains`, puis WebFetch des URL renvoyées. 60/60 sources lues, dont 7 par extraits de recherche seulement.
+- **Lecture par extraits seulement** : OCG (`{"error_type":"ROBOTS_UNREACHABLE","source":"target","message":"This site's rules for automated access (robots.txt) could not be read, so the page was not fetched. Possible causes: the site had an error or did not answer in time, or the web address does not exist."}`) ; Theater Basel (/en/medien, /fr/medias, /de/jobs), HKB (eignungspruefungen-musik), Le Temps, RTS, FIM, Artos (`Not fetched: <url> failed at its site (client_error), and nothing of the page was retrieved.`) ; RSI (redirection bloquée, voir ci-dessus). Sinfonietta /actualites/ : `client_error` (page de recrutement lue).
+- **Sujets non vérifiables** : RTS « Genève et Lausanne : des orchestres éphémères contre l'austérité » et Le Temps « Subventions culturelles : à Genève, l'OCG appelle à l'aide » (`client_error`).
+- **add_repo** : outil introuvable via ToolSearch (« No matching deferred tools found ») ; le dépôt était déjà cloné et dans le périmètre.
+
 ## 2026-12-08 — Édition du matin
 
 - **WebFetch (lecture directe des URL de sources.json)** : refusé de façon répétée.
