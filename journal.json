@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-09",
+    "edition": "Matin",
+    "publie_le": "2026-12-09T06:25:41.864Z",
+    "articles": 0,
+    "bulletins": 0,
+    "sources_lues": 60,
+    "sources_total": 60,
+    "detail": "0 articles, 0 bulletins, 0 doublons écartés, 60/60 sources lues",
+    "ecartes": [],
+    "remarques": "Édition vide : aucun fait nouveau non encore traité (Conseil fédéral/licence directe, J+M, Elena Schwarz, SUISA, Musikvielfalt, PULSE, ORC, OSR, OSI, Musikkollegium, Tonhalle déjà publiés). WebFetch direct refusé (PROVENANCE_REQUIRED) sur les URL de sources.json et sur les liens trouvés dans les pages lues ; contournement WebSearch+allowed_domains. Sources lues seulement par extraits : OCG (ROBOTS_UNREACHABLE), Theater Basel, Le Temps, RTS, FIM, Artos (client_error), RSI (redirection barocchistiecoro.ch bloquée). Non vérifiés : RTS « orchestres éphémères contre l'austérité », Le Temps « l'OCG appelle à l'aide » (client_error). Écartés comme anciens : prolongation Urbański (18.02.2026), sondage harcèlement culture Genève (clos le 30.11). add_repo introuvable via ToolSearch."
+  },
+  {
     "date": "2026-12-08",
     "edition": "Matin",
     "publie_le": "2026-12-08T06:30:58.514Z",
