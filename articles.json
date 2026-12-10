@@ -1,5 +1,80 @@
 [
   {
+    "id": "2026-12-10-suisa-le-rapport-music-matters-chiffre-jusqu-a-27-de-pertes-de-revenus-pour-les-",
+    "rubrique": "Politique culturelle",
+    "edition": "Matin",
+    "date": "2026-12-10",
+    "titre": "SUISA : le rapport « Music Matters » chiffre jusqu'à 27 % de pertes de revenus pour les musicien·nes, surtout à cause de l'IA",
+    "chapo": "La coopérative de droits d'auteur SUISA a publié cette semaine le rapport « Music Matters », qui prévoit jusqu'à 27 % de pertes de revenus pour les musicien·nes ces prochaines années et réclame une solution légale contre l'entraînement des IA sur la musique sans licence.",
+    "corps": [
+      "Selon la Revue musicale suisse (RMS), qui en rend compte le 9 décembre, le rapport rappelle le poids de la musique en Suisse : 98 % de la population en écoute, environ deux tiers vont au concert, et le marché de la musique enregistrée a récemment généré près de 260 millions de francs par an. Il met en garde contre des pertes de revenus pouvant atteindre 27 % pour les musicien·nes dans les années à venir, principalement à cause des morceaux générés par IA qui inondent les plateformes de streaming.",
+      "SUISA s'oppose à l'entraînement des intelligences artificielles sur de la musique créée par des humains sans licence ni rémunération, en citant notamment le générateur Suno, et annonce qu'elle défendra une solution légale protégeant les ayants droit.",
+      "Le Parlement doit bientôt se pencher sur une réforme du droit d'auteur : le Département fédéral de justice et police de Beat Jans prépare un projet à la suite d'une motion de Petra Gössi (PLR/SZ). Selon la RMS, une première version de la motion, qui exigeait le consentement exprès des ayants droit pour l'entraînement des IA, a été affaiblie après la mise en garde de plus de 80 professeurs de l'EPF."
+    ],
+    "sources": [
+      {
+        "label": "Revue musicale suisse (RMS) — SUISA will KI-Firmen zahlen lassen (09.12.2026)",
+        "url": "https://www.musikzeitung.ch/en/politik/2026/12/suisa-will-ki-firmen-zahlen-lassen"
+      }
+    ],
+    "traductions": {
+      "de": {
+        "titre": "SUISA: Bericht «Music Matters» rechnet mit bis zu 27 % Einkommensverlusten für Musikerinnen und Musiker, vor allem wegen KI",
+        "chapo": "Die Urheberrechtsgenossenschaft SUISA hat diese Woche den Bericht «Music Matters» veröffentlicht, der für Musikerinnen und Musiker in den kommenden Jahren Einkommensverluste von bis zu 27 % erwartet und eine gesetzliche Lösung gegen das Training von KI mit Musik ohne Lizenz fordert.",
+        "corps": [
+          "Laut der Schweizer Musikzeitung (SMZ), die am 9. Dezember darüber berichtet, unterstreicht der Bericht das Gewicht der Musik in der Schweiz: 98 % der Bevölkerung hören Musik, rund zwei Drittel besuchen Konzerte, und der Markt für aufgenommene Musik erzielte zuletzt knapp 260 Millionen Franken pro Jahr. Er warnt vor Einkommensverlusten von bis zu 27 % für Musikerinnen und Musiker in den kommenden Jahren, hauptsächlich wegen KI-generierter Songs, die die Streamingdienste überschwemmen.",
+          "Die SUISA wendet sich gegen das Training künstlicher Intelligenz mit von Menschen geschaffener Musik ohne Lizenz und Vergütung, nennt namentlich den Generator Suno und kündigt an, sich für eine gesetzliche Lösung zum Schutz der Rechteinhaber einzusetzen.",
+          "Das Parlament wird sich bald mit einer Urheberrechtsrevision befassen: Das Eidgenössische Justiz- und Polizeidepartement von Beat Jans arbeitet eine Vorlage aus, ausgelöst durch eine Motion von Petra Gössi (FDP/SZ). Laut SMZ wurde eine erste Fassung der Motion, die die ausdrückliche Zustimmung der Rechteinhaber für das KI-Training verlangte, abgeschwächt, nachdem über 80 ETH-Professoren davor gewarnt hatten."
+        ]
+      },
+      "it": {
+        "titre": "SUISA: il rapporto «Music Matters» prevede fino al 27 % di perdite di reddito per i musicisti, soprattutto a causa dell'IA",
+        "chapo": "La cooperativa per i diritti d'autore SUISA ha pubblicato questa settimana il rapporto «Music Matters», che prevede per i musicisti perdite di reddito fino al 27 % nei prossimi anni e chiede una soluzione legale contro l'addestramento delle IA sulla musica senza licenza.",
+        "corps": [
+          "Secondo la Rivista musicale svizzera (Schweizer Musikzeitung), che ne riferisce il 9 dicembre, il rapporto ricorda il peso della musica in Svizzera: il 98 % della popolazione ascolta musica, circa due terzi vanno ai concerti e il mercato della musica registrata ha generato di recente quasi 260 milioni di franchi all'anno. Avverte di perdite di reddito fino al 27 % per i musicisti nei prossimi anni, principalmente a causa dei brani generati dall'IA che invadono le piattaforme di streaming.",
+          "SUISA si oppone all'addestramento delle intelligenze artificiali su musica creata da esseri umani senza licenza né compenso, citando in particolare il generatore Suno, e annuncia che si batterà per una soluzione legale a tutela dei titolari dei diritti.",
+          "Il Parlamento dovrà presto occuparsi di una revisione del diritto d'autore: il Dipartimento federale di giustizia e polizia di Beat Jans prepara un progetto in seguito a una mozione di Petra Gössi (PLR/SZ). Secondo la rivista, una prima versione della mozione, che esigeva il consenso esplicito dei titolari dei diritti per l'addestramento delle IA, è stata indebolita dopo l'avvertimento di oltre 80 professori del Politecnico federale."
+        ]
+      }
+    }
+  },
+  {
+    "id": "2026-12-10-kathrin-martelli-zurcher-kammerorchester-elle-quitte-la-presidence-de-l-associat",
+    "rubrique": "Associations",
+    "edition": "Matin",
+    "date": "2026-12-10",
+    "titre": "Kathrin Martelli (Zürcher Kammerorchester) : elle quitte la présidence de l'association, Esther Girsberger et Stefan Tönz lui succèdent",
+    "chapo": "Kathrin Martelli quitte la présidence du Zürcher Kammerorchester-Verein après sept ans, a annoncé l'orchestre le 9 décembre 2026 ; une coprésidence formée d'Esther Girsberger et de Stefan Tönz reprend la direction de l'association.",
+    "corps": [
+      "Kathrin Martelli a présidé l'association du Zürcher Kammerorchester (ZKO) pendant sept ans et siégé seize ans au total à son comité. Elle explique vouloir laisser la place à de nouvelles idées et compétences, et reste proche de l'orchestre. Le ZKO retient de son mandat la traversée de la crise du Covid-19, la recherche de nouvelles sources de financement, l'entretien du réseau de sponsors et la hausse des subventions publiques.",
+      "La nouvelle coprésidence réunit Esther Girsberger et Stefan Tönz, qui apportent selon l'orchestre des compétences juridiques, entrepreneuriales et musicales. La date d'entrée en fonction n'est pas précisée."
+    ],
+    "sources": [
+      {
+        "label": "Zürcher Kammerorchester — Wechsel an der Spitze des Zürcher Kammerorchester-Vereins (09.12.2026)",
+        "url": "https://zko.ch/berichte/wechsel-an-der-spitze-der-zuercher-kammerorchester-vereins/"
+      }
+    ],
+    "traductions": {
+      "de": {
+        "titre": "Kathrin Martelli (Zürcher Kammerorchester): Sie tritt als Vereinspräsidentin zurück, Esther Girsberger und Stefan Tönz folgen",
+        "chapo": "Kathrin Martelli tritt nach sieben Jahren als Präsidentin des Zürcher Kammerorchester-Vereins zurück, wie das Orchester am 9. Dezember 2026 mitteilte; ein Co-Präsidium aus Esther Girsberger und Stefan Tönz übernimmt die Führung des Vereins.",
+        "corps": [
+          "Kathrin Martelli präsidierte den Verein des Zürcher Kammerorchesters (ZKO) sieben Jahre lang und gehörte dem Vorstand insgesamt 16 Jahre an. Sie will Raum für neue Ideen und Kompetenzen schaffen und bleibt dem Orchester verbunden. Das ZKO hebt aus ihrer Amtszeit die Bewältigung der Covid-19-Krise, die Erschliessung neuer Finanzierungsquellen, die Pflege des Sponsorennetzwerks und die Erhöhung der öffentlichen Subventionen hervor.",
+          "Das neue Co-Präsidium besteht aus Esther Girsberger und Stefan Tönz, die laut Orchester juristische, unternehmerische und musikalische Kompetenzen mitbringen. Das Datum des Amtsantritts wird nicht genannt."
+        ]
+      },
+      "it": {
+        "titre": "Kathrin Martelli (Zürcher Kammerorchester): lascia la presidenza dell'associazione, le succedono Esther Girsberger e Stefan Tönz",
+        "chapo": "Kathrin Martelli lascia dopo sette anni la presidenza dello Zürcher Kammerorchester-Verein, ha annunciato l'orchestra il 9 dicembre 2026; una copresidenza formata da Esther Girsberger e Stefan Tönz assume la guida dell'associazione.",
+        "corps": [
+          "Kathrin Martelli ha presieduto l'associazione dello Zürcher Kammerorchester (ZKO) per sette anni e ha fatto parte del comitato per sedici anni in tutto. Vuole lasciare spazio a nuove idee e competenze e resta vicina all'orchestra. Del suo mandato lo ZKO ricorda il superamento della crisi del Covid-19, la ricerca di nuove fonti di finanziamento, la cura della rete di sponsor e l'aumento dei sussidi pubblici.",
+          "La nuova copresidenza riunisce Esther Girsberger e Stefan Tönz, che secondo l'orchestra apportano competenze giuridiche, imprenditoriali e musicali. La data di entrata in carica non è precisata."
+        ]
+      }
+    }
+  },
+  {
     "id": "2026-12-07-conseil-federal-il-soutient-la-limitation-des-licences-directes-de-droits-d-aute",
     "rubrique": "Politique culturelle",
     "edition": "Matin",

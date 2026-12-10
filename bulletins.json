@@ -1,5 +1,48 @@
 [
   {
+    "id": "2026-12-10-sinfonietta-de-lausanne-concours-de-violon-2-co-solo-le-1er-fevrier-2027",
+    "categorie": "Auditions & concours",
+    "date": "2026-12-10",
+    "titre": "Sinfonietta de Lausanne : concours de violon 2 co-solo le 1er février 2027",
+    "info": "Le Sinfonietta de Lausanne met au concours un poste de violon 2 co-solo ; candidatures jusqu'au dimanche 17 janvier 2027, concours le lundi 1er février 2027 à Lausanne.",
+    "echeance": "2027-01-17",
+    "source": {
+      "label": "Sinfonietta de Lausanne — Concours d'orchestre",
+      "url": "https://www.sinfonietta.ch/concours-dorchestre-6/"
+    },
+    "traductions": {
+      "de": {
+        "titre": "Sinfonietta de Lausanne: Probespiel für 2. Violine Co-Solo am 1. Februar 2027",
+        "info": "Die Sinfonietta de Lausanne schreibt eine Stelle für 2. Violine Co-Solo aus; Bewerbungen bis Sonntag, 17. Januar 2027, Probespiel am Montag, 1. Februar 2027, in Lausanne."
+      },
+      "it": {
+        "titre": "Sinfonietta de Lausanne: concorso per violino 2 co-solista il 1° febbraio 2027",
+        "info": "La Sinfonietta de Lausanne mette a concorso un posto di violino 2 co-solista; candidature entro domenica 17 gennaio 2027, concorso lunedì 1° febbraio 2027 a Losanna."
+      }
+    }
+  },
+  {
+    "id": "2026-12-10-theater-basel-174-000-spectateurs-payants-et-un-resultat-positif-en-2025-26",
+    "categorie": "Annonces économiques",
+    "date": "2026-12-10",
+    "titre": "Theater Basel : 174 000 spectateurs payants et un résultat positif en 2025/26",
+    "info": "Selon son rapport de gestion 2025/26 publié le 24 novembre, le Theater Basel a accueilli environ 174 000 spectateurs payants (+9 %) ; les recettes de billetterie ont augmenté d'environ 840 000 francs pour atteindre 7,6 millions, le niveau le plus élevé depuis sept ans, et l'exercice se solde par un résultat positif.",
+    "source": {
+      "label": "Theater Basel — Médias (communiqué Geschäftsbericht 25/26, 24.11.2026)",
+      "url": "https://www.theater-basel.ch/fr/medias"
+    },
+    "traductions": {
+      "de": {
+        "titre": "Theater Basel: 174 000 zahlende Zuschauende und ein positives Ergebnis 2025/26",
+        "info": "Laut dem am 24. November veröffentlichten Geschäftsbericht 2025/26 verzeichnete das Theater Basel rund 174 000 zahlende Zuschauende (+9 %); die Vorstellungseinnahmen stiegen um rund 840 000 Franken auf 7,6 Millionen, den höchsten Stand seit sieben Jahren, und das Geschäftsjahr schliesst mit einem positiven Ergebnis."
+      },
+      "it": {
+        "titre": "Theater Basel: 174 000 spettatori paganti e un risultato positivo nel 2025/26",
+        "info": "Secondo il rapporto di gestione 2025/26 pubblicato il 24 novembre, il Theater Basel ha accolto circa 174 000 spettatori paganti (+9 %); gli incassi della biglietteria sono aumentati di circa 840 000 franchi raggiungendo 7,6 milioni, il livello più alto da sette anni, e l'esercizio si chiude con un risultato positivo."
+      }
+    }
+  },
+  {
     "id": "2026-12-08-ipek-karataylioglu-hemu-deuxieme-flute-au-royal-stockholm-philharmonic-orchestra",
     "categorie": "Emplois & enseignement",
     "date": "2026-12-08",
