@@ -1,5 +1,17 @@
 # Incidents de veille
 
+## 2026-12-10 — Édition du matin
+
+- **WebFetch (lecture directe des URL de sources.json)** : refusé de façon répétée (session principale et sous-agents).
+  - Session principale (osr.ch, musikzeitung.ch) : `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The user did not answer an earlier permission request in time, so the request for this URL was not sent to them. A link that WebSearch returns can usually be fetched without asking the user, so search for the page, then fetch the result link, even if it is this same URL. If you cannot find the page that way, ask the user to include the URL in a message, or retry once they reply: a retry sends them a new permission request and waits for them again."}`
+  - Session principale (smv.ch/fr/) : `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The permission request for this URL was not answered in time and was withdrawn. A link that WebSearch returns can usually be fetched without asking the user, so search for the page, then fetch the result link, even if it is this same URL. If you cannot find the page that way, ask the user to include the URL in a message, or retry once they reply: a retry sends them a new permission request and waits for them again."}`
+  - Sous-agents : `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The user did not answer an earlier permission request in time, so the request for this URL was not sent to them. Do not retry. Continue without this page and report the blocked URL in your findings."}`
+  - URL bloquées notamment : tonhalle-orchester.ch (accueil, news sponsoring), PDF Urbański Bühnen Bern, zko.ch/news/berichte/, tobs.ch (/now, offene Stellen, Jahresausklang), locg.ch/fr/explorer, barocchistiecoro.ch (redirection Coro RSI), gtg.ch/actualites/un-opera-pour-le-21e-siecle/, lucernefestival.ch/en/news/256, hem.hesge.ch (nouveaux enseignants 2027-2028, operalabch), musikzeitung.ch (« Mit Kebab und Kadenzen in die Königsklasse »).
+  - Contournement : WebSearch avec `allowed_domains`, puis WebFetch des URL renvoyées. 60/60 sources lues, dont certaines par extraits seulement.
+- **Lecture par extraits seulement** : HKB, RMSR ; Le Temps, RTS, Artos (`Not fetched: <url> failed at its site (client_error), and nothing of the page was retrieved.`). Même `client_error` sur sing-akademie.ch/portfolio_page/audition-2026/ et theater-basel.ch/de/jobs.
+- **Sujet non vérifiable** : décès de La Monte Young (titres SRF, RTS et Le Temps seulement ; textes illisibles), non publié.
+- **add_repo** : outil introuvable via ToolSearch (« No matching deferred tools found ») ; le dépôt était déjà cloné et dans le périmètre.
+
 ## 2026-12-09 — Édition du matin
 
 - **WebFetch (lecture directe des URL de sources.json)** : refusé de façon répétée (session principale et sous-agents).
