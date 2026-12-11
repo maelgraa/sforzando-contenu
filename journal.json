@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-11",
+    "edition": "Matin",
+    "publie_le": "2026-12-11T06:25:41.890Z",
+    "articles": 1,
+    "bulletins": 0,
+    "sources_lues": 59,
+    "sources_total": 60,
+    "detail": "1 articles, 0 bulletins, 0 doublons écartés, 59/60 sources lues",
+    "ecartes": [],
+    "remarques": "WebFetch direct refusé (PROVENANCE_REQUIRED : « The permission request for this URL was not answered in time and was withdrawn… » en session principale ; « The user did not answer an earlier permission request in time, so the request for this URL was not sent to them. Do not retry… » en sous-agents). Repli WebSearch avec allowed_domains puis WebFetch des résultats. Non lue : Luzerner Sinfonieorchester (/de/jobs/ bloquée, recherche sans résultat utile). Par extraits seulement : Pro Helvetia, Le Temps, RTS, RMSR, RSI (redirection 302 vers barocchistiecoro.ch bloquée), HKB, Artos (fiches : client_error). Écartés : budget fédéral 2027 (aucun lien culture établi, dates contradictoires), concours OSR du 24.4.2027 (intitulé contradictoire FR/EN), ARD 2027 (délai tronqué), Isa Wiss (hors classique). add_repo introuvable via ToolSearch ; dépôt déjà cloné."
+  },
+  {
     "date": "2026-12-10",
     "edition": "Matin",
     "publie_le": "2026-12-10T06:25:22.632Z",

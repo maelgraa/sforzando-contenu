@@ -1,5 +1,45 @@
 [
   {
+    "id": "2026-12-11-la-monte-young-le-compositeur-pionnier-du-minimalisme-et-de-la-musique-drone-est",
+    "rubrique": "International",
+    "edition": "Matin",
+    "date": "2026-12-11",
+    "titre": "La Monte Young : le compositeur, pionnier du minimalisme et de la musique drone, est mort à 91 ans",
+    "chapo": "Le compositeur américain La Monte Young est mort le 4 décembre 2026 à son domicile de New York, à l'âge de 91 ans, a annoncé Jung Hee Choi, directrice exécutive de la MELA Foundation.",
+    "corps": [
+      "Né le 14 octobre 1935 dans l'Idaho, La Monte Young s'était installé à New York en 1960, où il avait fondé le Theatre of Eternal Music, aux côtés notamment de Terry Riley, John Cale et Tony Conrad. Son Trio for Strings (1958), fondé sur de longues notes tenues, et ses travaux des années 1960 ont contribué à lancer le mouvement minimaliste. Son influence a passé notamment par John Cale, qui a emporté ces sonorités tenues au sein du Velvet Underground ; Brian Eno l'a décrit comme « the daddy of us all ».",
+      "Son œuvre majeure, The Well-Tuned Piano, commencée en 1964, dure généralement cinq à six heures. Avec Marian Zazeela, il a conçu la Dream House, environnement sonore et lumineux immersif installé à New York, dont la version actuelle de Church Street a ouvert en 1993. Très attaché au contrôle de sa musique, il exigeait une autorisation pour l'exécution de ses œuvres, ce qui explique la rareté des enregistrements officiels. La cause du décès n'a pas été communiquée."
+    ],
+    "sources": [
+      {
+        "label": "Synthtopia (6.12.2026)",
+        "url": "https://synthtopia.com/content/2026/12/06/la-monte-young-pioneer-of-minimalism-and-drone-music-has-died-at-91"
+      },
+      {
+        "label": "NPR / WUNC (8.12.2026)",
+        "url": "https://www.wunc.org/2026-12-08/a-king-of-drone-is-dead-at-91"
+      }
+    ],
+    "traductions": {
+      "de": {
+        "titre": "La Monte Young: Der Komponist, Pionier der Minimal Music und der Drone-Musik, ist mit 91 Jahren gestorben",
+        "chapo": "Der amerikanische Komponist La Monte Young ist am 4. Dezember 2026 in seinem Zuhause in New York im Alter von 91 Jahren gestorben, wie Jung Hee Choi, Geschäftsführerin der MELA Foundation, mitteilte.",
+        "corps": [
+          "La Monte Young wurde am 14. Oktober 1935 in Idaho geboren und liess sich 1960 in New York nieder, wo er das Theatre of Eternal Music gründete, unter anderem mit Terry Riley, John Cale und Tony Conrad. Sein Trio for Strings (1958), das auf lang ausgehaltenen Tönen beruht, und seine Arbeiten der 1960er-Jahre trugen dazu bei, die Minimal Music zu begründen. Sein Einfluss wirkte namentlich über John Cale, der diese ausgehaltenen Klänge in The Velvet Underground einbrachte; Brian Eno nannte ihn «the daddy of us all».",
+          "Sein Hauptwerk, The Well-Tuned Piano, begonnen 1964, dauert in der Regel fünf bis sechs Stunden. Mit Marian Zazeela schuf er das Dream House, eine immersive Klang- und Lichtumgebung in New York, deren heutige Fassung an der Church Street 1993 eröffnet wurde. Er legte grossen Wert auf die Kontrolle über seine Musik und verlangte eine Bewilligung für Aufführungen seiner Werke, weshalb offizielle Aufnahmen selten sind. Die Todesursache wurde nicht bekannt gegeben."
+        ]
+      },
+      "it": {
+        "titre": "La Monte Young: è morto a 91 anni il compositore pioniere del minimalismo e della musica drone",
+        "chapo": "Il compositore statunitense La Monte Young è morto il 4 dicembre 2026 nella sua casa di New York, all'età di 91 anni, ha annunciato Jung Hee Choi, direttrice esecutiva della MELA Foundation.",
+        "corps": [
+          "Nato il 14 ottobre 1935 in Idaho, La Monte Young si era stabilito a New York nel 1960, dove aveva fondato il Theatre of Eternal Music, tra gli altri con Terry Riley, John Cale e Tony Conrad. Il suo Trio for Strings (1958), basato su lunghe note tenute, e i suoi lavori degli anni Sessanta hanno contribuito a far nascere il movimento minimalista. La sua influenza è passata in particolare attraverso John Cale, che portò quelle sonorità tenute nei Velvet Underground; Brian Eno lo ha definito «the daddy of us all».",
+          "La sua opera principale, The Well-Tuned Piano, iniziata nel 1964, dura generalmente da cinque a sei ore. Con Marian Zazeela ha ideato la Dream House, ambiente sonoro e luminoso immersivo a New York, la cui versione attuale in Church Street è stata aperta nel 1993. Molto attento al controllo della propria musica, esigeva un'autorizzazione per l'esecuzione delle sue opere, il che spiega la rarità delle registrazioni ufficiali. La causa del decesso non è stata resa nota."
+        ]
+      }
+    }
+  },
+  {
     "id": "2026-12-10-suisa-le-rapport-music-matters-chiffre-jusqu-a-27-de-pertes-de-revenus-pour-les-",
     "rubrique": "Politique culturelle",
     "edition": "Matin",
