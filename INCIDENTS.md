@@ -1,5 +1,16 @@
 # Incidents de veille
 
+## 2026-12-11 — Édition du matin
+
+- **WebFetch (lecture directe des URL de sources.json)** : refusé de façon répétée (session principale et sous-agents).
+  - Session principale (osr.ch) : `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The permission request for this URL was not answered in time and was withdrawn. A link that WebSearch returns can usually be fetched without asking the user, so search for the page, then fetch the result link, even if it is this same URL. If you cannot find the page that way, ask the user to include the URL in a message, or retry once they reply: a retry sends them a new permission request and waits for them again."}`
+  - Sous-agents : `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The user did not answer an earlier permission request in time, so the request for this URL was not sent to them. Do not retry. Continue without this page and report the blocked URL in your findings."}`
+  - URL bloquées notamment : sinfonieorchester.ch/de/jobs/, tobs.ch (offene Stellen, Jahresausklang), verband-musikschulen.ch/de/medien/medien, articles Tonhalle (Swiss Re, Ilona Schmiel, Solidarität Nationaloper Ukraine, Generalversammlung 20.01.2027), gtg.ch (un opéra pour le 21e siècle, UNESCO patrimoine audiovisuel, Prix Atelier des costumes 2026), hem.hesge.ch/en/node/5263 (nouveaux enseignants 2027-2028), barocchistiecoro.ch (redirection 302 depuis rsi.ch/coro/), articles SMZ vus dans une page lue (SUISA/IA, SMPV Grand Conseil bernois).
+  - Contournement : WebSearch avec `allowed_domains`, puis WebFetch des URL renvoyées. 59/60 sources lues (Luzerner Sinfonieorchester non lu).
+- **client_error** (`Not fetched: <url> failed at its site (client_error), and nothing of the page was retrieved.`) : buehnenbern.ch/jobs, PDF Tonhalle Teamleiter Orchesterbüro, article RTS orchestres éphémères, Le Temps (OCG appelle à l'aide), lecourrier.ch (mobilisation budget), fiches Artos (trompette solo, direction d'orchestre).
+- **Sujets non vérifiables** : RTS « orchestres éphémères contre l'austérité » et Le Temps « l'OCG appelle à l'aide » (toujours illisibles).
+- **add_repo** : outil introuvable via ToolSearch (« No matching deferred tools found ») ; le dépôt était déjà cloné et dans le périmètre.
+
 ## 2026-12-10 — Édition du matin
 
 - **WebFetch (lecture directe des URL de sources.json)** : refusé de façon répétée (session principale et sous-agents).
