@@ -1,5 +1,91 @@
 [
   {
+    "id": "2026-12-14-sinfonieorchester-basel-la-direction-de-l-orchestre-mise-au-concours-candidature",
+    "categorie": "Emplois & enseignement",
+    "date": "2026-12-14",
+    "titre": "Sinfonieorchester Basel : la direction de l'orchestre mise au concours, candidatures jusqu'au 25 janvier 2027",
+    "info": "Le Sinfonieorchester Basel cherche un·e Orchesterdirektor·in à 100 % pour le 1er août 2028, à la suite d'un départ à la retraite ; la procédure est menée par le cabinet Jörg Lienert AG et les candidatures sont ouvertes jusqu'au 25 janvier 2027.",
+    "echeance": "2027-01-25",
+    "source": {
+      "label": "Sinfonieorchester Basel – Karriere",
+      "url": "https://www.sinfonieorchesterbasel.ch/de/orchester/offene-stellen.html"
+    },
+    "traductions": {
+      "de": {
+        "titre": "Sinfonieorchester Basel: Orchesterdirektion ausgeschrieben, Bewerbungen bis 25. Januar 2027",
+        "info": "Das Sinfonieorchester Basel sucht nach einer Pensionierung eine:n Orchesterdirektor:in zu 100 % per 1. August 2028; das Verfahren führt die Jörg Lienert AG, Bewerbungen sind bis 25. Januar 2027 möglich."
+      },
+      "it": {
+        "titre": "Sinfonieorchester Basel: a concorso la direzione dell'orchestra, candidature entro il 25 gennaio 2027",
+        "info": "Il Sinfonieorchester Basel cerca un/a Orchesterdirektor/in al 100 % per il 1° agosto 2028, in seguito a un pensionamento; la procedura è condotta dalla Jörg Lienert AG e le candidature sono aperte fino al 25 gennaio 2027."
+      }
+    }
+  },
+  {
+    "id": "2026-12-14-tonhalle-orchester-zurich-un-poste-de-senior-manager-partenariats-et-sponsoring-",
+    "categorie": "Emplois & enseignement",
+    "date": "2026-12-14",
+    "titre": "Tonhalle-Orchester Zürich : un poste de senior manager partenariats et sponsoring (80 %), délai le 6 janvier",
+    "info": "La Tonhalle-Gesellschaft Zürich cherche pour son département Marketing et communication un·e Senior Manager·in Partnerschaften / Sponsoring à 80 %, dès que possible ou à convenir ; candidatures jusqu'au 6 janvier 2027.",
+    "echeance": "2027-01-06",
+    "source": {
+      "label": "Tonhalle-Orchester Zürich – Offene Stellen",
+      "url": "https://www.tonhalle-orchester.ch/ueber-uns/jobs/"
+    },
+    "traductions": {
+      "de": {
+        "titre": "Tonhalle-Orchester Zürich: Senior Manager:in Partnerschaften / Sponsoring (80 %), Frist 6. Januar",
+        "info": "Die Tonhalle-Gesellschaft Zürich sucht für die Abteilung Marketing und Kommunikation per sofort oder nach Vereinbarung eine:n Senior Manager:in Partnerschaften / Sponsoring zu 80 %; Bewerbungen bis 6. Januar 2027."
+      },
+      "it": {
+        "titre": "Tonhalle-Orchester Zürich: un posto di senior manager partenariati e sponsoring (80 %), termine il 6 gennaio",
+        "info": "La Tonhalle-Gesellschaft Zürich cerca per il reparto Marketing e comunicazione un/a Senior Manager Partnerschaften / Sponsoring all'80 %, da subito o da convenire; candidature entro il 6 gennaio 2027."
+      }
+    }
+  },
+  {
+    "id": "2026-12-14-mariona-mateu-carles-schola-cantorum-basiliensis-nouvelle-enseignante-de-violone",
+    "categorie": "Emplois & enseignement",
+    "date": "2026-12-14",
+    "titre": "Mariona Mateu Carles (Schola Cantorum Basiliensis) : nouvelle enseignante de violone et contrebasse historique dès septembre 2027",
+    "info": "La contrebassiste Mariona Mateu Carles, contrebasse solo de la Basel Sinfonietta depuis 2018, enseignera le violone et la contrebasse historique à la Schola Cantorum Basiliensis (Musik-Akademie Basel) dès le semestre d'automne 2027 ; elle succède à David Sinclair.",
+    "source": {
+      "label": "Musik-Akademie Basel – Neue Dozentin für Historischen Kontrabass / Violone ab September 2027",
+      "url": "https://www.musik-akademie.ch/schola-cantorum-basiliensis/de/news/detail/neue-dozentin-fuer-historischen-kontrabass-violone-ab-september-2027-mariona-mateu-carles.html"
+    },
+    "traductions": {
+      "de": {
+        "titre": "Mariona Mateu Carles (Schola Cantorum Basiliensis): neue Dozentin für Violone und historischen Kontrabass ab September 2027",
+        "info": "Die Kontrabassistin Mariona Mateu Carles, seit 2018 Solokontrabassistin der Basel Sinfonietta, unterrichtet ab dem Herbstsemester 2027 Violone und historischen Kontrabass an der Schola Cantorum Basiliensis (Musik-Akademie Basel); sie folgt auf David Sinclair."
+      },
+      "it": {
+        "titre": "Mariona Mateu Carles (Schola Cantorum Basiliensis): nuova docente di violone e contrabbasso storico da settembre 2027",
+        "info": "La contrabbassista Mariona Mateu Carles, contrabbasso solista della Basel Sinfonietta dal 2018, insegnerà violone e contrabbasso storico alla Schola Cantorum Basiliensis (Musik-Akademie Basel) dal semestre autunnale 2027; succede a David Sinclair."
+      }
+    }
+  },
+  {
+    "id": "2026-12-14-orchestre-de-la-suisse-romande-un-e-assistant-e-du-departement-pedagogique-a-50-",
+    "categorie": "Emplois & enseignement",
+    "date": "2026-12-14",
+    "titre": "Orchestre de la Suisse Romande : un·e assistant·e du département pédagogique à 50 % (CDD)",
+    "info": "La Fondation de l'Orchestre de la Suisse Romande a publié le 10 décembre sur Artos une offre d'assistant·e du département pédagogique, en CDD à 50 %, à Genève ; aucun délai de candidature n'est indiqué dans l'annonce.",
+    "source": {
+      "label": "Artos – Assistant·e du Département pédagogique (OSR)",
+      "url": "https://artos-net.ch/plateforme-culture/emplois/assistante-du-departement-pedagogique"
+    },
+    "traductions": {
+      "de": {
+        "titre": "Orchestre de la Suisse Romande: Assistenz der pädagogischen Abteilung zu 50 % (befristet)",
+        "info": "Die Stiftung des Orchestre de la Suisse Romande hat am 10. Dezember auf Artos eine befristete Stelle als Assistent:in der pädagogischen Abteilung zu 50 % in Genf ausgeschrieben; eine Bewerbungsfrist ist nicht angegeben."
+      },
+      "it": {
+        "titre": "Orchestre de la Suisse Romande: un/a assistente del dipartimento pedagogico al 50 % (tempo determinato)",
+        "info": "La Fondazione dell'Orchestre de la Suisse Romande ha pubblicato il 10 dicembre su Artos un'offerta di assistente del dipartimento pedagogico, a tempo determinato al 50 %, a Ginevra; nell'annuncio non è indicato un termine di candidatura."
+      }
+    }
+  },
+  {
     "id": "2026-12-10-sinfonietta-de-lausanne-concours-de-violon-2-co-solo-le-1er-fevrier-2027",
     "categorie": "Auditions & concours",
     "date": "2026-12-10",

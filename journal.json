@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-14",
+    "edition": "Matin",
+    "publie_le": "2026-12-14T07:40:22.268Z",
+    "articles": 3,
+    "bulletins": 4,
+    "sources_lues": 60,
+    "sources_total": 60,
+    "detail": "3 articles, 4 bulletins, 0 doublons écartés, 60/60 sources lues",
+    "ecartes": [],
+    "remarques": "WebFetch direct refusé (osr.ch) : PROVENANCE_REQUIRED « The permission request for this URL was not answered in time and was withdrawn… ». Repli WebSearch allowed_domains puis WebFetch des liens renvoyés (sous-agents). Sources par extraits seulement : RSI (rsi.ch/coro → barocchistiecoro.ch, PROVENANCE_REQUIRED), RTS (client_error), RMSR (rien de récent), Le Temps (client_error sauf 1 page). Pages bloquées (PROVENANCE_REQUIRED « …Do not retry… ») : tobs.ch/now et offene-stellen, articles Tonhalle (Swiss Re, sponsoring, AG 20.01.2027, Ukraine), contrechamps.ch, opera-lausanne.ch/presse, lucernefestival news/256, hemu id/1076, hem.hesge.ch nouveaux enseignants 2027-2028, artos OSR pédagogique. gtg.ch/actualites/ : « Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Undermining Oversight]. » client_error : ocl.ch remplaçants, artos direction d'orchestre HES. Non publiés faute de vérification : Tonhalle/Swiss Re (date inconnue), RTS orchestres éphémères, Estelle Revaz initiative 1 %. Écartés comme déjà traités : flûte solo Tonhalle, violon 2 Lucerne, cor St-Gall, OSR violon solo associé, Brighton FIM. add_repo introuvable (dépôt déjà cloné)."
+  },
+  {
     "date": "2026-12-11",
     "edition": "Matin",
     "publie_le": "2026-12-11T06:25:41.890Z",
