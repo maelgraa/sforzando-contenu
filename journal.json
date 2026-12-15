@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-15",
+    "edition": "Matin",
+    "publie_le": "2026-12-15T06:28:45.875Z",
+    "articles": 2,
+    "bulletins": 2,
+    "sources_lues": 36,
+    "sources_total": 60,
+    "detail": "2 articles, 2 bulletins, 0 doublons écartés, 36/60 sources lues",
+    "ecartes": [],
+    "remarques": "WebFetch direct refusé (osr.ch, smv.ch, musikzeitung.ch) : PROVENANCE_REQUIRED ; repli WebSearch allowed_domains puis WebFetch des liens renvoyés. Plafond de 100 appels web par passage atteint (99) : recherches groupées par domaines. 36 sources ouvertes ; par titres de recherche seulement, non comptées comme lues : Bühnen Bern, Musikkollegium, RSI, Opéra de Lausanne, Basler Madrigalisten, HKB, Musik-Akademie Basel, ZHdK, Musikvielfalt, Observatoire romand, Le Temps, RTS, RMSR, Scènes Magazine, SRF, Swissinfo, FIM ; rien obtenu : Kammerorchester Basel, ZKO, Gli Angeli, GTG, Lucerne Festival, Verbier, KMHS (page dédiée). Plusieurs pages lues sont des copies du 14.12. Écartés : alto co-solo Sinfonietta (mis en ligne le 11.12.2026 mais délai 27.05.2026 et concours 08.06.2026 : dates incohérentes), Andris Poga/Liverpool (pas de lien suisse), rapport Bachtrack sur le disque (texte tronqué), album Fanny Vicens (promotion). Non vérifiables : nouveaux enseignants HEM 2027-2028, OperaLab, orchestres éphémères (RTS), Ilona Schmiel/Deutscher Musikrat. Swiss Re/Tonhalle enfin vérifié via persoenlich.com (02.11.2026). add_repo introuvable, dépôt déjà cloné."
+  },
+  {
     "date": "2026-12-14",
     "edition": "Matin",
     "publie_le": "2026-12-14T07:40:22.268Z",

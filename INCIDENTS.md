@@ -1,5 +1,17 @@
 # Incidents de veille
 
+## 2026-12-15 — Édition du matin
+
+- **WebFetch (lecture directe des URL de sources.json)** : refusé (osr.ch, smv.ch, musikzeitung.ch), sans nouvel essai direct sur les autres sources.
+  - musikzeitung.ch : `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The permission request for this URL was not answered in time and was withdrawn. A link that WebSearch returns can usually be fetched without asking the user, so search for the page, then fetch the result link, even if it is this same URL. If you cannot find the page that way, ask the user to include the URL in a message, or retry once they reply: a retry sends them a new permission request and waits for them again."}`
+  - osr.ch et smv.ch : même erreur, avec `The user did not answer an earlier permission request in time, so the request for this URL was not sent to them.`
+  - Autres pages bloquées (PROVENANCE_REQUIRED) : artos-net.ch (chef·fe de chœur de la Maîtrise), hem.hesge.ch (nouveaux enseignants 2027-2028, OperaLab), articles Tonhalle (Swiss Re, Ilona Schmiel).
+  - Contournement : WebSearch avec `allowed_domains`, puis WebFetch des URL renvoyées.
+- **Plafond d'appels web** : 100 recherches et lectures au maximum par passage planifié ; 99 utilisées. Les 60 sources n'ont pas pu être ouvertes une à une : 36/60 lues, 17 vues par titres de recherche seulement, 7 sans résultat (Kammerorchester Basel, ZKO, Gli Angeli, GTG, Lucerne Festival, Verbier, KMHS).
+- **client_error** (`Not fetched: <url> failed at its site (client_error), and nothing of the page was retrieved.`) : RTS, orchestres éphémères contre l'austérité.
+- **Dates incohérentes** : Sinfonietta de Lausanne, concours d'alto co-solo mis en ligne le 11.12.2026 avec un délai au 27.05.2026 et une épreuve le 08.06.2026 ; non publié, à vérifier auprès de l'orchestre.
+- **add_repo** : outil introuvable via ToolSearch ; le dépôt était déjà cloné et dans le périmètre.
+
 ## 2026-12-14 — Édition du matin
 
 - **WebFetch (lecture directe des URL de sources.json)** : refusé de façon répétée (session principale et sous-agents).

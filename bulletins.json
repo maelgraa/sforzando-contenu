@@ -1,5 +1,47 @@
 [
   {
+    "id": "2026-12-15-conservatoire-populaire-de-geneve-postes-de-violoncelle-piano-percussion-et-chef",
+    "categorie": "Emplois & enseignement",
+    "date": "2026-12-15",
+    "titre": "Conservatoire populaire de Genève : postes de violoncelle, piano, percussion et chef·fe de chœur de la Maîtrise dès septembre 2027",
+    "info": "Le Conservatoire populaire de musique, danse et théâtre met au concours trois postes de professeur·e (violoncelle, piano, percussion) et celui de chef·fe de chœur de la Maîtrise (10 %, CDI), à partir du 1er septembre 2027. Les conditions et délais figurent dans les annonces détaillées.",
+    "source": {
+      "label": "Conservatoire populaire — Offres d'emploi",
+      "url": "https://conservatoirepopulaire.ch/emploi/"
+    },
+    "traductions": {
+      "de": {
+        "titre": "Conservatoire populaire Genf: Stellen für Cello, Klavier, Schlagzeug und Chorleitung der Maîtrise ab September 2027",
+        "info": "Das Conservatoire populaire de musique, danse et théâtre schreibt drei Lehrstellen (Violoncello, Klavier, Schlagzeug) sowie die Chorleitung der Maîtrise (10 %, unbefristet) per 1. September 2027 aus. Bedingungen und Fristen stehen in den ausführlichen Inseraten."
+      },
+      "it": {
+        "titre": "Conservatoire populaire di Ginevra: posti per violoncello, pianoforte, percussioni e direzione del coro della Maîtrise da settembre 2027",
+        "info": "Il Conservatoire populaire de musique, danse et théâtre mette a concorso tre posti di docente (violoncello, pianoforte, percussioni) e quello di direttore o direttrice del coro della Maîtrise (10 %, tempo indeterminato) dal 1° settembre 2027. Condizioni e scadenze figurano negli annunci dettagliati."
+      }
+    }
+  },
+  {
+    "id": "2026-12-15-konzert-und-theater-st-gallen-un-poste-de-vorspieler-in-en-violoncelle",
+    "categorie": "Auditions & concours",
+    "date": "2026-12-15",
+    "titre": "Konzert und Theater St.Gallen : un poste de Vorspieler·in en violoncelle",
+    "info": "Konzert und Theater St.Gallen affiche un poste de « Vorspieler:in Violoncello » parmi ses offres. La page ne donne ni délai ni date d'audition ; l'annonce détaillée est à télécharger en PDF sur le site.",
+    "source": {
+      "label": "Konzert und Theater St.Gallen — Jobs",
+      "url": "https://www.konzertundtheater.ch/ueber-uns/jobs/"
+    },
+    "traductions": {
+      "de": {
+        "titre": "Konzert und Theater St.Gallen: Stelle als Vorspieler:in Violoncello",
+        "info": "Konzert und Theater St.Gallen führt unter den offenen Stellen eine Position «Vorspieler:in Violoncello» auf. Die Seite nennt weder Frist noch Probespieldatum; die ausführliche Ausschreibung steht auf der Website als PDF bereit."
+      },
+      "it": {
+        "titre": "Konzert und Theater St.Gallen: un posto di Vorspieler:in di violoncello",
+        "info": "Konzert und Theater St.Gallen pubblica tra le sue offerte un posto di «Vorspieler:in Violoncello». La pagina non indica né la scadenza né la data dell'audizione; il bando dettagliato è scaricabile in PDF dal sito."
+      }
+    }
+  },
+  {
     "id": "2026-12-14-sinfonieorchester-basel-la-direction-de-l-orchestre-mise-au-concours-candidature",
     "categorie": "Emplois & enseignement",
     "date": "2026-12-14",
