@@ -1,5 +1,18 @@
 # Incidents de veille
 
+## 2026-12-16 — Édition du matin
+
+- **WebFetch (lecture directe des URL de sources.json)** : refusé (smv.ch/fr/), sans nouvel essai direct sur les autres sources.
+  - `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The permission request for this URL was not answered in time and was withdrawn. A link that WebSearch returns can usually be fetched without asking the user, so search for the page, then fetch the result link, even if it is this same URL. If you cannot find the page that way, ask the user to include the URL in a message, or retry once they reply: a retry sends them a new permission request and waits for them again."}`
+  - Autres pages bloquées (PROVENANCE_REQUIRED, parfois avec `The user did not answer an earlier permission request in time, so the request for this URL was not sent to them.`) : musikzeitung.ch (Seymour Obermer Prize, SUISA/IA), artos-net.ch (vacataire didactique violoncelle), hem.hesge.ch (nouveaux enseignants 2027-2028, Master repensé), tonhalle-orchester.ch (Ilona Schmiel, chiffres 2026), fim-musicians.org (recommandations streaming et IA, étude OIT).
+  - Contournement : WebSearch avec `allowed_domains`, puis WebFetch des URL renvoyées.
+- **Plafond d'appels web** : 100 recherches et lectures au maximum par passage planifié, toutes utilisées. 31/60 sources ouvertes ; les autres vues au mieux par titres de recherche.
+- **client_error** (`Not fetched: <url> failed at its site (client_error), and nothing of the page was retrieved.`) : RTS (orchestres éphémères), Le Temps (mesures d'économie de l'OCL), Le Courrier (mobilisation avant le budget).
+- **robots_disallowed** (`Not fetched: <url> failed at its site (robots_disallowed), and nothing of the page was retrieved.`) : tdg.ch (400 000 francs à 33 projets musicaux).
+- **ROBOTS_UNREACHABLE** (`This site's rules for automated access (robots.txt) could not be read, so the page was not fetched.`) : deux articles de musikzeitung.ch ; l'un d'eux lu au second essai.
+- **SERVER_ERROR** (`There was an error while fetching.`) : verband-musikschulen.ch/de/medien/medien.
+- **add_repo** : outil introuvable via ToolSearch ; le dépôt était déjà cloné et dans le périmètre.
+
 ## 2026-12-15 — Édition du matin
 
 - **WebFetch (lecture directe des URL de sources.json)** : refusé (osr.ch, smv.ch, musikzeitung.ch), sans nouvel essai direct sur les autres sources.

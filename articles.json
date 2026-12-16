@@ -1,5 +1,120 @@
 [
   {
+    "id": "2026-12-16-fim-la-federation-des-musicien-nes-publie-ses-recommandations-sur-le-streaming-e",
+    "rubrique": "International",
+    "edition": "Matin",
+    "date": "2026-12-16",
+    "titre": "FIM : la fédération des musicien·nes publie ses recommandations sur le streaming et l'intelligence artificielle",
+    "chapo": "La Fédération internationale des musiciens (FIM) a publié le 14 décembre 2026 ses recommandations politiques sur le streaming et l'intelligence artificielle, adoptées par son comité exécutif le 28 novembre à Berlin.",
+    "corps": [
+      "Le comité exécutif de la FIM a adopté le document lors de sa 117e réunion, accueillie à Berlin par le syndicat allemand Unisono. Le texte expose la position de la fédération sur deux transformations de l'économie de la musique : le streaming et l'intelligence artificielle.",
+      "La FIM rappelle que le streaming est devenu le principal mode d'accès à la musique enregistrée, alors que la rémunération des artistes interprètes reste à ses yeux inéquitable et opaque. L'essor de l'IA générative soulève selon elle des questions fondamentales. Le document complet est téléchargeable en PDF sur le site de la fédération ; tempo730 n'a pu consulter que sa présentation, et non le détail des recommandations."
+    ],
+    "sources": [
+      {
+        "label": "FIM — FIM publishes its policy recommendations on streaming and AI",
+        "url": "https://www.fim-musicians.org/en/fim-policy-recommendations-on-streaming-and-ai/"
+      },
+      {
+        "label": "FIM — page d'actualités",
+        "url": "https://www.fim-musicians.org/en/"
+      }
+    ],
+    "traductions": {
+      "de": {
+        "titre": "FIM: Die Musikerföderation veröffentlicht ihre Empfehlungen zu Streaming und künstlicher Intelligenz",
+        "chapo": "Die Internationale Musikerföderation (FIM) hat am 14. Dezember 2026 ihre politischen Empfehlungen zu Streaming und künstlicher Intelligenz veröffentlicht, die ihr Exekutivkomitee am 28. November in Berlin verabschiedet hatte.",
+        "corps": [
+          "Das Exekutivkomitee der FIM verabschiedete das Dokument an seiner 117. Sitzung, zu der die deutsche Gewerkschaft Unisono nach Berlin eingeladen hatte. Der Text legt die Position der Föderation zu zwei Umbrüchen der Musikwirtschaft dar: Streaming und künstliche Intelligenz.",
+          "Die FIM hält fest, dass Streaming zum wichtigsten Zugang zu Musikaufnahmen geworden ist, während die Vergütung der ausübenden Künstlerinnen und Künstler aus ihrer Sicht ungerecht und undurchsichtig bleibt. Der Aufstieg der generativen KI wirft ihr zufolge grundlegende Fragen auf. Das vollständige Dokument steht auf der Website der Föderation als PDF bereit; tempo730 konnte nur die Vorstellung des Textes einsehen, nicht die Empfehlungen im Einzelnen."
+        ]
+      },
+      "it": {
+        "titre": "FIM: la federazione dei musicisti pubblica le sue raccomandazioni su streaming e intelligenza artificiale",
+        "chapo": "La Federazione internazionale dei musicisti (FIM) ha pubblicato il 14 dicembre 2026 le sue raccomandazioni politiche su streaming e intelligenza artificiale, adottate dal comitato esecutivo il 28 novembre a Berlino.",
+        "corps": [
+          "Il comitato esecutivo della FIM ha adottato il documento nella sua 117a riunione, ospitata a Berlino dal sindacato tedesco Unisono. Il testo espone la posizione della federazione su due trasformazioni dell'economia musicale: lo streaming e l'intelligenza artificiale.",
+          "La FIM ricorda che lo streaming è diventato la principale modalità di accesso alla musica registrata, mentre la remunerazione degli artisti interpreti resta a suo avviso iniqua e opaca. L'ascesa dell'IA generativa solleva secondo la federazione questioni fondamentali. Il documento completo è scaricabile in PDF dal sito della federazione; tempo730 ha potuto consultarne solo la presentazione, non il dettaglio delle raccomandazioni."
+        ]
+      }
+    }
+  },
+  {
+    "id": "2026-12-16-oira-les-outils-europeens-de-sante-au-travail-pour-le-spectacle-vivant-integrent",
+    "rubrique": "Syndical",
+    "edition": "Matin",
+    "date": "2026-12-16",
+    "titre": "OiRA : les outils européens de santé au travail pour le spectacle vivant intègrent les risques psychosociaux",
+    "chapo": "Les partenaires sociaux européens du spectacle vivant ont mis en ligne des versions actualisées de leurs deux outils gratuits d'évaluation des risques, avec une nouvelle partie consacrée aux risques psychosociaux, a annoncé la FIM le 1er décembre 2026.",
+    "corps": [
+      "L'un des outils OiRA s'adresse aux lieux de spectacle, l'autre aux productions. Ils guident l'évaluation des risques pas à pas, présentent le cadre européen de santé et de sécurité au travail et fournissent des ressources pratiques. Hébergés sur le site de l'Agence européenne pour la sécurité et la santé au travail (EU-OSHA), ils sont disponibles en anglais et en espagnol.",
+      "Trois webinaires accompagnent le lancement, sur inscription : le 22 janvier 2027 de 10h à 12h sur les artistes et les risques psychosociaux, le 11 février de 15h à 17h sur les tournées, le plein air et le public, et le 16 mars de 10h à 12h sur les modules techniques. Les liens d'inscription figurent sur la page de la FIM, qui ne précise pas comment ces outils s'articulent avec le droit suisse."
+    ],
+    "sources": [
+      {
+        "label": "FIM — The new OiRA tools are now online",
+        "url": "https://www.fim-musicians.org/en/the-new-oira-tools-ares-now-online/"
+      }
+    ],
+    "traductions": {
+      "de": {
+        "titre": "OiRA: Die europäischen Instrumente für Arbeitsschutz auf der Bühne berücksichtigen neu psychosoziale Risiken",
+        "chapo": "Die europäischen Sozialpartner der darstellenden Künste haben ihre zwei kostenlosen Instrumente zur Gefährdungsbeurteilung aktualisiert und um einen Teil zu psychosozialen Risiken ergänzt, wie die FIM am 1. Dezember 2026 mitteilte.",
+        "corps": [
+          "Eines der OiRA-Instrumente richtet sich an Spielstätten, das andere an Produktionen. Sie führen Schritt für Schritt durch die Gefährdungsbeurteilung, stellen den europäischen Rahmen für Sicherheit und Gesundheit bei der Arbeit vor und bieten praktische Hilfsmittel. Sie sind auf der Website der Europäischen Agentur für Sicherheit und Gesundheitsschutz am Arbeitsplatz (EU-OSHA) auf Englisch und Spanisch verfügbar.",
+          "Drei Webinare mit Anmeldung begleiten die Einführung: am 22. Januar 2027 von 10 bis 12 Uhr zu Künstlerinnen und Künstlern und psychosozialen Risiken, am 11. Februar von 15 bis 17 Uhr zu Tourneen, Freiluftveranstaltungen und Publikum sowie am 16. März von 10 bis 12 Uhr zu den technischen Modulen. Die Anmeldelinks stehen auf der Seite der FIM, die nicht ausführt, wie sich die Instrumente zum Schweizer Recht verhalten."
+        ]
+      },
+      "it": {
+        "titre": "OiRA: gli strumenti europei per la salute sul lavoro nello spettacolo dal vivo includono i rischi psicosociali",
+        "chapo": "Le parti sociali europee dello spettacolo dal vivo hanno messo online le versioni aggiornate dei loro due strumenti gratuiti di valutazione dei rischi, con una nuova parte sui rischi psicosociali, ha annunciato la FIM il 1° dicembre 2026.",
+        "corps": [
+          "Uno degli strumenti OiRA è destinato ai luoghi di spettacolo, l'altro alle produzioni. Guidano passo dopo passo la valutazione dei rischi, presentano il quadro europeo in materia di salute e sicurezza sul lavoro e offrono risorse pratiche. Ospitati sul sito dell'Agenzia europea per la sicurezza e la salute sul lavoro (EU-OSHA), sono disponibili in inglese e spagnolo.",
+          "Tre webinar su iscrizione accompagnano il lancio: il 22 gennaio 2027 dalle 10 alle 12 su artisti e rischi psicosociali, l'11 febbraio dalle 15 alle 17 su tournée, spettacoli all'aperto e pubblico, e il 16 marzo dalle 10 alle 12 sui moduli tecnici. I link d'iscrizione si trovano sulla pagina della FIM, che non precisa come questi strumenti si rapportino al diritto svizzero."
+        ]
+      }
+    }
+  },
+  {
+    "id": "2026-12-16-olten-quatre-chantiers-pour-appliquer-le-mandat-constitutionnel-d-education-musi",
+    "rubrique": "Politique culturelle",
+    "edition": "Matin",
+    "date": "2026-12-16",
+    "titre": "Olten : quatre chantiers pour appliquer le mandat constitutionnel d'éducation musicale à l'école",
+    "chapo": "Réunis en colloque le 24 octobre 2026 à Olten, les milieux de l'éducation musicale demandent que les leçons de musique prévues à l'école soient réellement données, et un document de position commun est annoncé.",
+    "corps": [
+      "Dans un article publié le 3 décembre 2026 par la Revue musicale suisse (RMS), Thomas Wiederkehr tire le bilan du colloque « Gemeinsam für eine starke Musikbildung », tenu au campus de la FHNW. Il en dégage quatre tâches. D'abord garantir l'enseignement : cantons et directions d'école doivent veiller à ce que les leçons prévues aient lieu, ce qui suppose de la transparence sur les lacunes. Ensuite renforcer la formation musicale et didactique des enseignant·es, avec un appui dans la durée.",
+      "Troisième tâche : engager des spécialistes, en réglant la reconnaissance des diplômes, en créant des formations complémentaires et en garantissant un salaire conforme aux qualifications. La collaboration en classe entre enseignant·es généralistes et spécialistes de la musique est présentée comme une chance. Enfin, il faut définir en commun ce qu'est un enseignement musical « de haute qualité », afin de pouvoir en vérifier la mise en œuvre.",
+      "L'article rappelle que l'école publique atteint aussi les enfants dont les familles ne peuvent pas payer de cours privés. La SSM, la SGL et le Conseil suisse de la musique doivent condenser les résultats dans un document de position commun avec les parties prenantes. Aucune date de publication n'est indiquée."
+    ],
+    "sources": [
+      {
+        "label": "Revue musicale suisse — Musikbildung braucht Verbindlichkeit",
+        "url": "https://www.musikzeitung.ch/basis/2026/12/musikbildung-braucht-verbindlichkeit"
+      }
+    ],
+    "traductions": {
+      "de": {
+        "titre": "Olten: Vier Aufgaben, um den Verfassungsauftrag zur musikalischen Bildung in der Schule umzusetzen",
+        "chapo": "An einer Fachtagung am 24. Oktober 2026 in Olten forderten Fachleute der Musikbildung, dass vorgesehene Musiklektionen an den Schulen tatsächlich stattfinden; ein gemeinsames Positionspapier ist angekündigt.",
+        "corps": [
+          "In einem am 3. Dezember 2026 in der Schweizer Musikzeitung (SMZ) erschienenen Beitrag zieht Thomas Wiederkehr Bilanz der Tagung «Gemeinsam für eine starke Musikbildung» am Campus der FHNW. Er nennt vier Aufgaben. Erstens den Unterricht sichern: Kantone und Schulleitungen sollen dafür sorgen, dass die vorgesehenen Lektionen stattfinden, was Transparenz über Lücken voraussetzt. Zweitens die musikalische und didaktische Ausbildung der Lehrpersonen stärken und sie im Alltag weiter unterstützen.",
+          "Drittens sollen Fachpersonen eingesetzt werden: Dazu sind Fragen der Diplomanerkennung zu klären, Zusatzausbildungen zu schaffen und ein der Qualifikation entsprechender Lohn zu garantieren. Die gemeinsame Arbeit von Klassenlehrpersonen und Musikfachleuten im Unterricht gilt als Chance. Viertens braucht es ein gemeinsames Verständnis davon, was «qualitativ hochwertiger» Musikunterricht ist, damit die Umsetzung überprüft werden kann.",
+          "Der Beitrag erinnert daran, dass die öffentliche Schule auch Kinder erreicht, deren Familien keinen privaten Musikunterricht bezahlen können. SSM, SGL und der Schweizer Musikrat wollen die Ergebnisse mit den Beteiligten in einem gemeinsamen Positionspapier verdichten. Ein Erscheinungsdatum wird nicht genannt."
+        ]
+      },
+      "it": {
+        "titre": "Olten: quattro compiti per attuare il mandato costituzionale sulla formazione musicale a scuola",
+        "chapo": "Riuniti in convegno il 24 ottobre 2026 a Olten, gli ambienti della formazione musicale chiedono che le lezioni di musica previste a scuola vengano davvero impartite; è annunciato un documento di posizione comune.",
+        "corps": [
+          "In un articolo pubblicato il 3 dicembre 2026 dalla Schweizer Musikzeitung, Thomas Wiederkehr traccia il bilancio del convegno «Gemeinsam für eine starke Musikbildung», tenutosi al campus della FHNW. Ne ricava quattro compiti. Il primo è garantire l'insegnamento: Cantoni e direzioni scolastiche devono assicurare che le lezioni previste si svolgano, il che presuppone trasparenza sulle lacune. Il secondo è rafforzare la formazione musicale e didattica dei docenti, con un sostegno continuo.",
+          "Terzo compito: impiegare specialisti, risolvendo il riconoscimento dei diplomi, creando formazioni complementari e garantendo un salario adeguato alle qualifiche. La collaborazione in classe tra docenti generalisti e specialisti di musica è presentata come un'opportunità. Infine occorre definire insieme che cosa sia un insegnamento musicale «di alta qualità», per poterne verificare l'attuazione.",
+          "L'articolo ricorda che la scuola pubblica raggiunge anche i bambini le cui famiglie non possono pagare lezioni private. La SSM, la SGL e il Consiglio svizzero della musica dovranno condensare i risultati in un documento di posizione comune con le parti interessate. Non è indicata alcuna data di pubblicazione."
+        ]
+      }
+    }
+  },
+  {
     "id": "2026-12-15-tonhalle-gesellschaft-zurich-swiss-re-devient-partenaire-principal-des-2027-28-l",
     "rubrique": "Suisse",
     "edition": "Matin",

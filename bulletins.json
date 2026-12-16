@@ -1,5 +1,90 @@
 [
   {
+    "id": "2026-12-16-operalab-ch-appel-a-candidatures-pour-la-saison-3-dossiers-jusqu-au-1er-fevrier-",
+    "categorie": "Auditions & concours",
+    "date": "2026-12-16",
+    "titre": "OperaLab.ch : appel à candidatures pour la saison 3, dossiers jusqu'au 1er février 2027",
+    "info": "La résidence rémunérée à temps partiel cherche des profils en composition, livret, mise en scène, dramaturgie, scénographie, vidéo, chorégraphie et costumes, parmi les étudiant·es en dernière année et les diplômé·es depuis 2021-2022 de la HEM Genève, de la HEAD, de La Manufacture et de l'Institut littéraire suisse. Sélection finale les 24 et 25 mars 2027 à Genève, création à la Comédie de Genève en janvier 2029.",
+    "echeance": "2027-02-01",
+    "source": {
+      "label": "HEM Genève — OperaLab.ch",
+      "url": "https://hem.hesge.ch/la-hem/actualites/operalabch"
+    },
+    "traductions": {
+      "de": {
+        "titre": "OperaLab.ch: Ausschreibung für die 3. Saison, Dossiers bis 1. Februar 2027",
+        "info": "Die bezahlte Teilzeitresidenz sucht Profile in Komposition, Libretto, Regie, Dramaturgie, Bühnenbild, Video, Choreografie und Kostüm unter Studierenden im letzten Jahr und Absolventinnen und Absolventen seit 2021-2022 der HEM Genf, der HEAD, von La Manufacture und des Schweizerischen Literaturinstituts. Schlussauswahl am 24. und 25. März 2027 in Genf, Uraufführung an der Comédie de Genève im Januar 2029."
+      },
+      "it": {
+        "titre": "OperaLab.ch: bando per la terza stagione, candidature entro il 1° febbraio 2027",
+        "info": "La residenza retribuita a tempo parziale cerca profili in composizione, libretto, regia, drammaturgia, scenografia, video, coreografia e costumi tra gli studenti dell'ultimo anno e i diplomati dal 2021-2022 della HEM di Ginevra, della HEAD, della Manufacture e dell'Istituto letterario svizzero. Selezione finale il 24 e 25 marzo 2027 a Ginevra, creazione alla Comédie de Genève nel gennaio 2029."
+      }
+    }
+  },
+  {
+    "id": "2026-12-16-osr-direction-de-la-communication-et-du-marketing-a-repourvoir-100",
+    "categorie": "Emplois & enseignement",
+    "date": "2026-12-16",
+    "titre": "OSR : direction de la communication et du marketing à repourvoir (100 %)",
+    "info": "L'Orchestre de la Suisse Romande cherche à Genève un·e directeur·rice de la communication et du marketing, qui supervisera les départements Communication, Billetterie et Marketing et leurs budgets. Entrée en fonction à convenir ; dossier complet à ressources.humaines@osr.ch, sans délai indiqué.",
+    "source": {
+      "label": "OSR — Emplois",
+      "url": "https://www.osr.ch/fr/losr/administration/emploi"
+    },
+    "traductions": {
+      "de": {
+        "titre": "OSR: Leitung Kommunikation und Marketing zu besetzen (100 %)",
+        "info": "Das Orchestre de la Suisse Romande sucht in Genf eine Leitung Kommunikation und Marketing, die die Abteilungen Kommunikation, Billettverkauf und Marketing samt Budgets führt. Stellenantritt nach Vereinbarung; vollständiges Dossier an ressources.humaines@osr.ch, keine Frist angegeben."
+      },
+      "it": {
+        "titre": "OSR: da occupare la direzione della comunicazione e del marketing (100 %)",
+        "info": "L'Orchestre de la Suisse Romande cerca a Ginevra un direttore o una direttrice della comunicazione e del marketing, che dirigerà i reparti Comunicazione, Biglietteria e Marketing e i relativi budget. Entrata in funzione da convenire; dossier completo a ressources.humaines@osr.ch, nessuna scadenza indicata."
+      }
+    }
+  },
+  {
+    "id": "2026-12-16-hem-geneve-neuchatel-vacataire-hes-en-didactique-du-violoncelle-5-cdd",
+    "categorie": "Emplois & enseignement",
+    "date": "2026-12-16",
+    "titre": "HEM Genève-Neuchâtel : vacataire HES en didactique du violoncelle (5 %, CDD)",
+    "info": "La Haute école de musique Genève-Neuchâtel cherche un·e vacataire HES pour l'enseignement de la didactique du violoncelle, à 5 % et pour une durée déterminée. L'offre est datée du 14 décembre 2026 ; les conditions figurent dans l'annonce.",
+    "source": {
+      "label": "Artos — Offres d'emploi",
+      "url": "https://artos-net.ch/plateforme-culture/emplois/vacataire-hes-discipline-denseignement-didactique-viloncelle"
+    },
+    "traductions": {
+      "de": {
+        "titre": "HEM Genf-Neuenburg: Lehrauftrag für Violoncello-Didaktik (5 %, befristet)",
+        "info": "Die Haute école de musique Genève-Neuchâtel sucht eine Lehrperson im Lehrauftrag für Violoncello-Didaktik, befristet und mit einem Pensum von 5 %. Das Inserat datiert vom 14. Dezember 2026; die Bedingungen stehen in der Ausschreibung."
+      },
+      "it": {
+        "titre": "HEM Ginevra-Neuchâtel: incarico di didattica del violoncello (5 %, tempo determinato)",
+        "info": "La Haute école de musique Genève-Neuchâtel cerca un o una docente incaricata per la didattica del violoncello, al 5 % e a tempo determinato. L'offerta è datata 14 dicembre 2026; le condizioni figurano nell'annuncio."
+      }
+    }
+  },
+  {
+    "id": "2026-12-16-ilona-schmiel-tonhalle-gesellschaft-zurich-nommee-membre-d-honneur-du-deutscher-",
+    "categorie": "Annonces économiques",
+    "date": "2026-12-16",
+    "titre": "Ilona Schmiel (Tonhalle-Gesellschaft Zürich) : nommée membre d'honneur du Deutscher Musikrat",
+    "info": "L'intendante de la Tonhalle-Gesellschaft Zürich, en poste depuis 2014, a été nommée membre d'honneur du Conseil allemand de la musique le 24 octobre 2026 à Berlin, en même temps qu'Udo Dahmen.",
+    "source": {
+      "label": "miz — Deutscher Musikrat beruft Udo Dahmen und Ilona Schmiel zu Ehrenmitgliedern",
+      "url": "https://miz.org/de/nachrichten/deutscher-musikrat-beruft-udo-dahmen-und-ilona-schmiel-zu-ehrenmitgliedern"
+    },
+    "traductions": {
+      "de": {
+        "titre": "Ilona Schmiel (Tonhalle-Gesellschaft Zürich): zum Ehrenmitglied des Deutschen Musikrats ernannt",
+        "info": "Die Intendantin der Tonhalle-Gesellschaft Zürich, seit 2014 im Amt, wurde am 24. Oktober 2026 in Berlin gemeinsam mit Udo Dahmen zum Ehrenmitglied des Deutschen Musikrats ernannt."
+      },
+      "it": {
+        "titre": "Ilona Schmiel (Tonhalle-Gesellschaft Zürich): nominata membro onorario del Deutscher Musikrat",
+        "info": "L'intendente della Tonhalle-Gesellschaft Zürich, in carica dal 2014, è stata nominata membro onorario del Consiglio tedesco della musica il 24 ottobre 2026 a Berlino, insieme a Udo Dahmen."
+      }
+    }
+  },
+  {
     "id": "2026-12-15-conservatoire-populaire-de-geneve-postes-de-violoncelle-piano-percussion-et-chef",
     "categorie": "Emplois & enseignement",
     "date": "2026-12-15",

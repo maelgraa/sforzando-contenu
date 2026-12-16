@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-16",
+    "edition": "Matin",
+    "publie_le": "2026-12-16T06:34:07.561Z",
+    "articles": 3,
+    "bulletins": 4,
+    "sources_lues": 31,
+    "sources_total": 60,
+    "detail": "3 articles, 4 bulletins, 0 doublons écartés, 31/60 sources lues",
+    "ecartes": [],
+    "remarques": "WebFetch direct refusé (smv.ch) : PROVENANCE_REQUIRED ; repli WebSearch allowed_domains puis WebFetch des liens renvoyés. Plafond de 100 appels web par passage atteint : recherches groupées par domaines, 31 sources ouvertes. Vues par titres de recherche seulement, non comptées : SSRS, Action Intermittence, ARCS, Musikrat, SSPM, Swissperform, Suisseculture, Bühnen Bern, OCG, ESN, Kammerorchester Basel, ZKO, St.Gallen, EVL, Gli Angeli, OSI, RSI, Theater Basel, Lucerne Festival, HKB, Musik-Akademie Basel, Musikvielfalt, Swissinfo, RMSR, Scènes Magazine, Le Temps et RTS (client_error) ; VMS : SERVER_ERROR ; CHEMS (page dédiée) non consultée. Copies anciennes : OFC (08.12), Bachtrack news (27.10). FIM streaming/IA : article fondé sur l'extrait de la page d'accueil, page complète bloquée, limite signalée dans le texte. Faits de plus de 7 jours jamais traités : OiRA (01.12), colloque d'Olten (article du 03.12), Ilona Schmiel (24.10). Écartés : Seymour Obermer Prize, nouveaux enseignants HEM 2027-2028, étude OIT, Courrier sur l'enseignement artistique (illisibles ou tronqués), ARD 2027 (délai tronqué), alto co-solo Sinfonietta (dates toujours incohérentes), rapport Bachtrack sur le disque (texte partiel). add_repo introuvable via ToolSearch, dépôt déjà cloné."
+  },
+  {
     "date": "2026-12-15",
     "edition": "Matin",
     "publie_le": "2026-12-15T06:28:45.875Z",
