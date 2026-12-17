@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-17",
+    "edition": "Matin",
+    "publie_le": "2026-12-17T06:34:46.313Z",
+    "articles": 4,
+    "bulletins": 2,
+    "sources_lues": 34,
+    "sources_total": 60,
+    "detail": "4 articles, 2 bulletins, 0 doublons écartés, 34/60 sources lues",
+    "ecartes": [],
+    "remarques": "WebFetch direct refusé (musikzeitung.ch) : PROVENANCE_REQUIRED ; repli WebSearch allowed_domains puis WebFetch des liens renvoyés. Plafond de 100 appels web par passage presque atteint (96). 34 sources ouvertes, dont plusieurs copies du 14 au 16.12. Vues par titres de recherche seulement ou sans résultat, non comptées : SSRS, Action Intermittence, ARCS, SSPM, VMS, orchester.ch, Swissperform, Musikvielfalt, Suisseculture Sociale, Bühnen Bern, ESN, OCF, Luzerner Sinfonieorchester, St.Gallen, EVL, Gli Angeli, RSI, Opéra de Lausanne, Lucerne Festival, Verbier, HKB, CHEMS, RMSR, Scènes Magazine, Bachtrack, RTS et Le Temps (client_error). tdg.ch : robots_disallowed ; un titre TdG « le Grand Conseil adopte un déficit de 437 millions » n'a pas pu être daté ni lu : l'article cantonal s'en tient au vote prévu les 17 et 18.12 (résultat à suivre demain). Articles genevois fondés sur Léman Bleu, ATS, La Radio Plus, FRACG, hors liste suivie. Fait de plus de 7 jours jamais traité : évaluation valaisanne (09.12). Écartés : budget vaudois (hautes écoles, aucune mention de la musique ni de la HEMU), nouveaux enseignants HEM 2027-2028 et direction Musikschule Jazz de Bâle (bloqués), ARD 2027 (délai tronqué), enquête harcèlement à Genève (extrait sans date). add_repo introuvable via ToolSearch, dépôt déjà cloné."
+  },
+  {
     "date": "2026-12-16",
     "edition": "Matin",
     "publie_le": "2026-12-16T06:34:07.561Z",

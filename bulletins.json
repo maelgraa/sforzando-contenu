@@ -1,5 +1,47 @@
 [
   {
+    "id": "2026-12-17-isa-wiss-la-chanteuse-recoit-le-kulturforderpreis-2026-du-canton-de-lucerne",
+    "categorie": "Auditions & concours",
+    "date": "2026-12-17",
+    "titre": "Isa Wiss : la chanteuse reçoit le Kulturförderpreis 2026 du canton de Lucerne",
+    "info": "La commission cantonale d'encouragement de la culture attribue à la chanteuse et artiste vocale Isa Wiss le Kulturförderpreis 2026 du canton de Lucerne, doté de 15 000 francs.",
+    "source": {
+      "label": "Revue musicale suisse",
+      "url": "https://www.musikzeitung.ch/news/2026/12/isa-wiss-vom-kanton-luzern-ausgezeichnet"
+    },
+    "traductions": {
+      "de": {
+        "titre": "Isa Wiss: Die Sängerin erhält den Kulturförderpreis 2026 des Kantons Luzern",
+        "info": "Die kantonale Kulturförderungskommission verleiht der Sängerin und Stimmkünstlerin Isa Wiss den mit 15 000 Franken dotierten Kulturförderpreis 2026 des Kantons Luzern."
+      },
+      "it": {
+        "titre": "Isa Wiss: alla cantante il Kulturförderpreis 2026 del Canton Lucerna",
+        "info": "La commissione cantonale per la promozione della cultura assegna alla cantante e artista vocale Isa Wiss il Kulturförderpreis 2026 del Canton Lucerna, dotato di 15 000 franchi."
+      }
+    }
+  },
+  {
+    "id": "2026-12-17-musikakademie-in-liechtenstein-le-goethe-string-quartet-et-roman-fediurko-premie",
+    "categorie": "Auditions & concours",
+    "date": "2026-12-17",
+    "titre": "Musikakademie in Liechtenstein : le Goethe String Quartet et Roman Fediurko, premiers lauréats des distinctions Seymour Obermer",
+    "info": "L'académie décerne pour la première fois le Seymour Obermer Prize (15 000 francs, ancien·nes élèves) et la Seymour Obermer Distinction (5000 francs, boursier·ères actuel·les) pour la musique de chambre. Les lauréats sont le Goethe String Quartet et le pianiste ukrainien Roman Fediurko.",
+    "source": {
+      "label": "Revue musicale suisse",
+      "url": "https://www.musikzeitung.ch/news/2026/12/musikakademie-in-liechtenstein-vergibt-seymour-obermer-prize"
+    },
+    "traductions": {
+      "de": {
+        "titre": "Musikakademie in Liechtenstein: Goethe String Quartet und Roman Fediurko erhalten die ersten Seymour-Obermer-Auszeichnungen",
+        "info": "Die Akademie vergibt erstmals den Seymour Obermer Prize (15 000 Franken, Alumni) und die Seymour Obermer Distinction (5000 Franken, aktuelle Stipendiat:innen) für Kammermusik. Ausgezeichnet werden das Goethe String Quartet und der ukrainische Pianist Roman Fediurko."
+      },
+      "it": {
+        "titre": "Musikakademie in Liechtenstein: al Goethe String Quartet e a Roman Fediurko i primi riconoscimenti Seymour Obermer",
+        "info": "L'accademia assegna per la prima volta il Seymour Obermer Prize (15 000 franchi, ex allievi) e la Seymour Obermer Distinction (5000 franchi, borsisti attuali) per la musica da camera. I premiati sono il Goethe String Quartet e il pianista ucraino Roman Fediurko."
+      }
+    }
+  },
+  {
     "id": "2026-12-16-operalab-ch-appel-a-candidatures-pour-la-saison-3-dossiers-jusqu-au-1er-fevrier-",
     "categorie": "Auditions & concours",
     "date": "2026-12-16",

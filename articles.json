@@ -1,5 +1,185 @@
 [
   {
+    "id": "2026-12-17-jugend-und-musik-le-parlement-ajoute-500-000-francs-au-programme-pour-2027",
+    "rubrique": "Politique culturelle",
+    "edition": "Matin",
+    "date": "2026-12-17",
+    "titre": "Jugend und Musik : le Parlement ajoute 500 000 francs au programme pour 2027",
+    "chapo": "Lors des débats sur le budget fédéral 2027, les deux Chambres ont relevé de 500 000 francs les moyens du programme Jugend und Musik (J+M), mais l'Office fédéral de la culture n'est pas tenu de renoncer aux baisses annoncées.",
+    "corps": [
+      "Selon la Revue musicale suisse du 16 décembre, la hausse a été proposée par la commission des finances du Conseil des États et défendue par Eva Herzog (PS, Bâle-Ville). Le plénum l'a acceptée par 36 voix contre 9, puis le Conseil national s'y est rallié sans opposition. La ministre des finances, Karin Keller-Sutter, s'y opposait : pour elle, l'éducation musicale relève des cantons. Le Parlement a approuvé le budget 2027 de la Confédération le 16 décembre.",
+      "L'enveloppe de J+M est plafonnée à 3 millions de francs par an alors que la demande augmente. L'Office fédéral de la culture (OFC) prévoyait donc de réduire en 2027 les contributions aux cours et aux camps de musique. Rien ne l'oblige à annuler ces baisses : son porte-parole, Daniel Menna, parle d'un signe positif et indique que l'office va examiner la situation avec attention.",
+      "Stefan Müller-Altermatt (Le Centre, Soleure), président du Conseil suisse de la musique, se réjouit de la décision. La motion de Martin Candinas (Le Centre, Grisons), qui demande un million de francs de plus, n'est pas encore inscrite à l'ordre du jour."
+    ],
+    "sources": [
+      {
+        "label": "Revue musicale suisse – Das Parlament stärkt «Jugend + Musik»",
+        "url": "https://www.musikzeitung.ch/politik/2026/12/das-parlament-staerkt-jugend-musik"
+      },
+      {
+        "label": "Swissinfo (Keystone-ATS) – Swiss parliament approves CHF94bn federal budget for 2027",
+        "url": "https://www.swissinfo.ch/eng/swiss-politics/swiss-parliament-approves-chf94bn-federal-budget-for-2027/92552459"
+      }
+    ],
+    "traductions": {
+      "de": {
+        "titre": "Jugend und Musik: Das Parlament stockt das Programm für 2027 um 500 000 Franken auf",
+        "chapo": "In der Debatte zum Bundesbudget 2027 haben beide Räte die Mittel für das Programm Jugend und Musik (J+M) um 500 000 Franken erhöht; das Bundesamt für Kultur ist aber nicht verpflichtet, auf die angekündigten Kürzungen zu verzichten.",
+        "corps": [
+          "Laut der Schweizer Musikzeitung vom 16. Dezember kam der Antrag aus der Finanzkommission des Ständerats und wurde von Eva Herzog (SP, Basel-Stadt) vertreten. Das Plenum nahm ihn mit 36 zu 9 Stimmen an, danach schloss sich der Nationalrat ohne Gegenstimme an. Finanzministerin Karin Keller-Sutter war dagegen: Musikalische Bildung sei Sache der Kantone. Das Parlament hat das Bundesbudget 2027 am 16. Dezember verabschiedet.",
+          "Die Mittel von J+M sind auf 3 Millionen Franken pro Jahr plafoniert, während die Nachfrage steigt. Das Bundesamt für Kultur (BAK) wollte deshalb 2027 die Beiträge an Musikkurse und Musiklager senken. Nichts verpflichtet es, diese Kürzungen zurückzunehmen: Sprecher Daniel Menna spricht von einem positiven Signal und sagt, das Amt werde die Lage aufmerksam prüfen.",
+          "Stefan Müller-Altermatt (Mitte, Solothurn), Präsident des Schweizer Musikrats, freut sich über den Entscheid. Die Motion von Martin Candinas (Mitte, Graubünden), die eine Million Franken mehr verlangt, ist noch nicht traktandiert."
+        ]
+      },
+      "it": {
+        "titre": "Jugend und Musik: il Parlamento aggiunge 500 000 franchi al programma per il 2027",
+        "chapo": "Nel dibattito sul preventivo federale 2027 le due Camere hanno aumentato di 500 000 franchi i mezzi del programma Jugend und Musik (Gioventù e musica, G+M), ma l'Ufficio federale della cultura non è tenuto a rinunciare alle riduzioni annunciate.",
+        "corps": [
+          "Secondo la Schweizer Musikzeitung del 16 dicembre, l'aumento è stato proposto dalla commissione delle finanze del Consiglio degli Stati e sostenuto da Eva Herzog (PS, Basilea Città). Il plenum lo ha accolto con 36 voti contro 9, poi il Consiglio nazionale vi ha aderito senza opposizione. La ministra delle finanze Karin Keller-Sutter era contraria: a suo avviso l'educazione musicale compete ai Cantoni. Il Parlamento ha approvato il preventivo 2027 della Confederazione il 16 dicembre.",
+          "La dotazione di G+M è limitata a 3 milioni di franchi all'anno, mentre la domanda cresce. L'Ufficio federale della cultura (UFC) prevedeva quindi di ridurre nel 2027 i contributi ai corsi e ai campi di musica. Nulla lo obbliga ad annullare queste riduzioni: il portavoce Daniel Menna parla di un segnale positivo e afferma che l'ufficio esaminerà la situazione con attenzione.",
+          "Stefan Müller-Altermatt (Centro, Soletta), presidente del Consiglio svizzero della musica, si rallegra della decisione. La mozione di Martin Candinas (Centro, Grigioni), che chiede un milione di franchi in più, non è ancora iscritta all'ordine del giorno."
+        ]
+      }
+    }
+  },
+  {
+    "id": "2026-12-17-ville-de-geneve-le-budget-2027-maintient-la-plupart-des-coupes-l-orchestre-des-n",
+    "rubrique": "Politique culturelle",
+    "edition": "Matin",
+    "date": "2026-12-17",
+    "titre": "Ville de Genève : le budget 2027 maintient la plupart des coupes, l'Orchestre des Nations obtient un rétablissement",
+    "chapo": "Le Conseil municipal de la Ville de Genève a adopté le 14 décembre un budget 2027 déficitaire de 34,2 millions de francs ; sur une cinquantaine d'amendements visant à rétablir des subventions, seuls deux ont passé, pour l'Orchestre des Nations et la United Music Foundation.",
+    "corps": [
+      "Le budget compte 1,428 milliard de francs de charges. Selon Léman Bleu, le PS, les Vert·es, le Centre-Vert'libéraux et le MCG l'ont soutenu, avec deux abstentions au MCG ; le PLR et l'UDC l'ont refusé. Le projet initial du Conseil administratif affichait un déficit de 69,2 millions, réduit après la réévaluation des recettes fiscales.",
+      "Malgré ces recettes supplémentaires, estimées à 43 millions de francs, la plupart des coupes dans les subventions sont maintenues, rapporte la chaîne. Les deux amendements acceptés représentent ensemble 76 000 francs. L'ATS indique pour sa part que certaines coupes, notamment dans la culture, ont été réduites, sans préciser les montants.",
+      "Les articles consultés ne disent pas ce qu'il advient de la coupe de 8 % dénoncée par l'Ensemble Contrechamps. Tobias Schnebli (Ensemble à gauche et Union populaire) parle d'un « budget d'austérité » ; son groupe envisage un référendum."
+    ],
+    "sources": [
+      {
+        "label": "Léman Bleu – Budget en Ville de Genève : la droite perd la bataille des crèches",
+        "url": "https://www.lemanbleu.ch/fr/Actualites/Geneve/Budget-ville-de-Geneve-la-droite-perd-la-bataille-des-creches.html"
+      },
+      {
+        "label": "Blick (ATS) – Genève adopte un budget 2027 déficitaire de 34,2 millions",
+        "url": "https://www.blick.ch/fr/suisse/romande/finance-geneve-adopte-un-budget-2027-deficitaire-de-342-millions/2qgvdqq"
+      },
+      {
+        "label": "Le Courrier – Un budget voté sans liesse par la Ville",
+        "url": "https://lecourrier.ch/2026/12/14/un-budget-sans-liesse-vote-par-la-ville/"
+      }
+    ],
+    "traductions": {
+      "de": {
+        "titre": "Stadt Genf: Das Budget 2027 hält an den meisten Kürzungen fest, das Orchestre des Nations erhält Mittel zurück",
+        "chapo": "Der Genfer Gemeinderat (Conseil municipal) hat am 14. Dezember ein Budget 2027 mit einem Defizit von 34,2 Millionen Franken verabschiedet; von rund fünfzig Anträgen zur Wiederherstellung von Subventionen kamen nur zwei durch, für das Orchestre des Nations und die United Music Foundation.",
+        "corps": [
+          "Das Budget umfasst Ausgaben von 1,428 Milliarden Franken. Laut Léman Bleu stimmten SP, Grüne, Mitte-Grünliberale und MCG zu, bei zwei Enthaltungen im MCG; FDP und SVP lehnten ab. Der ursprüngliche Entwurf der Stadtregierung sah ein Defizit von 69,2 Millionen vor, das nach der Neueinschätzung der Steuereinnahmen sank.",
+          "Trotz dieser auf 43 Millionen Franken geschätzten Mehreinnahmen bleiben die meisten Subventionskürzungen bestehen, berichtet der Sender. Die beiden angenommenen Anträge machen zusammen 76 000 Franken aus. Keystone-ATS schreibt ihrerseits, gewisse Kürzungen, namentlich in der Kultur, seien abgeschwächt worden, nennt aber keine Beträge.",
+          "Was mit der vom Ensemble Contrechamps kritisierten Kürzung um 8 % geschieht, geht aus den konsultierten Artikeln nicht hervor. Tobias Schnebli (Ensemble à gauche et Union populaire) spricht von einem «Sparbudget»; seine Fraktion erwägt ein Referendum."
+        ]
+      },
+      "it": {
+        "titre": "Città di Ginevra: il preventivo 2027 mantiene gran parte dei tagli, ripristino per l'Orchestre des Nations",
+        "chapo": "Il Consiglio municipale della Città di Ginevra ha adottato il 14 dicembre un preventivo 2027 con un deficit di 34,2 milioni di franchi; su una cinquantina di emendamenti per ripristinare sussidi ne sono passati solo due, per l'Orchestre des Nations e la United Music Foundation.",
+        "corps": [
+          "Il preventivo prevede 1,428 miliardi di franchi di spese. Secondo Léman Bleu lo hanno sostenuto PS, Verdi, Centro-Verdi liberali e MCG, con due astensioni nel MCG; PLR e UDC lo hanno respinto. Il progetto iniziale dell'esecutivo presentava un deficit di 69,2 milioni, ridotto dopo la rivalutazione delle entrate fiscali.",
+          "Nonostante queste entrate supplementari, stimate in 43 milioni di franchi, la maggior parte dei tagli ai sussidi è mantenuta, riferisce l'emittente. I due emendamenti accolti valgono insieme 76 000 franchi. Keystone-ATS indica dal canto suo che alcuni tagli, in particolare nella cultura, sono stati ridotti, senza precisare gli importi.",
+          "Gli articoli consultati non dicono che ne sarà del taglio dell'8 % denunciato dall'Ensemble Contrechamps. Tobias Schnebli (Ensemble à gauche et Union populaire) parla di un «preventivo di austerità»; il suo gruppo valuta un referendum."
+        ]
+      }
+    }
+  },
+  {
+    "id": "2026-12-17-canton-de-geneve-le-grand-conseil-vote-le-budget-2027-la-baisse-de-4-des-subvent",
+    "rubrique": "Politique culturelle",
+    "edition": "Matin",
+    "date": "2026-12-17",
+    "titre": "Canton de Genève : le Grand Conseil vote le budget 2027, la baisse de 4 % des subventions a été annulée en commission",
+    "chapo": "Le Grand Conseil genevois se prononce les 17 et 18 décembre sur un budget 2027 dont la commission des finances a retiré la baisse linéaire de 4 % des subventions, contestée par la culture et par onze écoles de musique, de danse et de théâtre.",
+    "corps": [
+      "La commission des finances a accepté le 25 novembre une version déficitaire de 437,2 millions de francs, contre 546 millions dans le projet du Conseil d'État, les député·es PLR et UDC s'y opposant. Selon Léman Bleu, elle a annulé la baisse de 4 % visant les subventions aux associations et à la culture. Le plénum a le dernier mot ; en 2026, faute de budget accepté, le canton a fonctionné avec des douzièmes provisionnels.",
+      "L'enjeu est direct pour l'enseignement musical. La Confédération des écoles genevoises de musique, de rythmique Jaques-Dalcroze, de danse et de théâtre (CEGM) avait lancé en octobre une pétition contre cette baisse, chiffrée à près de 1,5 million de francs par an. Ses onze écoles, dont le Conservatoire de musique de Genève, le Conservatoire populaire et l'Institut Jaques-Dalcroze, comptent plus de 11 000 élèves et plus de 500 enseignant·es. Elles craignent une hausse des écolages et des suppressions de postes.",
+      "La Fédération du réseau artistique et culturel de Genève (FRACG) appelle à un rassemblement sur la Treille le 17 décembre dès 17 h, pendant le vote, avec une possible reconduction le lendemain."
+    ],
+    "sources": [
+      {
+        "label": "Léman Bleu – Le centre gauche torpille les mesures d'économies au budget 2027",
+        "url": "https://www.lemanbleu.ch/fr/Actualites/Geneve/Le-centre-gauche-torpille-les-mesures-d-economies-au-budget-2027.html"
+      },
+      {
+        "label": "La Télé (Keystone-ATS) – Le budget 2027 de Genève accepté en commission",
+        "url": "https://latele.ch/articles/le-projet-de-budget-2027-de-l-etat-accepte-en-commission"
+      },
+      {
+        "label": "La Radio Plus – Une pétition des écoles d'art contre une baisse de subventions",
+        "url": "https://www.laradioplus.com/news/locales/129303/geneve-une-petition-des-ecoles-d-art-contre-une-baisse-de-subventions"
+      },
+      {
+        "label": "FRACG – Non aux coupes dans la culture à Genève",
+        "url": "https://reseau-culturel-geneve.ch/appel-a-mobilisation-culture-geneve/"
+      }
+    ],
+    "traductions": {
+      "de": {
+        "titre": "Kanton Genf: Der Grosse Rat stimmt über das Budget 2027 ab, die Kommission hat die Subventionskürzung um 4 % gestrichen",
+        "chapo": "Der Genfer Grosse Rat entscheidet am 17. und 18. Dezember über ein Budget 2027, aus dem die Finanzkommission die lineare Subventionskürzung um 4 % gestrichen hat, gegen die sich die Kultur und elf Musik-, Tanz- und Theaterschulen wehrten.",
+        "corps": [
+          "Die Finanzkommission hat am 25. November eine Version mit einem Defizit von 437,2 Millionen Franken angenommen, gegenüber 546 Millionen im Entwurf des Staatsrats; FDP und SVP waren dagegen. Laut Léman Bleu hat sie die Kürzung um 4 % bei den Subventionen für Vereine und Kultur aufgehoben. Das letzte Wort hat das Plenum; 2026 arbeitete der Kanton mangels Budget mit provisorischen Zwölfteln.",
+          "Für die Musikbildung steht viel auf dem Spiel. Der Dachverband der Genfer Schulen für Musik, Jaques-Dalcroze-Rhythmik, Tanz und Theater (CEGM) hatte im Oktober eine Petition gegen die Kürzung lanciert, die er auf knapp 1,5 Millionen Franken pro Jahr beziffert. Seine elf Schulen, darunter das Conservatoire de musique de Genève, das Conservatoire populaire und das Institut Jaques-Dalcroze, zählen über 11 000 Schülerinnen und Schüler und über 500 Lehrpersonen. Sie befürchten höhere Schulgelder und Stellenabbau.",
+          "Der Verband des Genfer Kunst- und Kulturnetzwerks (FRACG) ruft für den 17. Dezember ab 17 Uhr, während der Abstimmung, zu einer Kundgebung auf der Treille auf; eine Fortsetzung am Folgetag ist möglich."
+        ]
+      },
+      "it": {
+        "titre": "Cantone di Ginevra: il Gran Consiglio vota il preventivo 2027, la commissione ha annullato il taglio del 4 % ai sussidi",
+        "chapo": "Il Gran Consiglio ginevrino si pronuncia il 17 e 18 dicembre su un preventivo 2027 da cui la commissione delle finanze ha tolto il taglio lineare del 4 % dei sussidi, contestato dal mondo della cultura e da undici scuole di musica, danza e teatro.",
+        "corps": [
+          "La commissione delle finanze ha accolto il 25 novembre una versione con un deficit di 437,2 milioni di franchi, contro i 546 milioni del progetto del Consiglio di Stato, con l'opposizione di PLR e UDC. Secondo Léman Bleu ha annullato il taglio del 4 % dei sussidi alle associazioni e alla cultura. L'ultima parola spetta al plenum; nel 2026, in mancanza di un preventivo approvato, il Cantone ha funzionato con i dodicesimi provvisori.",
+          "La posta in gioco è diretta per l'insegnamento musicale. La confederazione delle scuole ginevrine di musica, ritmica Jaques-Dalcroze, danza e teatro (CEGM) aveva lanciato in ottobre una petizione contro il taglio, stimato in quasi 1,5 milioni di franchi all'anno. Le sue undici scuole, tra cui il Conservatoire de musique de Genève, il Conservatoire populaire e l'Institut Jaques-Dalcroze, contano oltre 11 000 allievi e più di 500 insegnanti. Temono un aumento delle rette e la soppressione di posti.",
+          "La federazione della rete artistica e culturale di Ginevra (FRACG) invita a un raduno sulla Treille il 17 dicembre dalle 17, durante il voto, con una possibile prosecuzione il giorno seguente."
+        ]
+      }
+    }
+  },
+  {
+    "id": "2026-12-17-valais-le-soutien-cantonal-aux-arts-de-la-scene-a-professionnalise-le-secteur-ma",
+    "rubrique": "Autres arts",
+    "edition": "Matin",
+    "date": "2026-12-17",
+    "titre": "Valais : le soutien cantonal aux arts de la scène a professionnalisé le secteur, mais les spectacles tournent trop peu",
+    "chapo": "Une évaluation publiée par le canton du Valais conclut que son dispositif d'encouragement des arts de la scène a aidé à professionnaliser les compagnies, mais que les artistes restent précaires et que l'aide va surtout à la création.",
+    "corps": [
+      "L'Observatoire romand de la culture a présenté ce bilan le 9 décembre. De 2020 à 2025, plus de 7,2 millions de francs sont allés aux compagnies professionnelles labellisées : 77,2 % pour la création, 14,5 % pour la recherche artistique et 8,2 % pour la diffusion. Entre 2022 et 2025, les productions valaisannes ont été jouées en moyenne 6,4 à 8,9 fois selon l'année, le chiffre le plus bas des cantons romands.",
+      "L'évaluation relève un important travail non rémunéré et des risques pour la santé mentale liés à la pression de créer sans cesse. Des compagnies acceptent souvent des salaires plus bas pour rester actives et jugent les prix de cession inférieurs aux recommandations en vigueur, ce que les théâtres contestent.",
+      "Le rapport recommande de soutenir tout le cycle de vie d'un spectacle, de la recherche à la reprise, de favoriser les tournées et de simplifier les procédures. Il porte sur les arts de la scène en général et ne traite pas de la musique en particulier."
+    ],
+    "sources": [
+      {
+        "label": "Observatoire romand de la culture – Soutien aux arts de la scène en Valais : bilan du dispositif d'encouragement",
+        "url": "https://www.observatoire-culture.ch/soutien-aux-arts-de-la-scene-en-valais-bilan-du-dispositif-dencouragement/"
+      }
+    ],
+    "traductions": {
+      "de": {
+        "titre": "Wallis: Die kantonale Förderung hat die Bühnenkünste professionalisiert, doch die Stücke touren zu wenig",
+        "chapo": "Eine vom Kanton Wallis veröffentlichte Evaluation kommt zum Schluss, dass die Förderung der Bühnenkünste zur Professionalisierung der Compagnien beigetragen hat, die Kunstschaffenden aber prekär leben und das Geld vor allem in Neuproduktionen fliesst.",
+        "corps": [
+          "Das Observatoire romand de la culture hat die Bilanz am 9. Dezember vorgestellt. Von 2020 bis 2025 gingen über 7,2 Millionen Franken an professionelle Compagnien mit Label: 77,2 % für Kreation, 14,5 % für künstlerische Forschung und 8,2 % für die Verbreitung. Zwischen 2022 und 2025 wurden Walliser Produktionen je nach Jahr durchschnittlich 6,4- bis 8,9-mal gespielt, der tiefste Wert der Westschweizer Kantone.",
+          "Die Evaluation stellt viel unbezahlte Arbeit fest sowie Risiken für die psychische Gesundheit durch den Druck, ständig Neues zu schaffen. Compagnien nehmen oft tiefere Löhne in Kauf, um aktiv zu bleiben, und halten die Verkaufspreise der Stücke für niedriger als die geltenden Empfehlungen; die Theater sehen das anders.",
+          "Der Bericht empfiehlt, den ganzen Lebenszyklus eines Stücks zu fördern, von der Forschung bis zur Wiederaufnahme, Tourneen zu begünstigen und die Verfahren zu vereinfachen. Er betrifft die Bühnenkünste allgemein und geht nicht eigens auf die Musik ein."
+        ]
+      },
+      "it": {
+        "titre": "Vallese: il sostegno cantonale ha professionalizzato le arti sceniche, ma gli spettacoli circolano troppo poco",
+        "chapo": "Una valutazione pubblicata dal Canton Vallese conclude che il dispositivo di promozione delle arti sceniche ha contribuito a professionalizzare le compagnie, ma che gli artisti restano precari e che gli aiuti vanno soprattutto alla creazione.",
+        "corps": [
+          "L'Observatoire romand de la culture ha presentato il bilancio il 9 dicembre. Dal 2020 al 2025 oltre 7,2 milioni di franchi sono andati alle compagnie professionali con label: 77,2 % per la creazione, 14,5 % per la ricerca artistica e 8,2 % per la diffusione. Tra il 2022 e il 2025 le produzioni vallesane sono state rappresentate in media da 6,4 a 8,9 volte a seconda dell'anno, il dato più basso dei cantoni romandi.",
+          "La valutazione rileva molto lavoro non retribuito e rischi per la salute mentale legati alla pressione di creare senza sosta. Le compagnie accettano spesso salari più bassi per restare attive e ritengono i prezzi di cessione inferiori alle raccomandazioni in vigore, un punto su cui i teatri dissentono.",
+          "Il rapporto raccomanda di sostenere l'intero ciclo di vita di uno spettacolo, dalla ricerca alla ripresa, di favorire le tournée e di semplificare le procedure. Riguarda le arti sceniche in generale e non tratta in particolare della musica."
+        ]
+      }
+    }
+  },
+  {
     "id": "2026-12-16-fim-la-federation-des-musicien-nes-publie-ses-recommandations-sur-le-streaming-e",
     "rubrique": "International",
     "edition": "Matin",
