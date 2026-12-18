@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-18",
+    "edition": "Matin",
+    "publie_le": "2026-12-18T06:34:26.598Z",
+    "articles": 2,
+    "bulletins": 4,
+    "sources_lues": 31,
+    "sources_total": 60,
+    "detail": "2 articles, 4 bulletins, 0 doublons écartés, 31/60 sources lues",
+    "ecartes": [],
+    "remarques": "WebFetch direct refusé (musikzeitung.ch) : PROVENANCE_REQUIRED ; repli WebSearch allowed_domains puis WebFetch des liens renvoyés. Plafond de 100 appels web par passage presque atteint (98). 31 sources ouvertes, dont plusieurs copies du 17.12 (OFC : copie du 08.12 ; accueil musikzeitung.ch : copie d'avril 2025, actualités lues par pages internes). Non comptées (titres de recherche seulement, illisibles ou non consultées) : Action Intermittence, SSRS, ARCS, Musikrat, VMS, orchester.ch, Swissperform, Suisseculture (ROBOTS_UNREACHABLE), Bühnen Bern (client_error), ESN, St.Gallen, Kammerorchester Basel, OSI, EVL, Gli Angeli, RSI, Theater Basel (SERVER_ERROR), Lucerne Festival, Verbier, HKB, ZHdK, CHEMS, Musikvielfalt, Le Temps, RTS, RMSR, Scènes Magazine, Swissinfo, Bachtrack. Budget cantonal genevois : suite de l'article du 17.12, état au soir du 17.12 ; vote final à suivre. Protestation contre le projet de l'Opéra de Zurich : lu via la RMS (copie anglaise traduite automatiquement), tagesanzeiger.ch : robots_disallowed. Écartés : nouveaux enseignants HEM 2027-2028 et étude OIT/FIM (bloqués), alto co-solo Sinfonietta (dates toujours incohérentes), conférence FIM de Brighton (déjà publiée), symposium Swissmedmusica du 07.11 (compte rendu), fiches Artos solfège, cor, violon et direction d'ensembles à vent (client_error). add_repo introuvable via ToolSearch, dépôt déjà cloné."
+  },
+  {
     "date": "2026-12-17",
     "edition": "Matin",
     "publie_le": "2026-12-17T06:34:46.313Z",

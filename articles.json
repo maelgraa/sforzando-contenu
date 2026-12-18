@@ -1,5 +1,84 @@
 [
   {
+    "id": "2026-12-18-grand-conseil-genevois-debat-budgetaire-ouvert-sans-la-coupe-de-4-aux-associatio",
+    "rubrique": "Politique culturelle",
+    "edition": "Matin",
+    "date": "2026-12-18",
+    "titre": "Grand Conseil genevois : débat budgétaire ouvert sans la coupe de 4 % aux associations, le déficit monte à 536 millions",
+    "chapo": "Le Grand Conseil genevois a largement accepté le 17 décembre d'entrer en matière sur le budget 2027, mais a refusé un report de charges sur les communes ; le débat reprend vendredi 18 décembre, avec des dizaines d'amendements annoncés par le PLR et l'UDC.",
+    "corps": [
+      "Le premier vote portait sur une contribution des communes à la péréquation intercantonale, une économie voulue par le Conseil d'État. Elle a été refusée par 40 voix contre 30 et 22 abstentions, celles du PLR ayant fait basculer le résultat. Le déficit prévu passe ainsi de 437,2 à 536 millions de francs, pour 11,68 milliards de charges.",
+      "Pour la culture, l'enjeu reste la baisse linéaire de 4 % des subventions aux associations, supprimée en commission des finances et contestée notamment par les écoles de musique, de danse et de théâtre. Le PS, les Vert·es, le Centre, LJS et le MCG ont conclu un accord pour adopter un budget et éviter une deuxième année sous douzièmes provisoires. Opposés au budget, le PLR et l'UDC veulent réintroduire des économies par amendement ; les dépêches consultées ne précisent pas si les subventions culturelles sont visées.",
+      "Ces informations reflètent l'état des débats au soir du 17 décembre : le vote final n'était pas connu au moment de publier."
+    ],
+    "sources": [
+      {
+        "label": "Blick (ATS) – Le déficit du budget 2027 s'alourdit avant les débats à Genève (17.12.2026)",
+        "url": "https://www.blick.ch/fr/suisse/romande/geneve-le-deficit-du-budget-2027-est-en-hausse/z68jy6x"
+      },
+      {
+        "label": "bluewin (ATS) – Le déficit du budget 2027 s'alourdit avant les débats à Genève (17.12.2026)",
+        "url": "https://www.bluewin.ch/fr/infos/suisse/le-d-ficit-du-budget-2027-s-alourdit-avant-les-d-bats-gen-ve-li.3718218"
+      }
+    ],
+    "traductions": {
+      "de": {
+        "titre": "Genfer Grosser Rat: Budgetdebatte ohne die 4-Prozent-Kürzung bei den Vereinen eröffnet, Defizit steigt auf 536 Millionen",
+        "chapo": "Der Genfer Grosse Rat ist am 17. Dezember mit klarer Mehrheit auf das Budget 2027 eingetreten, hat aber eine Lastenverschiebung auf die Gemeinden abgelehnt; die Debatte geht am Freitag, 18. Dezember, weiter, FDP und SVP kündigen Dutzende Änderungsanträge an.",
+        "corps": [
+          "Die erste Abstimmung betraf einen Beitrag der Gemeinden an den interkantonalen Finanzausgleich, eine vom Staatsrat gewünschte Sparmassnahme. Sie wurde mit 40 zu 30 Stimmen bei 22 Enthaltungen abgelehnt; die Enthaltungen der FDP gaben den Ausschlag. Das veranschlagte Defizit steigt damit von 437,2 auf 536 Millionen Franken, bei einem Aufwand von 11,68 Milliarden.",
+          "Für die Kultur geht es weiterhin um die lineare Kürzung der Subventionen an Vereine um 4 Prozent, die in der Finanzkommission gestrichen wurde und gegen die sich unter anderem die Musik-, Tanz- und Theaterschulen gewehrt hatten. SP, Grüne, Mitte, LJS und MCG haben sich darauf geeinigt, ein Budget zu verabschieden und ein zweites Jahr mit provisorischen Zwölfteln zu vermeiden. FDP und SVP lehnen das Budget ab und wollen Einsparungen per Antrag wieder einbringen; ob die Kultursubventionen betroffen sind, geht aus den konsultierten Agenturmeldungen nicht hervor.",
+          "Diese Angaben entsprechen dem Stand der Debatte am Abend des 17. Dezember: Das Ergebnis der Schlussabstimmung war bei der Publikation nicht bekannt."
+        ]
+      },
+      "it": {
+        "titre": "Gran Consiglio ginevrino: dibattito sul preventivo aperto senza il taglio del 4 % alle associazioni, il disavanzo sale a 536 milioni",
+        "chapo": "Il 17 dicembre il Gran Consiglio ginevrino ha approvato a larga maggioranza l'entrata in materia sul preventivo 2027, ma ha respinto un trasferimento di oneri ai comuni; il dibattito riprende venerdì 18 dicembre, con decine di emendamenti annunciati da PLR e UDC.",
+        "corps": [
+          "Il primo voto riguardava un contributo dei comuni alla perequazione intercantonale, un risparmio voluto dal Consiglio di Stato. È stato respinto con 40 voti contro 30 e 22 astensioni; decisive le astensioni del PLR. Il disavanzo previsto passa così da 437,2 a 536 milioni di franchi, su 11,68 miliardi di spese.",
+          "Per la cultura la posta in gioco resta il taglio lineare del 4 % delle sovvenzioni alle associazioni, soppresso in commissione delle finanze e contestato in particolare dalle scuole di musica, danza e teatro. PS, Verdi, Centro, LJS e MCG hanno concluso un accordo per adottare un preventivo ed evitare un secondo anno con i dodicesimi provvisori. Contrari al preventivo, PLR e UDC vogliono reintrodurre risparmi tramite emendamenti; i dispacci consultati non precisano se siano toccate le sovvenzioni culturali.",
+          "Queste informazioni riflettono lo stato del dibattito la sera del 17 dicembre: l'esito del voto finale non era noto al momento della pubblicazione."
+        ]
+      }
+    }
+  },
+  {
+    "id": "2026-12-18-heinz-oeschger-architecte-son-groupe-demande-l-arret-immediat-du-projet-de-nouve",
+    "rubrique": "Suisse",
+    "edition": "Matin",
+    "date": "2026-12-18",
+    "titre": "Heinz Oeschger (architecte) : son groupe demande l'arrêt immédiat du projet de nouveau bâtiment de l'Opernhaus Zürich, trop haut à 40 mètres",
+    "chapo": "Un groupe d'architectes coordonné par Heinz Oeschger demande l'« arrêt immédiat » du projet de l'Opernhaus Zürich, parce que le bâtiment prévu à la place du « Fleischkäse » pourrait atteindre 40 mètres, rapporte la Revue musicale suisse du 17 décembre.",
+    "corps": [
+      "Le bâtiment historique de l'Opéra mesure 18 mètres : selon Heinz Oeschger, il paraîtrait écrasé à côté d'une construction de cette taille. La protestation a d'abord été rapportée par le Tages-Anzeiger.",
+      "L'Opéra et le canton de Zurich relativisent : la limite de 40 mètres est une marge de flexibilité, et aucun bâtiment atteignant cette hauteur sur toute sa surface n'est prévu. Le concours de projets a été lancé le 6 novembre et le projet lauréat doit être choisi d'ici fin 2027. Le coût est estimé à 500 millions de francs et le chantier durerait de quatre à six ans."
+    ],
+    "sources": [
+      {
+        "label": "Revue musicale suisse – Neubau des Zürcher Opernhauses sorgt für Protest (17.12.2026)",
+        "url": "https://www.musikzeitung.ch/en/politik/2026/12/neubau-des-zuercher-opernhauses-sorgt-fuer-protest"
+      }
+    ],
+    "traductions": {
+      "de": {
+        "titre": "Heinz Oeschger (Architekt): Seine Gruppe verlangt den sofortigen Stopp des Neubauprojekts am Opernhaus Zürich, 40 Meter seien zu hoch",
+        "chapo": "Eine von Heinz Oeschger koordinierte Gruppe von Architekten verlangt den sofortigen Stopp des Projekts am Opernhaus Zürich, weil der Ersatzbau für den «Fleischkäse» bis zu 40 Meter hoch werden könnte, wie die Schweizer Musikzeitung am 17. Dezember berichtet.",
+        "corps": [
+          "Das historische Opernhaus ist 18 Meter hoch: Laut Heinz Oeschger würde es neben einem Bau dieser Grösse erdrückt wirken. Über den Protest hatte zuerst der Tages-Anzeiger berichtet.",
+          "Opernhaus und Kanton Zürich relativieren: Die Höhenlimite von 40 Metern sei ein Spielraum, ein Gebäude, das diese Höhe auf der ganzen Fläche erreicht, sei nicht vorgesehen. Der Projektwettbewerb wurde am 6. November lanciert, das Siegerprojekt soll bis Ende 2027 feststehen. Die Kosten werden auf 500 Millionen Franken geschätzt, die Bauzeit auf vier bis sechs Jahre."
+        ]
+      },
+      "it": {
+        "titre": "Heinz Oeschger (architetto): il suo gruppo chiede lo stop immediato al progetto del nuovo edificio dell'Opernhaus Zürich, troppo alto con 40 metri",
+        "chapo": "Un gruppo di architetti coordinato da Heinz Oeschger chiede lo stop immediato al progetto dell'Opernhaus Zürich, perché l'edificio previsto al posto del «Fleischkäse» potrebbe raggiungere i 40 metri, riferisce la Schweizer Musikzeitung del 17 dicembre.",
+        "corps": [
+          "L'edificio storico dell'Opera è alto 18 metri: secondo Heinz Oeschger apparirebbe schiacciato accanto a una costruzione di queste dimensioni. Della protesta aveva riferito per primo il Tages-Anzeiger.",
+          "L'Opera e il Cantone di Zurigo relativizzano: il limite di 40 metri è un margine di flessibilità e non è previsto alcun edificio che raggiunga questa altezza su tutta la superficie. Il concorso di progetto è stato lanciato il 6 novembre e il progetto vincitore sarà scelto entro la fine del 2027. Il costo è stimato in 500 milioni di franchi e il cantiere durerebbe da quattro a sei anni."
+        ]
+      }
+    }
+  },
+  {
     "id": "2026-12-17-jugend-und-musik-le-parlement-ajoute-500-000-francs-au-programme-pour-2027",
     "rubrique": "Politique culturelle",
     "edition": "Matin",

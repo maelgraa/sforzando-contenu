@@ -1,5 +1,18 @@
 # Incidents de veille
 
+## 2026-12-18 — Édition du matin
+
+- **WebFetch (lecture directe des URL de sources.json)** : refusé (musikzeitung.ch), sans nouvel essai direct sur les autres sources.
+  - `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The permission request for this URL was not answered in time and was withdrawn. A link that WebSearch returns can usually be fetched without asking the user, so search for the page, then fetch the result link, even if it is this same URL. If you cannot find the page that way, ask the user to include the URL in a message, or retry once they reply: a retry sends them a new permission request and waits for them again."}`
+  - Autres pages bloquées par la même erreur : fim-musicians.org (étude OIT), hem.hesge.ch (nouveaux enseignants 2027-2028).
+  - Contournement : WebSearch avec `allowed_domains`, puis WebFetch des URL renvoyées.
+- **Plafond d'appels web** : 100 recherches et lectures au maximum par passage planifié ; 98 utilisées. 31/60 sources ouvertes.
+- **client_error** (`Not fetched: <url> failed at its site (client_error), and nothing of the page was retrieved.`) : buehnenbern.ch/jobs ; artos-net.ch (solfège, cor, violon, direction d'ensembles à vent).
+- **robots_disallowed** (`Not fetched: <url> failed at its site (robots_disallowed), and nothing of the page was retrieved.`) : tdg.ch (budget cantonal), tagesanzeiger.ch (Opernhaus, 40 mètres).
+- **ROBOTS_UNREACHABLE** (`This site's rules for automated access (robots.txt) could not be read, so the page was not fetched.`) : suisseculture.ch/actualites/.
+- **SERVER_ERROR** (`There was an error while fetching.`) : theater-basel.ch/fr/medias.
+- **add_repo** : outil introuvable via ToolSearch (« No matching deferred tools found ») ; le dépôt était déjà cloné et dans le périmètre.
+
 ## 2026-12-17 — Édition du matin
 
 - **WebFetch (lecture directe des URL de sources.json)** : refusé (musikzeitung.ch), sans nouvel essai direct sur les autres sources.

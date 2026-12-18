@@ -1,5 +1,92 @@
 [
   {
+    "id": "2026-12-18-luzerner-sinfonieorchester-alto-chef-fe-d-attaque-deux-premiers-violons-tutti-et",
+    "categorie": "Auditions & concours",
+    "date": "2026-12-18",
+    "titre": "Luzerner Sinfonieorchester : alto chef·fe d'attaque, deux premiers violons tutti et deuxième trompette au concours",
+    "info": "Trois nouveaux concours pour des engagements fixes : alto chef·fe d'attaque (Stimmführer·in, au moins 50 %, délai le 17 janvier 2027, épreuve le 16 mars), deux postes de premier violon tutti (100 % et 66 %, délai le 24 janvier, épreuve le 4 mars) et deuxième trompette (66 %, délai le 31 janvier, épreuve le 15 mars). Candidatures via muvac.",
+    "echeance": "2027-01-31",
+    "source": {
+      "label": "Luzerner Sinfonieorchester — Jobs",
+      "url": "https://sinfonieorchester.ch/de/ueber-uns/jobs"
+    },
+    "traductions": {
+      "de": {
+        "titre": "Luzerner Sinfonieorchester: Stimmführung Viola, zwei Tuttistellen 1. Violine und 2. Trompete ausgeschrieben",
+        "info": "Drei neue Ausschreibungen für Festanstellungen: Stimmführer:in Viola (mindestens 50 %, Frist 17. Januar 2027, Probespiel 16. März), zwei Tuttistellen 1. Violine (100 % und 66 %, Frist 24. Januar, Probespiel 4. März) und 2. Trompete (66 %, Frist 31. Januar, Probespiel 15. März). Bewerbungen über muvac."
+      },
+      "it": {
+        "titre": "Luzerner Sinfonieorchester: a concorso prima parte di viola, due primi violini di fila e seconda tromba",
+        "info": "Tre nuovi concorsi per impieghi fissi: capo fila delle viole (Stimmführer:in, almeno 50 %, termine 17 gennaio 2027, audizione 16 marzo), due posti di primo violino di fila (100 % e 66 %, termine 24 gennaio, audizione 4 marzo) e seconda tromba (66 %, termine 31 gennaio, audizione 15 marzo). Candidature via muvac."
+      }
+    }
+  },
+  {
+    "id": "2026-12-18-orchestre-de-la-suisse-romande-violoncelle-et-contrebasse-tuttistes-epreuves-en-",
+    "categorie": "Auditions & concours",
+    "date": "2026-12-18",
+    "titre": "Orchestre de la Suisse Romande : violoncelle et contrebasse tuttistes, épreuves en mai et juin 2027",
+    "info": "L'OSR met au concours un poste de violoncelle tuttiste (inscriptions jusqu'au 13 mars 2027, épreuves les 30 et 31 mai) et un poste de contrebasse tuttiste (inscriptions du 7 janvier au 6 avril, épreuve le 14 juin). Inscriptions via muvac.",
+    "echeance": "2027-04-06",
+    "source": {
+      "label": "OSR — Concours et auditions",
+      "url": "https://www.osr.ch/fr/losr/orchestre/concours-et-auditions"
+    },
+    "traductions": {
+      "de": {
+        "titre": "Orchestre de la Suisse Romande: Tuttistellen Violoncello und Kontrabass, Probespiele im Mai und Juni 2027",
+        "info": "Das OSR schreibt eine Tuttistelle Violoncello (Anmeldung bis 13. März 2027, Probespiel am 30. und 31. Mai) und eine Tuttistelle Kontrabass (Anmeldung vom 7. Januar bis 6. April, Probespiel am 14. Juni) aus. Anmeldung über muvac."
+      },
+      "it": {
+        "titre": "Orchestre de la Suisse Romande: violoncello e contrabbasso di fila, prove a maggio e giugno 2027",
+        "info": "L'OSR mette a concorso un posto di violoncello di fila (iscrizioni fino al 13 marzo 2027, prove il 30 e 31 maggio) e un posto di contrabbasso di fila (iscrizioni dal 7 gennaio al 6 aprile, prova il 14 giugno). Iscrizioni via muvac."
+      }
+    }
+  },
+  {
+    "id": "2026-12-18-fondation-landis-gyr-vingt-bourses-de-30-000-francs-ouvertes-aussi-a-la-composit",
+    "categorie": "Auditions & concours",
+    "date": "2026-12-18",
+    "titre": "Fondation Landis & Gyr : vingt bourses de 30 000 francs, ouvertes aussi à la composition, délai le 31 janvier 2027",
+    "info": "La fondation double le nombre de ses bourses annuelles, de dix à vingt « Artist Grants » de 30 000 francs. Elles s'adressent aux artistes professionnel·les suisses ou domicilié·es en Suisse, dont les compositeur·rices de tous les genres musicaux ; dossier en ligne jusqu'au 31 janvier 2027.",
+    "echeance": "2027-01-31",
+    "source": {
+      "label": "Landis & Gyr Stiftung — Stipendien",
+      "url": "https://www.lg-stiftung.ch/de/was-wir-tun/stipendien"
+    },
+    "traductions": {
+      "de": {
+        "titre": "Landis & Gyr Stiftung: zwanzig Stipendien zu 30 000 Franken, auch für Komposition, Frist 31. Januar 2027",
+        "info": "Die Stiftung verdoppelt die Zahl ihrer jährlichen Stipendien von zehn auf zwanzig «Artist Grants» zu 30 000 Franken. Sie richten sich an professionelle Kunstschaffende mit Schweizer Nationalität oder Wohnsitz in der Schweiz, darunter Komponist:innen aller musikalischen Genres; Online-Dossier bis 31. Januar 2027."
+      },
+      "it": {
+        "titre": "Fondazione Landis & Gyr: venti borse da 30 000 franchi, aperte anche alla composizione, termine 31 gennaio 2027",
+        "info": "La fondazione raddoppia il numero delle sue borse annuali, da dieci a venti «Artist Grants» da 30 000 franchi. Si rivolgono ad artisti professionisti svizzeri o domiciliati in Svizzera, tra cui compositrici e compositori di tutti i generi musicali; dossier online entro il 31 gennaio 2027."
+      }
+    }
+  },
+  {
+    "id": "2026-12-18-felix-hauswirth-et-armin-bachmann-laureats-du-prix-stephan-jaeggi-2026-de-la-mus",
+    "categorie": "Auditions & concours",
+    "date": "2026-12-18",
+    "titre": "Felix Hauswirth et Armin Bachmann : lauréats du prix Stephan Jaeggi 2026 de la musique à vent",
+    "info": "Felix Hauswirth, ancien professeur de direction d'orchestre à vent à la Haute école de musique de Bâle, a reçu en novembre à Zoug cette distinction de la musique à vent suisse, annonce la FHNW le 15 décembre. L'autre lauréat 2026, Armin Bachmann, l'avait reçue le 4 octobre.",
+    "source": {
+      "label": "Association suisse des musiques — Deux lauréats pour le prix « Stephan Jaeggi » 2026",
+      "url": "https://www.windband.ch/fr/aktuelles/zwei-stephan-jaeggi-preistrager-2026"
+    },
+    "traductions": {
+      "de": {
+        "titre": "Felix Hauswirth und Armin Bachmann: Träger des Stephan-Jaeggi-Preises 2026 für Blasmusik",
+        "info": "Felix Hauswirth, ehemaliger Professor für Blasorchesterdirektion an der Hochschule für Musik Basel, hat im November in Zug diese Auszeichnung der Schweizer Blasmusik erhalten, wie die FHNW am 15. Dezember meldet. Der zweite Preisträger 2026, Armin Bachmann, hatte sie am 4. Oktober entgegengenommen."
+      },
+      "it": {
+        "titre": "Felix Hauswirth e Armin Bachmann: vincitori del premio Stephan Jaeggi 2026 per la musica per fiati",
+        "info": "Felix Hauswirth, già professore di direzione di orchestra di fiati alla Hochschule für Musik di Basilea, ha ricevuto in novembre a Zugo questo riconoscimento della musica per fiati svizzera, comunica la FHNW il 15 dicembre. L'altro premiato 2026, Armin Bachmann, lo aveva ricevuto il 4 ottobre."
+      }
+    }
+  },
+  {
     "id": "2026-12-17-isa-wiss-la-chanteuse-recoit-le-kulturforderpreis-2026-du-canton-de-lucerne",
     "categorie": "Auditions & concours",
     "date": "2026-12-17",
