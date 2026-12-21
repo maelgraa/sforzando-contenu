@@ -1,5 +1,26 @@
 [
   {
+    "id": "2026-12-21-valentine-michaud-musik-akademie-basel-la-saxophoniste-nommee-professeure-a-l-in",
+    "categorie": "Emplois & enseignement",
+    "date": "2026-12-21",
+    "titre": "Valentine Michaud (Musik-Akademie Basel) : la saxophoniste nommée professeure à l'Institut Klassik dès 2027/28",
+    "info": "La saxophoniste franco-suisse Valentine Michaud enseignera le saxophone comme professeure à l'Institut Klassik de la Hochschule für Musik de Bâle à partir de l'année d'études 2027/28. Elle enseigne depuis 2017 au Conservatoire populaire de musique de Genève et a été professeure invitée au Royal Northern College of Music de Manchester de 2024 à 2026.",
+    "source": {
+      "label": "Musik-Akademie Basel",
+      "url": "https://www.musik-akademie.ch/de/news/detail/valentine-michaud-wird-neue-professorin-fuer-saxophon-am-institut-klassik.html"
+    },
+    "traductions": {
+      "de": {
+        "titre": "Valentine Michaud (Musik-Akademie Basel): Die Saxophonistin wird ab 2027/28 Professorin am Institut Klassik",
+        "info": "Die französisch-schweizerische Saxophonistin Valentine Michaud unterrichtet ab dem Studienjahr 2027/28 als Professorin für Saxophon am Institut Klassik der Hochschule für Musik Basel. Sie unterrichtet seit 2017 am Conservatoire populaire de musique de Genève und war von 2024 bis 2026 Gastprofessorin am Royal Northern College of Music in Manchester."
+      },
+      "it": {
+        "titre": "Valentine Michaud (Musik-Akademie Basel): la sassofonista nominata professoressa all'Institut Klassik dal 2027/28",
+        "info": "La sassofonista franco-svizzera Valentine Michaud insegnerà sassofono come professoressa all'Institut Klassik della Hochschule für Musik di Basilea dall'anno accademico 2027/28. Insegna dal 2017 al Conservatoire populaire de musique de Genève ed è stata professoressa ospite al Royal Northern College of Music di Manchester dal 2024 al 2026."
+      }
+    }
+  },
+  {
     "id": "2026-12-18-luzerner-sinfonieorchester-alto-chef-fe-d-attaque-deux-premiers-violons-tutti-et",
     "categorie": "Auditions & concours",
     "date": "2026-12-18",

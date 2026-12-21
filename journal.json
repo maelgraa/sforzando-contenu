@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-21",
+    "edition": "Matin",
+    "publie_le": "2026-12-21T06:28:52.714Z",
+    "articles": 0,
+    "bulletins": 1,
+    "sources_lues": 34,
+    "sources_total": 60,
+    "detail": "0 articles, 1 bulletins, 0 doublons écartés, 34/60 sources lues",
+    "ecartes": [],
+    "remarques": "WebFetch direct refusé sur les URL de sources.json (PROVENANCE_REQUIRED : « The user did not answer an earlier permission request in time, so the request for this URL was not sent to them… » / « The permission request for this URL was not answered in time and was withdrawn… »), y compris hem.hesge.ch (nouveaux enseignants 2027-2028, Masters révisés, admissions 2027). Repli WebSearch allowed_domains + WebFetch. Plafond ~100 appels web atteint : 34/60 sources lues. Autres erreurs : sing-akademie.ch (SERVER_ERROR « There was an error while fetching. »), letemps.ch OCG appelle à l'aide (« failed at its site (client_error) »). Non lues : Action Intermittence, ARCS, VMS, OCL, ESN, OCF, Contrechamps, OSI, TOBS, EVL, Gli Angeli, Sing-Akademie, Basler Madrigalisten, RSI, Opéra de Lausanne, Theater Basel, HKB, ZHdK, CHEMS, Observatoire, Le Temps, RTS, RMSR, Scènes, Swissinfo, Artos. add_repo introuvable via ToolSearch : dépôt déjà cloné et dans le périmètre."
+  },
+  {
     "date": "2026-12-18",
     "edition": "Matin",
     "publie_le": "2026-12-18T06:34:26.598Z",
