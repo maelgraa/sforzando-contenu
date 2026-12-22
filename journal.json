@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-22",
+    "edition": "Matin",
+    "publie_le": "2026-12-22T06:33:54.515Z",
+    "articles": 1,
+    "bulletins": 0,
+    "sources_lues": 34,
+    "sources_total": 60,
+    "detail": "1 articles, 0 bulletins, 0 doublons écartés, 34/60 sources lues",
+    "ecartes": [],
+    "remarques": "WebFetch direct refusé sur les URL de sources.json (PROVENANCE_REQUIRED : « The user did not answer an earlier permission request in time, so the request for this URL was not sent to them… » / « The permission request for this URL was not answered in time and was withdrawn… »), y compris hem.hesge.ch (nouveaux enseignants 2027-2028, offre Master repensée) et konzertundtheater.ch/blog/pietro-rizzo/. Repli WebSearch allowed_domains + WebFetch. Plafond ~100 appels web atteint : 34/60 sources lues. Autres erreurs : theater-basel.ch/fr/medias (SERVER_ERROR « There was an error while fetching. »), letemps.ch (OCG appelle à l'aide ; Steve Roger) et rts.ch (orchestres éphémères contre l'austérité) « failed at its site (client_error) ». Non lues : SSRS, ARCS, SONART, SSPM (titres sans dates seulement), OCG, ESN, OCF, Contrechamps, Luzerner SO, TOBS, EVL, Gli Angeli, Sing-Akademie, Basler Madrigalisten, RSI, Opéra de Lausanne, Theater Basel, HKB, CHEMS, Musikvielfalt, Le Temps, RTS, RMSR, Scènes, SRF, Swissinfo. Sinfonietta : concours alto co-solo publié le 11.12.2026 mais daté sur la page du 8 juin 2026 (délai 27 mai 2026) : écarté, dates incohérentes. add_repo introuvable via ToolSearch : dépôt déjà cloné et dans le périmètre."
+  },
+  {
     "date": "2026-12-21",
     "edition": "Matin",
     "publie_le": "2026-12-21T06:28:52.714Z",

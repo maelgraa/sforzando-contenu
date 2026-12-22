@@ -1,5 +1,41 @@
 [
   {
+    "id": "2026-12-22-buhnen-bern-151-237-spectateurs-et-des-comptes-equilibres-en-2025-26-malgre-25-r",
+    "rubrique": "Suisse",
+    "edition": "Matin",
+    "date": "2026-12-22",
+    "titre": "Bühnen Bern : 151 237 spectateurs et des comptes équilibrés en 2025/26, malgré 25 représentations supprimées",
+    "chapo": "Bühnen Bern, qui réunit le théâtre de la ville et le Berner Symphonieorchester, a publié le 15 décembre 2026 son rapport de gestion 2025/26 : 151 237 spectateurs pour 490 représentations, un taux d'occupation de 86 % et des comptes annuels équilibrés.",
+    "corps": [
+      "La saison précédente avait réuni 151 920 spectateurs pour 476 représentations. Le taux d'occupation atteint 86 % sur l'ensemble des lieux et 89 % aux Vidmarhallen. Les comptes 2025/26 sont équilibrés, mais les recettes de représentations sont inférieures de 2 % à celles, record, de 2024/25. Vingt-cinq représentations de théâtre et d'opéra ont été supprimées en raison de la restructuration du Stadttheater. Selon le communiqué, la contribution des collectivités publiques prévue par le contrat de prestations 2023-2027 a diminué ; aucun montant n'est indiqué.",
+      "Avec 46 614 spectateurs, les concerts restent la division la plus fréquentée, devant le théâtre (43 150, contre 49 000 la saison précédente), l'opéra (35 807) et le ballet (17 067, contre 11 455). Le Berner Symphonieorchester, dont Krzysztof Urbański est le chef principal, a donné trois concerts spéciaux de moins que l'année précédente. Son flûte solo Riccardo Cellacchi a remporté le premier prix du 11e Concours international de flûte de Kobe."
+    ],
+    "sources": [
+      {
+        "label": "Bühnen Bern, communiqué « Geschäftsbericht 2025/2026 veröffentlicht » (15.12.2026)",
+        "url": "https://buehnenbern.ch/site/assets/files/59632/medienmitteilung_bb_gescha_ftsbericht_saison_2025_26.pdf"
+      }
+    ],
+    "traductions": {
+      "de": {
+        "titre": "Bühnen Bern: 151 237 Zuschauerinnen und Zuschauer und ausgeglichene Rechnung 2025/26, trotz 25 gestrichener Vorstellungen",
+        "chapo": "Bühnen Bern, Träger des Stadttheaters und des Berner Symphonieorchesters, hat am 15. Dezember 2026 den Geschäftsbericht 2025/26 veröffentlicht: 151 237 Besucherinnen und Besucher an 490 Vorstellungen, eine Auslastung von 86 Prozent und eine ausgeglichene Jahresrechnung.",
+        "corps": [
+          "In der Vorsaison waren es 151 920 Besucherinnen und Besucher an 476 Vorstellungen. Die Auslastung beträgt über alle Spielstätten 86 Prozent, in den Vidmarhallen 89 Prozent. Die Jahresrechnung 2025/26 ist ausgeglichen, die Vorstellungserträge liegen jedoch 2 Prozent unter dem Rekordwert von 2024/25. Wegen der Restrukturierung des Stadttheaters wurden 25 Schauspiel- und Opernvorstellungen gestrichen. Laut Mitteilung ist der Beitrag der öffentlichen Hand im Leistungsvertrag 2023–2027 gesunken; einen Betrag nennt sie nicht.",
+          "Mit 46 614 Besucherinnen und Besuchern bleiben die Konzerte die meistbesuchte Sparte, vor dem Schauspiel (43 150, Vorsaison 49 000), der Oper (35 807) und dem Ballett (17 067, Vorsaison 11 455). Das Berner Symphonieorchester unter Chefdirigent Krzysztof Urbański gab drei Sonderkonzerte weniger als im Vorjahr. Soloflötist Riccardo Cellacchi gewann den ersten Preis am 11. Internationalen Flötenwettbewerb in Kobe."
+        ]
+      },
+      "it": {
+        "titre": "Bühnen Bern: 151 237 spettatori e conti in pareggio nel 2025/26, nonostante 25 rappresentazioni soppresse",
+        "chapo": "Bühnen Bern, che riunisce il teatro cittadino e il Berner Symphonieorchester, ha pubblicato il 15 dicembre 2026 il rapporto di gestione 2025/26: 151 237 spettatori per 490 rappresentazioni, un tasso di occupazione dell'86 % e conti annuali in pareggio.",
+        "corps": [
+          "Nella stagione precedente gli spettatori erano stati 151 920 per 476 rappresentazioni. Il tasso di occupazione è dell'86 % sull'insieme delle sale e dell'89 % alle Vidmarhallen. I conti 2025/26 sono in pareggio, ma gli incassi delle rappresentazioni sono inferiori del 2 % al record del 2024/25. Venticinque rappresentazioni di teatro e d'opera sono state soppresse a causa della ristrutturazione dello Stadttheater. Secondo il comunicato, il contributo degli enti pubblici previsto dal contratto di prestazioni 2023-2027 è diminuito; non viene indicato alcun importo.",
+          "Con 46 614 spettatori, i concerti restano il settore più frequentato, davanti al teatro (43 150, contro 49 000 nella stagione precedente), all'opera (35 807) e al balletto (17 067, contro 11 455). Il Berner Symphonieorchester, il cui direttore principale è Krzysztof Urbański, ha tenuto tre concerti speciali in meno rispetto all'anno precedente. Il suo primo flauto Riccardo Cellacchi ha vinto il primo premio all'11° Concorso internazionale di flauto di Kobe."
+        ]
+      }
+    }
+  },
+  {
     "id": "2026-12-18-grand-conseil-genevois-debat-budgetaire-ouvert-sans-la-coupe-de-4-aux-associatio",
     "rubrique": "Politique culturelle",
     "edition": "Matin",
