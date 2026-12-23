@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-23",
+    "edition": "Matin",
+    "publie_le": "2026-12-23T06:25:35.582Z",
+    "articles": 3,
+    "bulletins": 0,
+    "sources_lues": 34,
+    "sources_total": 60,
+    "detail": "3 articles, 0 bulletins, 0 doublons écartés, 34/60 sources lues",
+    "ecartes": [],
+    "remarques": "WebFetch direct refusé (PROVENANCE_REQUIRED) sur smv.ch/fr/ et musikzeitung.ch ; repli WebSearch avec allowed_domains puis WebFetch des URL renvoyées. Plafond d'environ 100 appels web atteint : 34/60 sources lues. Échecs : verband-musikschulen.ch/de/medien/newsletter et artos-net.ch (direction d'orchestre HES) en client_error ; musikzeitung.ch/basis/kmhs en SERVER_ERROR. Page d'accueil musikzeitung.ch servie en copie d'octobre. Outil add_repo introuvable : dépôt déjà cloné et dans le périmètre. Aucun bulletin nouveau (auditions OSR, Musikkollegium, Sinfonietta déjà publiées)."
+  },
+  {
     "date": "2026-12-22",
     "edition": "Matin",
     "publie_le": "2026-12-22T06:33:54.515Z",

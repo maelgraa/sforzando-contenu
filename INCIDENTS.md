@@ -1,5 +1,17 @@
 # Incidents de veille
 
+## 2026-12-23 — Édition du matin
+
+- **WebFetch (lecture directe des URL de sources.json)** : refusé dès les premiers essais (smv.ch/fr/, musikzeitung.ch).
+  - `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The permission request for this URL was not answered in time and was withdrawn. A link that WebSearch returns can usually be fetched without asking the user, so search for the page, then fetch the result link, even if it is this same URL. If you cannot find the page that way, ask the user to include the URL in a message, or retry once they reply: a retry sends them a new permission request and waits for them again."}`
+  - `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The user did not answer an earlier permission request in time, so the request for this URL was not sent to them. A link that WebSearch returns can usually be fetched without asking the user, so search for the page, then fetch the result link, even if it is this same URL. If you cannot find the page that way, ask the user to include the URL in a message, or retry once they reply: a retry sends them a new permission request and waits for them again."}`
+  - Contournement : WebSearch avec `allowed_domains`, puis WebFetch des URL renvoyées.
+- **Plafond d'appels web** : environ 100 recherches et lectures par passage planifié, atteint. 34/60 sources lues.
+- **client_error** (`Not fetched: <url> failed at its site (client_error), and nothing of the page was retrieved.`) : verband-musikschulen.ch/de/medien/newsletter ; artos-net.ch/emplois/maitre-denseignement-hes-direction-dorchestre-0.
+- **SERVER_ERROR** (`There was an error while fetching.`) : musikzeitung.ch/basis/kmhs.
+- **Copie périmée** : la page d'accueil de musikzeitung.ch est servie en copie du 26.10.2026.
+- **add_repo** : outil introuvable via ToolSearch (« No matching deferred tools found ») ; le dépôt était déjà cloné et dans le périmètre.
+
 ## 2026-12-22 — Édition du matin
 
 - **WebFetch (lecture directe des URL de sources.json)** : refusé dès les premiers essais (musikzeitung.ch, smv.ch/fr/).
