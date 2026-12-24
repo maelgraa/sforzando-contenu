@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-24",
+    "edition": "Matin",
+    "publie_le": "2026-12-24T06:36:53.350Z",
+    "articles": 1,
+    "bulletins": 1,
+    "sources_lues": 34,
+    "sources_total": 60,
+    "detail": "1 articles, 1 bulletins, 0 doublons écartés, 34/60 sources lues",
+    "ecartes": [],
+    "remarques": "WebFetch direct refusé (PROVENANCE_REQUIRED) sur smv.ch/fr/, musikzeitung.ch, le communiqué PDF Urbański de buehnenbern.ch et deux pages hem.hesge.ch (nouveaux-enseignants-la-rentree-2027-2028, offre-formation-master-repensee) ; repli WebSearch avec allowed_domains. Non lues : Suisseculture (ROBOTS_UNREACHABLE), VMS, Le Temps et RTS (client_error), et 22 autres sources faute d'appels web (plafond d'environ 100 atteint). Copie de la page d'accueil musikzeitung.ch périmée (avril 2025). Écartés : prolongation de Krzysztof Urbański à Berne jusqu'en 2032 (communiqué du 17.02.2026, trop ancien), nomination de Nicolas Bucher à l'OCG (2025), interview de Christian Leuenberger (SUISA, déjà traitée), auditions de l'Opernhaus (déjà traitées le 02.11). add_repo introuvable via ToolSearch ; dépôt déjà cloné."
+  },
+  {
     "date": "2026-12-23",
     "edition": "Matin",
     "publie_le": "2026-12-23T06:25:35.582Z",

@@ -1,5 +1,38 @@
 [
   {
+    "id": "2026-12-24-pro-helvetia-une-enquete-sur-les-obstacles-et-les-discriminations-dans-le-travai",
+    "rubrique": "Politique culturelle",
+    "edition": "Matin",
+    "date": "2026-12-24",
+    "titre": "Pro Helvetia : une enquête sur les obstacles et les discriminations dans le travail culturel, ouverte jusqu'au 15 janvier",
+    "chapo": "Pro Helvetia, l'Institut Nouvelle Suisse (INES), l'Université de Berne et le Center for Social Research invitent jusqu'au 15 janvier 2027 les personnes actives dans la culture en Suisse à répondre à une enquête sur la participation, l'accessibilité et la discrimination.",
+    "corps": [
+      "L'enquête vise à identifier les « obstacles et discriminations rencontrés par les personnes actives dans le domaine culturel en Suisse ». Elle s'adresse à toutes celles et ceux qui travaillent dans la culture, à titre professionnel, amateur ou bénévole, et se remplit en ligne. L'Observatoire romand de la culture l'a relayée le 23 décembre 2026 ; aucun résultat ni calendrier de publication n'est encore annoncé."
+    ],
+    "sources": [
+      {
+        "label": "Observatoire romand de la culture",
+        "url": "https://www.observatoire-culture.ch/enquete-sur-la-participation-laccessibilite-et-la-discrimination-dans-la-culture/"
+      }
+    ],
+    "traductions": {
+      "de": {
+        "titre": "Pro Helvetia: Umfrage zu Hürden und Diskriminierung in der Kulturarbeit, offen bis 15. Januar",
+        "chapo": "Pro Helvetia, das Institut Neue Schweiz (INES), die Universität Bern und das Center for Social Research laden Kulturschaffende in der Schweiz bis zum 15. Januar 2027 zu einer Umfrage über Teilhabe, Zugänglichkeit und Diskriminierung ein.",
+        "corps": [
+          "Die Umfrage soll Hürden und Diskriminierungen erfassen, denen Menschen begegnen, die in der Schweiz im Kulturbereich tätig sind. Sie richtet sich an alle, die beruflich, als Amateure oder ehrenamtlich in der Kultur arbeiten, und wird online ausgefüllt. Das Observatoire romand de la culture hat sie am 23. Dezember 2026 bekannt gemacht; Ergebnisse oder ein Zeitplan für deren Veröffentlichung sind noch nicht angekündigt."
+        ]
+      },
+      "it": {
+        "titre": "Pro Helvetia: un sondaggio su ostacoli e discriminazioni nel lavoro culturale, aperto fino al 15 gennaio",
+        "chapo": "Pro Helvetia, l'Institut Neue Schweiz (INES), l'Università di Berna e il Center for Social Research invitano fino al 15 gennaio 2027 chi lavora nella cultura in Svizzera a rispondere a un sondaggio su partecipazione, accessibilità e discriminazione.",
+        "corps": [
+          "Il sondaggio intende individuare gli ostacoli e le discriminazioni incontrati da chi è attivo nel settore culturale in Svizzera. Si rivolge a tutte le persone che lavorano nella cultura, a titolo professionale, amatoriale o volontario, e si compila online. L'Observatoire romand de la culture lo ha segnalato il 23 dicembre 2026; non sono ancora stati annunciati risultati né un calendario di pubblicazione."
+        ]
+      }
+    }
+  },
+  {
     "id": "2026-12-23-thomas-may-repertoire-les-reeditions-d-archives-representent-57-des-enregistreme",
     "rubrique": "International",
     "edition": "Matin",

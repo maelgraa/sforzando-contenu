@@ -1,5 +1,17 @@
 # Incidents de veille
 
+## 2026-12-24 — Édition du matin
+
+- **WebFetch (lecture directe des URL)** : refusé dès les premiers essais (smv.ch/fr/, musikzeitung.ch), puis sur buehnenbern.ch/site/assets/files/59921/mm_bu_hnen_bern_urbanski_bso_003.pdf et deux pages listées par hem.hesge.ch (nouveaux-enseignants-la-rentree-2027-2028, offre-formation-master-repensee).
+  - `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The user did not answer an earlier permission request in time, so the request for this URL was not sent to them. A link that WebSearch returns can usually be fetched without asking the user, so search for the page, then fetch the result link, even if it is this same URL. If you cannot find the page that way, ask the user to include the URL in a message, or retry once they reply: a retry sends them a new permission request and waits for them again."}`
+  - `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The permission request for this URL was not answered in time and was withdrawn. A link that WebSearch returns can usually be fetched without asking the user, so search for the page, then fetch the result link, even if it is this same URL. If you cannot find the page that way, ask the user to include the URL in a message, or retry once they reply: a retry sends them a new permission request and waits for them again."}`
+  - Contournement : WebSearch avec `allowed_domains` (parfois plusieurs domaines par requête), puis WebFetch des URL renvoyées.
+- **Plafond d'appels web** : environ 100 recherches et lectures par passage planifié, atteint. 34/60 sources lues.
+- **ROBOTS_UNREACHABLE** (`This site's rules for automated access (robots.txt) could not be read, so the page was not fetched. Possible causes: the site had an error or did not answer in time, or the web address does not exist.`) : suisseculture.ch/actualites/.
+- **client_error** (`Not fetched: <url> failed at its site (client_error), and nothing of the page was retrieved.`) : verband-musikschulen.ch/de/musikschule/musikpaedagogik/stellenbesetzungen ; rts.ch (« Genève et Lausanne : des orchestres éphémères contre l'austérité ») ; letemps.ch/tags/musique-classique.
+- **Copie périmée** : la page d'accueil de musikzeitung.ch est servie en copie d'avril 2025.
+- **add_repo** : outil introuvable via ToolSearch (« No matching deferred tools found ») ; le dépôt était déjà cloné et dans le périmètre.
+
 ## 2026-12-23 — Édition du matin
 
 - **WebFetch (lecture directe des URL de sources.json)** : refusé dès les premiers essais (smv.ch/fr/, musikzeitung.ch).
