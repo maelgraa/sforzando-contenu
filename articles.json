@@ -1,5 +1,80 @@
 [
   {
+    "id": "2026-12-25-lucerne-festival-la-fondation-kuhne-prolonge-son-soutien-de-trois-ans-jusqu-a-fi",
+    "rubrique": "Suisse",
+    "edition": "Matin",
+    "date": "2026-12-25",
+    "titre": "Lucerne Festival : la Fondation Kühne prolonge son soutien de trois ans, jusqu'à fin 2030",
+    "chapo": "La Fondation Kühne, sponsor principal de Lucerne Festival depuis 2020, a annoncé le 17 novembre 2026 qu'elle prolonge de trois ans, jusqu'à fin 2030, son engagement pour le festival d'été et le Lucerne Festival Orchestra.",
+    "corps": [
+      "Partenaire de Lucerne Festival depuis 2008 et sponsor principal depuis 2020, la Fondation Kühne renouvelle son soutien pour trois années supplémentaires, jusqu'à fin 2030. Le partenariat porte sur le festival d'été et sur le Lucerne Festival Orchestra. Le communiqué ne mentionne aucun montant.",
+      "La fondation, créée en 1976 par la famille Kühne et établie à Schindellegi (SZ), concentre son soutien culturel sur la musique classique. Son président, Thomas Staehelin, souligne les liens étroits qui l'unissent depuis de nombreuses années au festival et à son orchestre ; l'intendant du festival, Sebastian Nordmann, remercie la fondation pour sa confiance et la fiabilité de son soutien."
+    ],
+    "sources": [
+      {
+        "label": "Lucerne Festival, communiqué du 17 novembre 2026",
+        "url": "https://www.lucernefestival.ch/de/presse/medienmitteilungen/download/377"
+      }
+    ],
+    "traductions": {
+      "de": {
+        "titre": "Lucerne Festival: Die Kühne-Stiftung verlängert ihr Engagement um drei Jahre bis Ende 2030",
+        "chapo": "Die Kühne-Stiftung, seit 2020 Hauptsponsorin von Lucerne Festival, hat am 17. November 2026 angekündigt, dass sie ihr Engagement für das Sommer-Festival und das Lucerne Festival Orchestra um drei Jahre bis Ende 2030 verlängert.",
+        "corps": [
+          "Die Kühne-Stiftung ist seit 2008 Partnerin von Lucerne Festival und seit 2020 Hauptsponsorin; nun verlängert sie ihre Unterstützung um weitere drei Jahre bis Ende 2030. Die Partnerschaft umfasst das Sommer-Festival und das Lucerne Festival Orchestra. Einen Betrag nennt die Medienmitteilung nicht.",
+          "Die 1976 von der Familie Kühne gegründete Stiftung mit Sitz in Schindellegi (SZ) konzentriert ihre Kulturförderung auf die klassische Musik. Stiftungsratspräsident Thomas Staehelin betont die langjährige enge Verbundenheit mit dem Festival und seinem Orchester; Intendant Sebastian Nordmann dankt der Stiftung für ihr Vertrauen und ihre verlässliche Unterstützung."
+        ]
+      },
+      "it": {
+        "titre": "Lucerne Festival: la Fondazione Kühne prolunga il suo sostegno di tre anni, fino alla fine del 2030",
+        "chapo": "La Fondazione Kühne, sponsor principale di Lucerne Festival dal 2020, ha annunciato il 17 novembre 2026 che prolunga di tre anni, fino alla fine del 2030, il suo impegno per il festival estivo e la Lucerne Festival Orchestra.",
+        "corps": [
+          "Partner di Lucerne Festival dal 2008 e sponsor principale dal 2020, la Fondazione Kühne rinnova il suo sostegno per altri tre anni, fino alla fine del 2030. Il partenariato riguarda il festival estivo e la Lucerne Festival Orchestra. Il comunicato non indica alcun importo.",
+          "La fondazione, creata nel 1976 dalla famiglia Kühne e con sede a Schindellegi (SZ), concentra il suo sostegno culturale sulla musica classica. Il suo presidente, Thomas Staehelin, sottolinea i legami stretti che da molti anni la uniscono al festival e alla sua orchestra; l'intendente del festival, Sebastian Nordmann, ringrazia la fondazione per la fiducia e l'affidabilità del suo sostegno."
+        ]
+      }
+    }
+  },
+  {
+    "id": "2026-12-25-conservatorio-della-svizzera-italiana-une-etude-aupres-de-64-seniors-tessinois-p",
+    "rubrique": "Suisse",
+    "edition": "Matin",
+    "date": "2026-12-25",
+    "titre": "Conservatorio della Svizzera italiana : une étude auprès de 64 seniors tessinois plaide pour l'éducation musicale à tout âge",
+    "chapo": "Dans la Revue musicale suisse du 7 décembre 2026, Paolo Paolantonio et Massimo Zicari (Conservatorio della Svizzera italiana) présentent une étude menée en 2023 et 2024 auprès de 64 seniors tessinois, selon laquelle la musique leur apporte émotions, souvenirs positifs et réconfort.",
+    "corps": [
+      "L'étude a été menée par le Conservatorio della Svizzera italiana avec le soutien de trois associations de seniors. Trois programmes musicaux gratuits et ouverts à tous (musique classique et opéra, jazz, chanson d'auteur, musiques de film, musiques du monde) étaient animés par des enseignants et des étudiants formés à cet effet. Sur les 64 participants, 16 ont accepté un entretien semi-directif.",
+      "Selon les auteurs, la musique suscite chez les participants des émotions et des souvenirs autobiographiques positifs, apporte réconfort et enrichissement spirituel, parfois jusqu'à des expériences de transcendance. Certains ont exprimé de la honte de ne pas avoir reçu de formation musicale. Les auteurs concluent que l'éducation musicale profite bien au-delà de l'école et appellent à davantage de recherche sur les interventions musicales et à former des professionnel·les hors des cadres institutionnels classiques.",
+      "L'article rappelle qu'au Tessin, 24 % de la population avait plus de 65 ans en 2024, contre 19,5 % en moyenne suisse."
+    ],
+    "sources": [
+      {
+        "label": "Revue musicale suisse (RMS), 7 décembre 2026",
+        "url": "https://www.musikzeitung.ch/it/basis/musikalische-bildung/2026/12/musik-und-gesundes-altern"
+      }
+    ],
+    "traductions": {
+      "de": {
+        "titre": "Conservatorio della Svizzera italiana: Eine Studie mit 64 Tessiner Seniorinnen und Senioren plädiert für Musikbildung in jedem Alter",
+        "chapo": "In der Schweizer Musikzeitung vom 7. Dezember 2026 stellen Paolo Paolantonio und Massimo Zicari (Conservatorio della Svizzera italiana) eine 2023 und 2024 durchgeführte Studie mit 64 Tessiner Seniorinnen und Senioren vor, wonach Musik ihnen Emotionen, positive Erinnerungen und Trost schenkt.",
+        "corps": [
+          "Die Studie wurde vom Conservatorio della Svizzera italiana mit Unterstützung von drei Seniorenorganisationen durchgeführt. Drei kostenlose, allen offenstehende Musikprogramme (Klassik und Oper, Jazz, Liedermacher, Filmmusik, Weltmusik) wurden von Lehrpersonen und eigens geschulten Studierenden geleitet. Von den 64 Teilnehmenden waren 16 zu einem halbstrukturierten Interview bereit.",
+          "Laut den Autoren weckt Musik bei den Teilnehmenden Emotionen und positive autobiografische Erinnerungen, spendet Trost und geistige Bereicherung, bisweilen bis hin zu Erfahrungen der Transzendenz. Einige äusserten Scham darüber, keine musikalische Ausbildung erhalten zu haben. Die Autoren folgern, dass Musikbildung weit über die Schule hinaus wirkt, und fordern mehr Forschung zu musikalischen Interventionen sowie die Ausbildung von Fachleuten ausserhalb der klassischen institutionellen Rahmen.",
+          "Der Artikel erinnert daran, dass im Tessin 2024 24 % der Bevölkerung über 65 Jahre alt waren, gegenüber 19,5 % im Schweizer Durchschnitt."
+        ]
+      },
+      "it": {
+        "titre": "Conservatorio della Svizzera italiana: uno studio su 64 anziani ticinesi sostiene l'educazione musicale a ogni età",
+        "chapo": "Nella Schweizer Musikzeitung del 7 dicembre 2026, Paolo Paolantonio e Massimo Zicari (Conservatorio della Svizzera italiana) presentano uno studio condotto nel 2023 e nel 2024 su 64 anziani ticinesi, secondo cui la musica offre loro emozioni, ricordi positivi e conforto.",
+        "corps": [
+          "Lo studio è stato condotto dal Conservatorio della Svizzera italiana con il sostegno di tre associazioni di anziani. Tre programmi musicali gratuiti e aperti a tutti (musica classica e opera, jazz, canzone d'autore, musiche da film, musiche del mondo) erano animati da docenti e studenti appositamente formati. Dei 64 partecipanti, 16 hanno accettato un'intervista semi-strutturata.",
+          "Secondo gli autori, la musica suscita nei partecipanti emozioni e ricordi autobiografici positivi, offre conforto e arricchimento spirituale, talvolta fino a esperienze di trascendenza. Alcuni hanno espresso vergogna per non aver ricevuto una formazione musicale. Gli autori concludono che l'educazione musicale porta benefici ben oltre la scuola e chiedono più ricerca sugli interventi musicali e la formazione di professionisti al di fuori dei quadri istituzionali classici.",
+          "L'articolo ricorda che in Ticino, nel 2024, il 24 % della popolazione aveva più di 65 anni, contro il 19,5 % della media svizzera."
+        ]
+      }
+    }
+  },
+  {
     "id": "2026-12-24-pro-helvetia-une-enquete-sur-les-obstacles-et-les-discriminations-dans-le-travai",
     "rubrique": "Politique culturelle",
     "edition": "Matin",

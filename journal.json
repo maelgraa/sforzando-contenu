@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-25",
+    "edition": "Matin",
+    "publie_le": "2026-12-25T06:31:48.602Z",
+    "articles": 2,
+    "bulletins": 1,
+    "sources_lues": 30,
+    "sources_total": 60,
+    "detail": "2 articles, 1 bulletins, 0 doublons écartés, 30/60 sources lues",
+    "ecartes": [],
+    "remarques": "WebFetch direct refusé sur les URL de sources.json (PROVENANCE_REQUIRED : « The permission request for this URL was not answered in time and was withdrawn… » puis « The user did not answer an earlier permission request in time… »), aussi sur hem.hesge.ch/en/la-hem/actualites/new-teachers-2027-2028 et revised-range-master's-programmes. Repli : WebSearch avec allowed_domains puis WebFetch des URL renvoyées. client_error (« failed at its site (client_error), and nothing of the page was retrieved ») : 4 offres artos-net.ch, rts.ch (2 articles), letemps.ch, verband-musikschulen.ch/de/medien/newsletter. ROBOTS_UNREACHABLE : smv.ch/fr/, zhdk.ch/medienstelle. SERVER_ERROR (« There was an error while fetching. ») : ocl.ch/page/2/, theater-basel.ch/fr/medias. Page vide : fim-musicians.org/fr/. Copie périmée : accueil musikzeitung.ch (octobre 2026). Plafond d'environ 100 appels web atteint : 30/60 sources lues. add_repo introuvable via ToolSearch ; dépôt déjà dans le périmètre, cloné directement. Deux nominations HEM fusionnées en un bulletin (le script les tenait pour doublons)."
+  },
+  {
     "date": "2026-12-24",
     "edition": "Matin",
     "publie_le": "2026-12-24T06:36:53.350Z",
