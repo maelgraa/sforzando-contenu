@@ -1,5 +1,19 @@
 # Incidents de veille
 
+## 2026-12-25 — Édition du matin
+
+- **WebFetch (lecture directe des URL de sources.json)** : refusé dès les premiers essais (action-intermittence.ch, ssrs.ch, osr.ch/en/about-the-osr/news), puis sur hem.hesge.ch/en/la-hem/actualites/new-teachers-2027-2028 et revised-range-master%27s-programmes.
+  - `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The permission request for this URL was not answered in time and was withdrawn. A link that WebSearch returns can usually be fetched without asking the user, so search for the page, then fetch the result link, even if it is this same URL. If you cannot find the page that way, ask the user to include the URL in a message, or retry once they reply: a retry sends them a new permission request and waits for them again."}`
+  - `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The user did not answer an earlier permission request in time, so the request for this URL was not sent to them. A link that WebSearch returns can usually be fetched without asking the user, so search for the page, then fetch the result link, even if it is this same URL. If you cannot find the page that way, ask the user to include the URL in a message, or retry once they reply: a retry sends them a new permission request and waits for them again."}`
+  - Contournement : WebSearch avec `allowed_domains` (plusieurs domaines par requête), puis WebFetch des URL renvoyées.
+- **Plafond d'appels web** : environ 100 recherches et lectures par passage planifié, atteint. 30/60 sources lues.
+- **client_error** (`Not fetched: <url> failed at its site (client_error), and nothing of the page was retrieved.`) : artos-net.ch/emplois (professeure-de-cor, professeure-de-violon-4, professeures-associees-pa, poste-denseignement-de-la-direction-densembles-dinstruments-vent) ; rts.ch (« Genève : la culture craint des coupes budgétaires en cascade », « Genève : l'Orchestre de chambre lance un karaoké géant ») ; letemps.ch (intégrale Beethoven de l'OSR) ; verband-musikschulen.ch/de/medien/newsletter.
+- **ROBOTS_UNREACHABLE** (`This site's rules for automated access (robots.txt) could not be read, so the page was not fetched. Possible causes: the site had an error or did not answer in time, or the web address does not exist.`) : smv.ch/fr/ ; zhdk.ch/medienstelle.
+- **SERVER_ERROR** (`There was an error while fetching.`) : ocl.ch/page/2/ ; theater-basel.ch/fr/medias.
+- **Page vide** : fim-musicians.org/fr/.
+- **Copie périmée** : la page d'accueil de musikzeitung.ch est servie en copie du 26.10.2026.
+- **add_repo** : outil introuvable via ToolSearch (« No matching deferred tools found ») ; le dépôt était déjà dans le périmètre et a été cloné directement (`gh repo clone` a d'abord renvoyé « HTTP 403: GitHub GraphQL is not available from Claude Code sessions »).
+
 ## 2026-12-24 — Édition du matin
 
 - **WebFetch (lecture directe des URL)** : refusé dès les premiers essais (smv.ch/fr/, musikzeitung.ch), puis sur buehnenbern.ch/site/assets/files/59921/mm_bu_hnen_bern_urbanski_bso_003.pdf et deux pages listées par hem.hesge.ch (nouveaux-enseignants-la-rentree-2027-2028, offre-formation-master-repensee).
