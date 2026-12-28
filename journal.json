@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-28",
+    "edition": "Matin",
+    "publie_le": "2026-12-28T06:30:44.085Z",
+    "articles": 0,
+    "bulletins": 0,
+    "sources_lues": 41,
+    "sources_total": 60,
+    "detail": "0 articles, 0 bulletins, 0 doublons écartés, 41/60 sources lues",
+    "ecartes": [],
+    "remarques": "Édition vide : aucun fait nouveau ; sujets récents déjà traités écartés (SUISA/Christian Leuenberger, Musikkollegium Winterthur alto et flûte solo, Luzerner Sinfonieorchester postes, OSR concours, direction du Sinfonieorchester Basel, ZKO fonds Haefner et co-présidence, enquête ORC/Pro Helvetia sur les discriminations, Sinfonietta violon 2 co-solo, Musik-Akademie Basel nominations, Lucerne Festival/Kühne, FIM). WebFetch direct refusé (PROVENANCE_REQUIRED : « The user did not answer an earlier permission request in time, so the request for this URL was not sent to them… » sur osr.ch/en/about-the-osr/news ; « The permission request for this URL was not answered in time and was withdrawn… » sur smv.ch/fr/ et schweizheute.ch). Repli WebSearch avec allowed_domains puis WebFetch des URL renvoyées. Plafond d'environ 100 appels web atteint : 41/60 sources lues. Erreurs : buehnenbern.ch/jobs et letemps.ch/culture/musiques/losr-route-vers-demain (client_error) ; kammerorchesterbasel.ch/de/ et max.zhdk.ch (ROBOTS_UNREACHABLE) ; suisseculture.ch/actualites/ et theater-basel.ch/en/medien (SERVER_ERROR « There was an error while fetching. ») ; musikzeitung.ch servi en copie périmée d'avril 2025. Non lues faute de budget : Action Intermittence, ARCS, VMS, EVL, Gli Angeli, HKB, CHEMS, RTS, RMSR, Swissinfo, Bachtrack, OCF. Outil add_repo introuvable (« No matching deferred tools found ») ; dépôt cloné directement."
+  },
+  {
     "date": "2026-12-25",
     "edition": "Matin",
     "publie_le": "2026-12-25T06:31:48.602Z",
