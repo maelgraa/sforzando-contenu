@@ -1,5 +1,18 @@
 # Incidents de veille
 
+## 2026-12-28 — Édition du matin
+
+- **WebFetch (lecture directe des URL de sources.json)** : refusé dès les premiers essais (osr.ch/en/about-the-osr/news, smv.ch/fr/), puis sur schweizheute.ch (article Nik Bärtsch, lien listé par musikvielfalt.ch).
+  - `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The user did not answer an earlier permission request in time, so the request for this URL was not sent to them. A link that WebSearch returns can usually be fetched without asking the user, so search for the page, then fetch the result link, even if it is this same URL. If you cannot find the page that way, ask the user to include the URL in a message, or retry once they reply: a retry sends them a new permission request and waits for them again."}`
+  - `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The permission request for this URL was not answered in time and was withdrawn. A link that WebSearch returns can usually be fetched without asking the user, so search for the page, then fetch the result link, even if it is this same URL. If you cannot find the page that way, ask the user to include the URL in a message, or retry once they reply: a retry sends them a new permission request and waits for them again."}`
+  - Contournement : WebSearch avec `allowed_domains` (plusieurs domaines par requête), puis WebFetch des URL renvoyées.
+- **Plafond d'appels web** : environ 100 recherches et lectures par passage planifié, atteint. 41/60 sources lues.
+- **client_error** (`Not fetched: <url> failed at its site (client_error), and nothing of the page was retrieved.`) : buehnenbern.ch/jobs ; letemps.ch/culture/musiques/losr-route-vers-demain.
+- **ROBOTS_UNREACHABLE** (`This site's rules for automated access (robots.txt) could not be read, so the page was not fetched. Possible causes: the site had an error or did not answer in time, or the web address does not exist.`) : kammerorchesterbasel.ch/de/ ; max.zhdk.ch/professur-musikpadagogik-an-der-zhdk/.
+- **SERVER_ERROR** (`There was an error while fetching.`) : suisseculture.ch/actualites/ ; theater-basel.ch/en/medien.
+- **Copie périmée** : la page d'accueil de musikzeitung.ch est servie en copie d'avril 2025.
+- **add_repo** : outil introuvable via ToolSearch (« No matching deferred tools found ») ; le dépôt était dans le périmètre et a été cloné directement (`gh repo clone` a d'abord renvoyé « HTTP 403: GitHub GraphQL is not available from Claude Code sessions »).
+
 ## 2026-12-25 — Édition du matin
 
 - **WebFetch (lecture directe des URL de sources.json)** : refusé dès les premiers essais (action-intermittence.ch, ssrs.ch, osr.ch/en/about-the-osr/news), puis sur hem.hesge.ch/en/la-hem/actualites/new-teachers-2027-2028 et revised-range-master%27s-programmes.
