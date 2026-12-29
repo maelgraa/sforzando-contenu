@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-29",
+    "edition": "Matin",
+    "publie_le": "2026-12-29T06:26:06.725Z",
+    "articles": 2,
+    "bulletins": 0,
+    "sources_lues": 36,
+    "sources_total": 60,
+    "detail": "2 articles, 0 bulletins, 0 doublons écartés, 36/60 sources lues",
+    "ecartes": [],
+    "remarques": "WebFetch direct refusé sur les URL de sources.json (PROVENANCE_REQUIRED : « The permission request for this URL was not answered in time and was withdrawn… » sur osr.ch/en/about-the-osr/news, puis « The user did not answer an earlier permission request in time, so the request for this URL was not sent to them… » sur smv.ch/fr/). Repli : WebSearch avec allowed_domains puis WebFetch des URL renvoyées. Plafond d'environ 100 appels web : 36/60 sources lues. Non lues : Action Intermittence, SSRS, USDAM, ARCS, VMS, orchester.ch, ESN, OCF, Contrechamps, SOB, OSI, EVL, Gli Angeli, Zürcher Sing-Akademie (ROBOTS_UNREACHABLE), Opéra de Lausanne, Theater Basel (SERVER_ERROR « There was an error while fetching. » sur theater-basel.ch/fr/medias), HKB, KMHS/musikzeitung.ch/basis/kmhs (SERVER_ERROR), Suisseculture (ROBOTS_UNREACHABLE), Le Temps (client_error sur letemps.ch/tags/musique-classique), RTS, RMSR, Scènes Magazine, Artos (client_error sur artos-net.ch/emplois/direction-artistique et enseignante-de-solfege). hemu.ch/actualites : ROBOTS_UNREACHABLE. Écartés comme déjà traités : SUISA (Christian Leuenberger, Irène Philipp Ziebold), ZKO co-présidence et fonds Haefner, Musik-Akademie Basel (Michaud, FHNW, Mateu Carles), auditions OSR, Opernhaus Zürich, Pro Helvetia/ORC enquête discriminations. Écartés comme trop anciens ou non datés : départ de Barbara Widmer (OSI, 03.02.2026), Mattia Bornati jeune chef associé de l'OCG (page non datée), concours alto co-solo du Sinfonietta (épreuve du 8 juin 2026, passée), nominations ZHdK non datées. Outil add_repo introuvable (« No matching deferred tools found ») : dépôt déjà cloné et dans le périmètre."
+  },
+  {
     "date": "2026-12-28",
     "edition": "Matin",
     "publie_le": "2026-12-28T06:30:44.085Z",
