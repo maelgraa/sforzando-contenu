@@ -1,5 +1,18 @@
 # Incidents de veille
 
+## 2026-12-29 — Édition du matin
+
+- **WebFetch (lecture directe des URL de sources.json)** : refusé dès les premiers essais (osr.ch/en/about-the-osr/news, smv.ch/fr/).
+  - `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The permission request for this URL was not answered in time and was withdrawn. A link that WebSearch returns can usually be fetched without asking the user, so search for the page, then fetch the result link, even if it is this same URL. If you cannot find the page that way, ask the user to include the URL in a message, or retry once they reply: a retry sends them a new permission request and waits for them again."}`
+  - `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The user did not answer an earlier permission request in time, so the request for this URL was not sent to them. A link that WebSearch returns can usually be fetched without asking the user, so search for the page, then fetch the result link, even if it is this same URL. If you cannot find the page that way, ask the user to include the URL in a message, or retry once they reply: a retry sends them a new permission request and waits for them again."}`
+  - Contournement : WebSearch avec `allowed_domains` (plusieurs domaines par requête), puis WebFetch des URL renvoyées.
+- **Plafond d'appels web** : environ 100 recherches et lectures par passage planifié, presque atteint. 36/60 sources lues.
+- **client_error** (`Not fetched: <url> failed at its site (client_error), and nothing of the page was retrieved.`) : letemps.ch/tags/musique-classique ; artos-net.ch/emplois/direction-artistique ; artos-net.ch/emplois/enseignante-de-solfege.
+- **ROBOTS_UNREACHABLE** (`This site's rules for automated access (robots.txt) could not be read, so the page was not fetched. Possible causes: the site had an error or did not answer in time, or the web address does not exist.`) : hemu.ch/actualites ; sing-akademie.ch/portfolio_page/vorsingen-2024 ; suisseculture.ch/actualites/.
+- **SERVER_ERROR** (`There was an error while fetching.`) : theater-basel.ch/fr/medias ; musikzeitung.ch/basis/kmhs.
+- **Copies périmées** : kammerorchesterbasel.ch/en/ (saison 2024/25) ; swissinfo.ch/fre/culture/musique (article de 2011).
+- **add_repo** : outil introuvable via ToolSearch (« No matching deferred tools found ») ; le dépôt était déjà cloné et dans le périmètre.
+
 ## 2026-12-28 — Édition du matin
 
 - **WebFetch (lecture directe des URL de sources.json)** : refusé dès les premiers essais (osr.ch/en/about-the-osr/news, smv.ch/fr/), puis sur schweizheute.ch (article Nik Bärtsch, lien listé par musikvielfalt.ch).
