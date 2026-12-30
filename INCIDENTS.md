@@ -1,5 +1,17 @@
 # Incidents de veille
 
+## 2026-12-30 — Édition du matin
+
+- **WebFetch (lecture directe des URL de sources.json)** : refusé dès les premiers essais (smv.ch/fr/, orchester.ch/blog, musikzeitung.ch), puis sur un PDF de buehnenbern.ch (mm_bu_hnen_bern_urbanski_bso_003.pdf).
+  - `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The permission request for this URL was not answered in time and was withdrawn. A link that WebSearch returns can usually be fetched without asking the user, so search for the page, then fetch the result link, even if it is this same URL. If you cannot find the page that way, ask the user to include the URL in a message, or retry once they reply: a retry sends them a new permission request and waits for them again."}`
+  - `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The user did not answer an earlier permission request in time, so the request for this URL was not sent to them. A link that WebSearch returns can usually be fetched without asking the user, so search for the page, then fetch the result link, even if it is this same URL. If you cannot find the page that way, ask the user to include the URL in a message, or retry once they reply: a retry sends them a new permission request and waits for them again."}`
+  - Contournement : WebSearch avec `allowed_domains` (plusieurs domaines par requête), puis WebFetch des URL renvoyées.
+- **Plafond d'appels web** : environ 100 recherches et lectures par passage planifié, atteint. 29/60 sources lues.
+- **client_error** (`Not fetched: <url> failed at its site (client_error), and nothing of the page was retrieved.`) : letemps.ch/suisse/lorchestre-suisse-romande-verse-570-000-francs-directeur-licencie ; artos-net.ch/emplois/maitre-denseignement-hes-direction-dorchestre-0 ; artos-net.ch/emplois/professeure-de-guitare-classique.
+- **robots_disallowed** (`Not fetched: <url> failed at its site (robots_disallowed), and nothing of the page was retrieved.`) : 24heures.ch (article Sinfonietta).
+- **Copies périmées** : action-intermittence.ch/actualite/ (2011) ; ssrs.ch/la-lettre-dinfos-du-ssrs/ (2021) ; zko.ch/news/ (saison 2024/25).
+- **add_repo** : outil introuvable via ToolSearch (« No matching deferred tools found ») ; le dépôt était déjà cloné et dans le périmètre.
+
 ## 2026-12-29 — Édition du matin
 
 - **WebFetch (lecture directe des URL de sources.json)** : refusé dès les premiers essais (osr.ch/en/about-the-osr/news, smv.ch/fr/).

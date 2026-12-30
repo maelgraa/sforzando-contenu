@@ -1,5 +1,41 @@
 [
   {
+    "id": "2026-12-30-valais-la-loi-revisee-sur-la-culture-plafonne-a-33-la-part-des-parents-aux-cours",
+    "rubrique": "Politique culturelle",
+    "edition": "Matin",
+    "date": "2026-12-30",
+    "titre": "Valais : la loi révisée sur la culture plafonne à 33 % la part des parents aux cours de musique et lie les cachets aux tarifs des faîtières",
+    "chapo": "La révision partielle de la loi valaisanne sur la promotion de la culture (LPrC), en vigueur depuis le 1er septembre 2026, porte la part cantonale aux cours des écoles de musique reconnues de 40 % à 50 % et plafonne à 33 % la part payée par les familles.",
+    "corps": [
+      "Adoptée par le Grand Conseil le 13 mars, la révision modernise un cadre légal vieux de trente ans, selon l'Observatoire romand de la culture. Dès la rentrée 2026, le canton prend en charge 50 % du coût des cours dans les écoles reconnues, contre 40 % auparavant ; les communes doivent verser au moins 10 % et la Délégation valaisanne à la Loterie Romande reste à 7 %. La part laissée aux parents est plafonnée à 33 %, quelle que soit la commune de domicile : environ 4 500 élèves verront le coût annuel de leur formation musicale plafonné à un peu plus de 1 000 francs. Les écoles de théâtre, de danse et de cirque à but non lucratif pourront pour la première fois être reconnues et recevoir le même soutien.",
+      "Pour les professionnel·les, la loi prévoit que la rémunération dans les projets soutenus se fonde sur les recommandations tarifaires des associations faîtières reconnues par le Département de la santé, des affaires sociales et de la culture. La durabilité économique, sociale et environnementale ainsi que le soutien aux industries culturelles et créatives y sont inscrits. La réforme s'accompagne de moyens supplémentaires, dont le montant n'est pas indiqué."
+    ],
+    "sources": [
+      {
+        "label": "Observatoire romand de la culture : Le Valais renforce l'accès à la culture",
+        "url": "https://www.observatoire-culture.ch/le-valais-renforce-lacces-a-la-culture/"
+      }
+    ],
+    "traductions": {
+      "de": {
+        "titre": "Wallis: Das revidierte Kulturgesetz begrenzt den Elternanteil an den Musikschulkosten auf 33 % und bindet Gagen an die Tarife der Dachverbände",
+        "chapo": "Die Teilrevision des Walliser Gesetzes über die Kulturförderung (KFG), seit dem 1. September 2026 in Kraft, erhöht den Kantonsanteil an den Kursen anerkannter Musikschulen von 40 % auf 50 % und begrenzt den Anteil der Familien auf 33 %.",
+        "corps": [
+          "Die vom Grossen Rat am 13. März verabschiedete Revision modernisiert laut dem Observatoire romand de la culture einen dreissig Jahre alten gesetzlichen Rahmen. Ab Schuljahresbeginn 2026 übernimmt der Kanton 50 % der Kurskosten an anerkannten Schulen, bisher 40 %; die Gemeinden müssen mindestens 10 % beitragen, die Walliser Delegation der Loterie Romande bleibt bei 7 %. Der Anteil der Eltern ist unabhängig vom Wohnort auf 33 % begrenzt: Für rund 4500 Schülerinnen und Schüler werden die jährlichen Kosten der Musikausbildung auf etwas mehr als 1000 Franken gedeckelt. Gemeinnützige Theater-, Tanz- und Zirkusschulen können erstmals anerkannt werden und dieselbe Unterstützung erhalten.",
+          "Für Kulturschaffende sieht das Gesetz vor, dass sich die Vergütung in unterstützten Projekten an den Tarifempfehlungen der vom Departement für Gesundheit, Soziales und Kultur anerkannten Dachverbände orientiert. Wirtschaftliche, soziale und ökologische Nachhaltigkeit sowie die Förderung der Kultur- und Kreativwirtschaft sind im Gesetz verankert. Die Reform wird von zusätzlichen Mitteln begleitet, deren Höhe nicht angegeben ist."
+        ]
+      },
+      "it": {
+        "titre": "Vallese: la legge rivista sulla cultura limita al 33 % la quota dei genitori per i corsi di musica e lega i compensi alle tariffe delle associazioni mantello",
+        "chapo": "La revisione parziale della legge vallesana sulla promozione della cultura, in vigore dal 1° settembre 2026, porta la quota cantonale per i corsi delle scuole di musica riconosciute dal 40 % al 50 % e limita al 33 % la parte pagata dalle famiglie.",
+        "corps": [
+          "Adottata dal Gran Consiglio il 13 marzo, la revisione modernizza un quadro legale vecchio di trent'anni, secondo l'Observatoire romand de la culture. Dall'inizio dell'anno scolastico 2026 il cantone assume il 50 % del costo dei corsi nelle scuole riconosciute, contro il 40 % precedente; i comuni devono versare almeno il 10 % e la Delegazione vallesana della Loterie Romande resta al 7 %. La parte a carico dei genitori è limitata al 33 %, indipendentemente dal comune di domicilio: per circa 4500 allievi il costo annuo della formazione musicale sarà limitato a poco più di 1000 franchi. Le scuole di teatro, danza e circo senza scopo di lucro potranno per la prima volta essere riconosciute e ricevere lo stesso sostegno.",
+          "Per i professionisti, la legge prevede che la remunerazione nei progetti sostenuti si basi sulle raccomandazioni tariffali delle associazioni mantello riconosciute dal Dipartimento della sanità, degli affari sociali e della cultura. La sostenibilità economica, sociale e ambientale e il sostegno alle industrie culturali e creative vi sono iscritti. La riforma è accompagnata da mezzi supplementari, il cui importo non è indicato."
+        ]
+      }
+    }
+  },
+  {
     "id": "2026-12-29-boris-haug-et-gianmaria-stelzer-luthiers-zurich-double-or-au-concours-de-la-viol",
     "rubrique": "Suisse",
     "edition": "Matin",

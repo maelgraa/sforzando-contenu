@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-30",
+    "edition": "Matin",
+    "publie_le": "2026-12-30T06:30:35.196Z",
+    "articles": 1,
+    "bulletins": 0,
+    "sources_lues": 29,
+    "sources_total": 60,
+    "detail": "1 articles, 0 bulletins, 0 doublons écartés, 29/60 sources lues",
+    "ecartes": [],
+    "remarques": "WebFetch direct refusé sur les URL de sources.json (PROVENANCE_REQUIRED : « The permission request for this URL was not answered in time and was withdrawn… » puis « The user did not answer an earlier permission request in time… »), y compris un PDF de buehnenbern.ch. Repli : WebSearch avec allowed_domains puis WebFetch des URL renvoyées. client_error sur letemps.ch (OSR 570 000 francs) et artos-net.ch (2 offres) ; robots_disallowed sur 24heures.ch. Copies périmées : action-intermittence.ch/actualite (2011), ssrs.ch lettre d'infos (2021), zko.ch/news (2024/25). Plafond d'environ 100 appels web atteint : 29/60 sources lues. Outil add_repo introuvable (dépôt déjà cloné et dans le périmètre). Article Valais LPrC (26.08.2026) jamais traité, publié au titre des faits anciens non couverts."
+  },
+  {
     "date": "2026-12-29",
     "edition": "Matin",
     "publie_le": "2026-12-29T06:26:06.725Z",
