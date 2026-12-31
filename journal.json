@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-31",
+    "edition": "Matin",
+    "publie_le": "2026-12-31T06:30:51.999Z",
+    "articles": 0,
+    "bulletins": 1,
+    "sources_lues": 36,
+    "sources_total": 60,
+    "detail": "0 articles, 1 bulletins, 0 doublons écartés, 36/60 sources lues",
+    "ecartes": [],
+    "remarques": "WebFetch direct refusé sur les URL de sources.json (smv.ch/fr/, osr.ch/en/about-the-osr/news, musikzeitung.ch), puis sur hem.hesge.ch/la-hem/actualites/nouveaux-enseignants-la-rentree-2027-2028 : PROVENANCE_REQUIRED (« The user did not answer an earlier permission request in time, so the request for this URL was not sent to them… » et « The permission request for this URL was not answered in time and was withdrawn… »). Repli : WebSearch avec allowed_domains puis WebFetch des URL renvoyées. Plafond d'environ 100 appels web atteint : 36/60 sources lues. Autres échecs : zko.ch (ROBOTS_UNREACHABLE), musikzeitung.ch/basis/2026/12/mit-musik-recht… (SERVER_ERROR), fiches Artos HEMU-CL et basson (client_error), tdg.ch (robots_disallowed). Copies périmées : musikzeitung.ch (26.10.2026), opernhaus.ch/presse (juin 2026), smv.ch/en/news (22.10.2026). Écartés : OSR « deuxième violon solo (coordonné) » le 24.04.2027 (vraisemblablement le même poste que le violon solo associé déjà publié), Musikkollegium cor 3 et trombone 3 (délais au 27.12.2026 passés), Luzerner Sinfonieorchester (déjà publié le 18.12), Pro Helvetia programme « processus de transformation » (aucune institution de musique classique), annonce SONART communication (texte tronqué, sans délai). Bulletin Bornati (OCG) : page non datée, sujet jamais traité. Outil add_repo introuvable : dépôt déjà cloné et dans le périmètre."
+  },
+  {
     "date": "2026-12-30",
     "edition": "Matin",
     "publie_le": "2026-12-30T06:30:35.196Z",

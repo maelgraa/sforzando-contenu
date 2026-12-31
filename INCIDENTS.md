@@ -1,5 +1,19 @@
 # Incidents de veille
 
+## 2026-12-31 — Édition du matin
+
+- **WebFetch (lecture directe des URL de sources.json)** : refusé dès les premiers essais (smv.ch/fr/, osr.ch/en/about-the-osr/news, musikzeitung.ch), puis sur hem.hesge.ch/la-hem/actualites/nouveaux-enseignants-la-rentree-2027-2028.
+  - `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The user did not answer an earlier permission request in time, so the request for this URL was not sent to them. A link that WebSearch returns can usually be fetched without asking the user, so search for the page, then fetch the result link, even if it is this same URL. If you cannot find the page that way, ask the user to include the URL in a message, or retry once they reply: a retry sends them a new permission request and waits for them again."}`
+  - `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The permission request for this URL was not answered in time and was withdrawn. A link that WebSearch returns can usually be fetched without asking the user, so search for the page, then fetch the result link, even if it is this same URL. If you cannot find the page that way, ask the user to include the URL in a message, or retry once they reply: a retry sends them a new permission request and waits for them again."}`
+  - Contournement : WebSearch avec `allowed_domains` (plusieurs domaines par requête), puis WebFetch des URL renvoyées.
+- **Plafond d'appels web** : environ 100 recherches et lectures par passage planifié, presque atteint. 36/60 sources lues.
+- **ROBOTS_UNREACHABLE** (`This site's rules for automated access (robots.txt) could not be read, so the page was not fetched. Possible causes: the site had an error or did not answer in time, or the web address does not exist.`) : zko.ch.
+- **SERVER_ERROR** (`There was an error while fetching.`) : musikzeitung.ch/basis/2026/12/mit-musik-recht-auf-dem-neusten-stand-im-musikbusiness.
+- **client_error** (`Not fetched: <url> failed at its site (client_error), and nothing of the page was retrieved.`) : artos-net.ch/emplois/secretaire-generale-de-la-fondation-culturelle-hemu-cl-0 ; artos-net.ch/emplois/chargee-de-cours-hes-discipline-denseignement-basson.
+- **robots_disallowed** (`Not fetched: <url> failed at its site (robots_disallowed), and nothing of the page was retrieved.`) : tdg.ch (« Genève : le Canton débloque onze millions pour la culture »).
+- **Copies périmées** : musikzeitung.ch (26.10.2026) ; opernhaus.ch/presse/pressemitteilungen/ (dernier communiqué du 10.06.2026) ; smv.ch/en/news/ (22.10.2026).
+- **add_repo** : outil introuvable via ToolSearch (« No matching deferred tools found ») ; le dépôt était déjà cloné et dans le périmètre.
+
 ## 2026-12-30 — Édition du matin
 
 - **WebFetch (lecture directe des URL de sources.json)** : refusé dès les premiers essais (smv.ch/fr/, orchester.ch/blog, musikzeitung.ch), puis sur un PDF de buehnenbern.ch (mm_bu_hnen_bern_urbanski_bso_003.pdf).
