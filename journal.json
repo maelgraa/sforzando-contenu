@@ -1,5 +1,17 @@
 [
   {
+    "date": "2027-01-01",
+    "edition": "Matin",
+    "publie_le": "2027-01-01T06:34:33.782Z",
+    "articles": 1,
+    "bulletins": 0,
+    "sources_lues": 24,
+    "sources_total": 60,
+    "detail": "1 articles, 0 bulletins, 0 doublons écartés, 24/60 sources lues",
+    "ecartes": [],
+    "remarques": "WebFetch direct refusé (PROVENANCE_REQUIRED : « The permission request for this URL was not answered in time and was withdrawn… » puis « The user did not answer an earlier permission request in time, so the request for this URL was not sent to them… ») sur smv.ch/fr/, opernhaus.ch/presse/, gtg.ch/actualites/, ocl.ch/actualites/, sinfonieorchesterbasel.ch/de/stories, sinfonieorchester.ch/de/jobs/, osi.swiss/press, tobs.ch/now, tonhalle-orchester.ch/en/news/verabschiedung-ute-grewel/ et un article SRF. Repli WebSearch avec allowed_domains puis WebFetch des URL renvoyées. client_error : rts.ch (2 articles), artos-net.ch (3 offres). ROBOTS_UNREACHABLE : smv.ch/fr/. SERVER_ERROR : theater-basel.ch/fr/medias. Copie périmée : page d'accueil musikzeitung.ch (avril 2025). Plafond d'environ 100 appels web : 24/60 sources lues. Outil add_repo introuvable : dépôt déjà cloné et dans le périmètre. Jour férié : très peu d'actualité ; sujets récents déjà traités (SUISA/Leuenberger, licences directes, Sinfonietta, Elena Schwarz, Gražinytė-Tyla, Musik-Akademie) écartés avant rédaction."
+  },
+  {
     "date": "2026-12-31",
     "edition": "Matin",
     "publie_le": "2026-12-31T06:30:51.999Z",

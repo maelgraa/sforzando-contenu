@@ -1,5 +1,18 @@
 # Incidents de veille
 
+## 2027-01-01 — Édition du matin
+
+- **WebFetch (lecture directe des URL de sources.json)** : refusé dès le premier essai (smv.ch/fr/), puis sur opernhaus.ch/presse/, gtg.ch/actualites/, ocl.ch/actualites/, sinfonieorchesterbasel.ch/de/stories, sinfonieorchester.ch/de/jobs/, osi.swiss/press, tobs.ch/now, tonhalle-orchester.ch/en/news/verabschiedung-ute-grewel/ et srf.ch/kultur/musik/neo-mx3-srg-lanciert-plattform-fuer-zeitgenoessische-musik-aus-der-schweiz.
+  - `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The permission request for this URL was not answered in time and was withdrawn. A link that WebSearch returns can usually be fetched without asking the user, so search for the page, then fetch the result link, even if it is this same URL. If you cannot find the page that way, ask the user to include the URL in a message, or retry once they reply: a retry sends them a new permission request and waits for them again."}`
+  - `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The user did not answer an earlier permission request in time, so the request for this URL was not sent to them. A link that WebSearch returns can usually be fetched without asking the user, so search for the page, then fetch the result link, even if it is this same URL. If you cannot find the page that way, ask the user to include the URL in a message, or retry once they reply: a retry sends them a new permission request and waits for them again."}`
+  - Contournement : WebSearch avec `allowed_domains` (plusieurs domaines par requête), puis WebFetch des URL renvoyées.
+- **Plafond d'appels web** : environ 100 recherches et lectures par passage planifié. 24/60 sources lues.
+- **ROBOTS_UNREACHABLE** (`This site's rules for automated access (robots.txt) could not be read, so the page was not fetched. Possible causes: the site had an error or did not answer in time, or the web address does not exist.`) : smv.ch/fr/ (URL renvoyée par WebSearch).
+- **SERVER_ERROR** (`There was an error while fetching.`) : theater-basel.ch/fr/medias.
+- **client_error** (`Not fetched: <url> failed at its site (client_error), and nothing of the page was retrieved.`) : rts.ch (concert-du-nouvel-an-le-chef-de-l-osr-tugan-sokhiev-a-vienne-29463123 ; geneve-et-lausanne-des-orchestres-ephemeres-contre-l-austerite-29421879) ; artos-net.ch/emplois/professeure-de-cor, professeure-de-violon-4, poste-denseignement-de-la-direction-densembles-dinstruments-vent.
+- **Copie périmée** : page d'accueil de musikzeitung.ch (avril 2025).
+- **add_repo** : outil introuvable via ToolSearch (« No matching deferred tools found ») ; le dépôt était déjà cloné et dans le périmètre.
+
 ## 2026-12-31 — Édition du matin
 
 - **WebFetch (lecture directe des URL de sources.json)** : refusé dès les premiers essais (smv.ch/fr/, osr.ch/en/about-the-osr/news, musikzeitung.ch), puis sur hem.hesge.ch/la-hem/actualites/nouveaux-enseignants-la-rentree-2027-2028.

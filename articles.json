@@ -1,5 +1,41 @@
 [
   {
+    "id": "2027-01-01-tugan-sokhiev-osr-l-ukraine-et-trois-radios-publiques-baltes-boycottent-son-conc",
+    "rubrique": "International",
+    "edition": "Matin",
+    "date": "2027-01-01",
+    "titre": "Tugan Sokhiev (OSR) : l'Ukraine et trois radios publiques baltes boycottent son Concert du Nouvel An à Vienne",
+    "chapo": "Le radiodiffuseur public ukrainien Suspilne et ses homologues baltes LSM, ERR et LRT ne retransmettent pas le Concert du Nouvel An 2027 des Wiener Philharmoniker, dirigé par le chef russe Tugan Sokhiev, chef principal de l'Orchestre de la Suisse Romande, rapporte SRF Kultur le 31 décembre.",
+    "corps": [
+      "Le choix de Tugan Sokhiev pour diriger le Concert du Nouvel An 2027 suscite des protestations dans les milieux ukrainiens. L'ambassadeur d'Ukraine à Vienne, Vasyl Khymynets, a jugé qu'il revenait à se moquer des victimes de confier ce concert à un représentant de l'État agresseur, et il a demandé publiquement une minute de silence avant le concert. Selon SRF, Suspilne renonce à la retransmission pour la première fois depuis 2014, et les radiodiffuseurs publics de Lettonie (LSM), d'Estonie (ERR) et de Lituanie (LRT) font de même par solidarité avec l'Ukraine.",
+      "Le président des Wiener Philharmoniker, Daniel Froschauer, a défendu ce choix en conférence de presse ; l'orchestre choisit lui-même ses chefs, et tous ses membres avaient déjà travaillé avec Tugan Sokhiev. Le chef a déclaré que la musique guérit l'âme et qu'elle pourrait aussi apporter de l'espoir aux Ukrainiens ; il a affirmé à l'ORF que les musiciens ne peuvent pas vouloir la guerre, en demandant pourquoi les artistes devraient répondre des crimes commis par d'autres. Au début de la guerre, en 2022, il avait quitté ses postes à Moscou et à Toulouse."
+    ],
+    "sources": [
+      {
+        "label": "SRF Kultur — Misstöne vor dem Wiener Neujahrskonzert (31.12.2026)",
+        "url": "https://www.srf.ch/kultur/musik/kontroverse-um-dirigenten-misstoene-vor-dem-wiener-neujahrskonzert-das-steckt-dahinter"
+      }
+    ],
+    "traductions": {
+      "de": {
+        "titre": "Tugan Sokhiev (OSR): Die Ukraine und drei baltische Sender boykottieren sein Wiener Neujahrskonzert",
+        "chapo": "Der ukrainische öffentliche Rundfunk Suspilne sowie die baltischen Sender LSM, ERR und LRT übertragen das Neujahrskonzert 2027 der Wiener Philharmoniker unter dem russischen Dirigenten Tugan Sokhiev, Chefdirigent des Orchestre de la Suisse Romande, nicht, berichtet SRF Kultur am 31. Dezember.",
+        "corps": [
+          "Die Wahl von Tugan Sokhiev für das Neujahrskonzert 2027 stösst in ukrainischen Kreisen auf Protest. Der ukrainische Botschafter in Wien, Vasyl Khymynets, bezeichnete es als Verhöhnung der Opfer, dass ein Vertreter des Aggressorstaates dirigiere, und forderte öffentlich eine Schweigeminute vor dem Konzert. Laut SRF verzichtet Suspilne erstmals seit 2014 auf die Übertragung; die öffentlich-rechtlichen Sender Lettlands (LSM), Estlands (ERR) und Litauens (LRT) tun es ihm aus Solidarität mit der Ukraine gleich.",
+          "Der Vorstand der Wiener Philharmoniker, Daniel Froschauer, verteidigte die Wahl an einer Pressekonferenz: Das Orchester wählt seine Dirigenten selbst, und alle hatten zuvor mit Tugan Sokhiev gearbeitet. Der Dirigent sagte, Musik heile die Seele und gebe vielleicht auch den Menschen in der Ukraine Hoffnung; gegenüber dem ORF erklärte er, Musiker könnten keinen Krieg wollen, und fragte, warum Künstler Verantwortung für die Verbrechen anderer tragen sollten. Bei Kriegsbeginn 2022 hatte er seine Posten in Moskau und Toulouse niedergelegt."
+        ]
+      },
+      "it": {
+        "titre": "Tugan Sokhiev (OSR): l'Ucraina e tre emittenti pubbliche baltiche boicottano il suo Concerto di Capodanno a Vienna",
+        "chapo": "L'emittente pubblica ucraina Suspilne e le omologhe baltiche LSM, ERR e LRT non trasmettono il Concerto di Capodanno 2027 dei Wiener Philharmoniker diretto dal russo Tugan Sokhiev, direttore principale dell'Orchestre de la Suisse Romande, riferisce SRF Kultur il 31 dicembre.",
+        "corps": [
+          "La scelta di Tugan Sokhiev per il Concerto di Capodanno 2027 suscita proteste negli ambienti ucraini. L'ambasciatore ucraino a Vienna, Vasyl Khymynets, ha giudicato una derisione delle vittime affidare il concerto a un rappresentante dello Stato aggressore e ha chiesto pubblicamente un minuto di silenzio prima del concerto. Secondo SRF, Suspilne rinuncia alla trasmissione per la prima volta dal 2014, e le emittenti pubbliche di Lettonia (LSM), Estonia (ERR) e Lituania (LRT) fanno lo stesso per solidarietà con l'Ucraina.",
+          "Il presidente dei Wiener Philharmoniker, Daniel Froschauer, ha difeso la scelta in conferenza stampa: l'orchestra sceglie da sé i propri direttori, e tutti avevano già lavorato con Tugan Sokhiev. Il direttore ha dichiarato che la musica guarisce l'anima e che forse può dare speranza anche agli ucraini; all'ORF ha affermato che i musicisti non possono volere la guerra, chiedendo perché gli artisti debbano rispondere dei crimini commessi da altri. All'inizio della guerra, nel 2022, aveva lasciato i suoi incarichi a Mosca e a Tolosa."
+        ]
+      }
+    }
+  },
+  {
     "id": "2026-12-30-valais-la-loi-revisee-sur-la-culture-plafonne-a-33-la-part-des-parents-aux-cours",
     "rubrique": "Politique culturelle",
     "edition": "Matin",
